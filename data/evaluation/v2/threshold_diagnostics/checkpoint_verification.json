@@ -1,0 +1,20 @@
+{
+  "pipeline_loaded_checkpoint": "models/action_classifier",
+  "checkpoints_identical_sha256": true,
+  "sha256_hashes": {
+    "action_classifier": {
+      "config.json": "220baa700f34dbea0eb3ae056b103ac802395f54dde234dbb32818a59af1e5f7",
+      "metrics.json": "c872f48148979293c051e5c9d588a9bc37994264fd9035c606fd4fa10b171f6f",
+      "model.safetensors": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+      "tokenizer.json": "c3bbeac7c7669ec478d44bac871031a47b39935533558d252d5b7699e7d4d457",
+      "tokenizer_config.json": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17"
+    },
+    "action_classifier_baseline": {
+      "config.json": "220baa700f34dbea0eb3ae056b103ac802395f54dde234dbb32818a59af1e5f7",
+      "metrics.json": "c872f48148979293c051e5c9d588a9bc37994264fd9035c606fd4fa10b171f6f",
+      "model.safetensors": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+      "tokenizer.json": "c3bbeac7c7669ec478d44bac871031a47b39935533558d252d5b7699e7d4d457",
+      "tokenizer_config.json": "71cd48543bec670f50e0c9c3556df16b1f58ea720ead6a1b4675f08870c60b17"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "command": "python -m pytest tests/ -q",
+  "total_passed": 63,
+  "existing_tests_passed": 56,
+  "new_semantic_matcher_tests_passed": 7,
+  "failed": 0,
+  "duration_seconds": 14.63,
+  "new_test_file": "tests/test_semantic_matcher.py"
+}

@@ -1,0 +1,958 @@
+{
+  "experiment": "E2_full_dataset_distilbert_finetuning",
+  "dataset_integrity": {
+    "splits": {
+      "train": {
+        "total_rows": 6971,
+        "class_distribution": {
+          "NONE": 6012,
+          "ACTION_ITEM": 959
+        },
+        "label_encoding_consistent": true,
+        "missing_values": {
+          "source_row": 0,
+          "meeting_id": 11,
+          "sentence": 0,
+          "label": 0,
+          "binary_label": 0
+        },
+        "empty_text_count": 0,
+        "duplicate_normalized_text_rows": 0,
+        "conflicting_label_texts": 0,
+        "unique_non_null_meeting_ids": 2147
+      },
+      "val": {
+        "total_rows": 848,
+        "class_distribution": {
+          "NONE": 739,
+          "ACTION_ITEM": 109
+        },
+        "label_encoding_consistent": true,
+        "missing_values": {
+          "source_row": 0,
+          "meeting_id": 2,
+          "sentence": 0,
+          "label": 0,
+          "binary_label": 0
+        },
+        "empty_text_count": 0,
+        "duplicate_normalized_text_rows": 0,
+        "conflicting_label_texts": 0,
+        "unique_non_null_meeting_ids": 268
+      },
+      "test": {
+        "total_rows": 929,
+        "class_distribution": {
+          "NONE": 820,
+          "ACTION_ITEM": 109
+        },
+        "label_encoding_consistent": true,
+        "missing_values": {
+          "source_row": 0,
+          "meeting_id": 2,
+          "sentence": 0,
+          "label": 0,
+          "binary_label": 0
+        },
+        "empty_text_count": 0,
+        "duplicate_normalized_text_rows": 0,
+        "conflicting_label_texts": 0,
+        "unique_non_null_meeting_ids": 268
+      }
+    },
+    "cross_split_checks": {
+      "train__val": {
+        "non_null_meeting_id_overlap": 0,
+        "normalized_text_overlap": 0
+      },
+      "train__test": {
+        "non_null_meeting_id_overlap": 0,
+        "normalized_text_overlap": 0
+      },
+      "val__test": {
+        "non_null_meeting_id_overlap": 0,
+        "normalized_text_overlap": 0
+      },
+      "global_conflicting_label_texts": 0
+    },
+    "baseline_provenance": {
+      "checkpoint_dir": "models/action_classifier",
+      "metrics_json": {
+        "note": "Metrics are measured against weak validation labels.",
+        "model": "distilbert-base-uncased",
+        "train_samples": 1200,
+        "val_samples": 300,
+        "epochs_completed": 2,
+        "validation_metrics": {
+          "accuracy": 0.9,
+          "precision": 0.6956521739130435,
+          "recall": 0.41025641025641024,
+          "f1": 0.5161290322580645,
+          "confusion_matrix": [
+            [
+              254,
+              7
+            ],
+            [
+              23,
+              16
+            ]
+          ]
+        }
+      },
+      "label2id": {
+        "ACTION_ITEM": 1,
+        "NONE": 0
+      },
+      "id2label": {
+        "0": "NONE",
+        "1": "ACTION_ITEM"
+      },
+      "training_script": "training/train_action_classifier.py"
+    },
+    "integrity_conclusion": "Dataset splits match expected sizes (6971/848/929) and class distributions, with 0 missing/empty sentences, 0 within-split duplicates, 0 cross-split text overlaps, 0 conflicting labels, and 0 non-null meeting_id overlaps across splits. No leakage detected; safe to proceed with full-dataset training."
+  },
+  "model_architecture": {
+    "base_model": "distilbert-base-uncased",
+    "num_labels": 2,
+    "label2id": {
+      "NONE": 0,
+      "ACTION_ITEM": 1
+    },
+    "id2label": {
+      "0": "NONE",
+      "1": "ACTION_ITEM"
+    }
+  },
+  "training_configuration": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "fp16_amp": true,
+    "max_length": 128,
+    "batch_size": 8,
+    "grad_accum_steps": 2,
+    "effective_batch_size": 16,
+    "max_epochs": 3,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "patience": 1,
+    "train_samples": 6971,
+    "val_samples": 848,
+    "class_weights": {
+      "NONE": 0.579757,
+      "ACTION_ITEM": 3.634515
+    }
+  },
+  "smoke_test_results": {
+    "model_name": "distilbert-base-uncased",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "fp16_amp": true,
+    "max_length": 128,
+    "batch_size": 8,
+    "grad_accum_steps": 2,
+    "effective_batch_size": 16,
+    "max_epochs": 1,
+    "epochs_completed": 1,
+    "learning_rate": 2e-05,
+    "seed": 42,
+    "patience": 1,
+    "train_samples": 64,
+    "val_samples": 32,
+    "class_weights": {
+      "NONE": 0.581818,
+      "ACTION_ITEM": 3.555556
+    },
+    "best_epoch": 1,
+    "best_val_f1": 0.333333,
+    "nan_or_inf_seen": false,
+    "total_duration_seconds": 1.55,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.693896,
+        "val_loss": 0.688044,
+        "val_precision": 0.5,
+        "val_recall": 0.25,
+        "val_f1": 0.333333,
+        "val_accuracy": 0.875,
+        "tp": 1,
+        "tn": 27,
+        "fp": 1,
+        "fn": 3,
+        "learning_rate": 0.0,
+        "gpu_peak_memory_mb": 1302.11,
+        "duration_seconds": 1.25
+      }
+    ],
+    "saved_checkpoint_dir": "data\\evaluation\\v2\\full_dataset_training\\smoke_test_checkpoint",
+    "checkpoint_reload_verified": true,
+    "throughput_samples_per_sec": 51.2,
+    "estimated_full_3_epochs_seconds": 449.3
+  },
+  "epoch_wise_training_performance": [
+    {
+      "epoch": 1,
+      "train_loss": 0.471353,
+      "val_loss": 0.386321,
+      "val_precision": 0.587302,
+      "val_recall": 0.678899,
+      "val_f1": 0.629787,
+      "val_accuracy": 0.897406,
+      "tp": 74,
+      "tn": 687,
+      "fp": 52,
+      "fn": 35,
+      "learning_rate": 1.4804753820033957e-05,
+      "gpu_peak_memory_mb": 1328.82,
+      "duration_seconds": 54.71
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.293847,
+      "val_loss": 0.409871,
+      "val_precision": 0.607692,
+      "val_recall": 0.724771,
+      "val_f1": 0.661088,
+      "val_accuracy": 0.904481,
+      "tp": 79,
+      "tn": 688,
+      "fp": 51,
+      "fn": 30,
+      "learning_rate": 7.402376910016979e-06,
+      "gpu_peak_memory_mb": 1323.25,
+      "duration_seconds": 54.46
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.178264,
+      "val_loss": 0.574697,
+      "val_precision": 0.630252,
+      "val_recall": 0.688073,
+      "val_f1": 0.657895,
+      "val_accuracy": 0.908019,
+      "tp": 75,
+      "tn": 695,
+      "fp": 44,
+      "fn": 34,
+      "learning_rate": 0.0,
+      "gpu_peak_memory_mb": 1329.34,
+      "duration_seconds": 54.88
+    }
+  ],
+  "best_epoch": 2,
+  "best_val_f1_at_0.50": 0.661088,
+  "total_training_duration_seconds": 165.97,
+  "gpu_peak_memory_mb": 1329.34,
+  "selected_thresholds_validation": {
+    "reference_0.50": {
+      "threshold": 0.5,
+      "precision": 0.607692,
+      "recall": 0.724771,
+      "positive_f1": 0.661088,
+      "macro_f1": 0.802747,
+      "accuracy": 0.904481,
+      "tp": 79,
+      "tn": 688,
+      "fp": 51,
+      "fn": 30,
+      "confusion_matrix": [
+        [
+          688,
+          51
+        ],
+        [
+          30,
+          79
+        ]
+      ]
+    },
+    "best_f1": {
+      "threshold": 0.35,
+      "precision": 0.593103,
+      "recall": 0.788991,
+      "positive_f1": 0.677165,
+      "macro_f1": 0.81015,
+      "accuracy": 0.903302,
+      "tp": 86,
+      "tn": 680,
+      "fp": 59,
+      "fn": 23,
+      "confusion_matrix": [
+        [
+          680,
+          59
+        ],
+        [
+          23,
+          86
+        ]
+      ]
+    },
+    "best_precision_recall_ge_0.50": {
+      "threshold": 0.55,
+      "precision": 0.617188,
+      "recall": 0.724771,
+      "positive_f1": 0.666667,
+      "macro_f1": 0.80626,
+      "accuracy": 0.90684,
+      "tp": 79,
+      "tn": 690,
+      "fp": 49,
+      "fn": 30,
+      "confusion_matrix": [
+        [
+          690,
+          49
+        ],
+        [
+          30,
+          79
+        ]
+      ]
+    }
+  },
+  "baseline_vs_experimental_test_performance": {
+    "baseline_len96_t0.50": {
+      "threshold": 0.5,
+      "precision": 0.525,
+      "recall": 0.577982,
+      "positive_f1": 0.550218,
+      "macro_f1": 0.743495,
+      "accuracy": 0.889128,
+      "tp": 63,
+      "tn": 763,
+      "fp": 57,
+      "fn": 46,
+      "confusion_matrix": [
+        [
+          763,
+          57
+        ],
+        [
+          46,
+          63
+        ]
+      ]
+    },
+    "v2_len128_frozen_thresholds": {
+      "0.50": {
+        "threshold": 0.5,
+        "precision": 0.548148,
+        "recall": 0.678899,
+        "positive_f1": 0.606557,
+        "macro_f1": 0.773539,
+        "accuracy": 0.896663,
+        "tp": 74,
+        "tn": 759,
+        "fp": 61,
+        "fn": 35,
+        "confusion_matrix": [
+          [
+            759,
+            61
+          ],
+          [
+            35,
+            74
+          ]
+        ]
+      },
+      "0.35": {
+        "threshold": 0.35,
+        "precision": 0.536913,
+        "recall": 0.733945,
+        "positive_f1": 0.620155,
+        "macro_f1": 0.779453,
+        "accuracy": 0.89451,
+        "tp": 80,
+        "tn": 751,
+        "fp": 69,
+        "fn": 29,
+        "confusion_matrix": [
+          [
+            751,
+            69
+          ],
+          [
+            29,
+            80
+          ]
+        ]
+      },
+      "0.55": {
+        "threshold": 0.55,
+        "precision": 0.565891,
+        "recall": 0.669725,
+        "positive_f1": 0.613445,
+        "macro_f1": 0.778328,
+        "accuracy": 0.900969,
+        "tp": 73,
+        "tn": 764,
+        "fp": 56,
+        "fn": 36,
+        "confusion_matrix": [
+          [
+            764,
+            56
+          ],
+          [
+            36,
+            73
+          ]
+        ]
+      }
+    },
+    "controlled_sequence_length_comparison": {
+      "v2_max_len_96_at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.548148,
+        "recall": 0.678899,
+        "positive_f1": 0.606557,
+        "macro_f1": 0.773539,
+        "accuracy": 0.896663,
+        "tp": 74,
+        "tn": 759,
+        "fp": 61,
+        "fn": 35,
+        "confusion_matrix": [
+          [
+            759,
+            61
+          ],
+          [
+            35,
+            74
+          ]
+        ]
+      },
+      "baseline_max_len_128_at_0.50": {
+        "threshold": 0.5,
+        "precision": 0.525,
+        "recall": 0.577982,
+        "positive_f1": 0.550218,
+        "macro_f1": 0.743495,
+        "accuracy": 0.889128,
+        "tp": 63,
+        "tn": 763,
+        "fp": 57,
+        "fn": 46,
+        "confusion_matrix": [
+          [
+            763,
+            57
+          ],
+          [
+            46,
+            63
+          ]
+        ]
+      }
+    }
+  },
+  "calibration_comparison": {
+    "ece_method": "10 equal-width bins over [0.0, 1.0]",
+    "baseline_max_len_96": {
+      "average_precision": 0.547524,
+      "brier_score": 0.102643,
+      "ece": 0.101274,
+      "n_bins": 10,
+      "bins": [
+        {
+          "bin": "[0.0, 0.1]",
+          "count": 794,
+          "avg_conf": 0.0045,
+          "frac_pos": 0.0504
+        },
+        {
+          "bin": "[0.1, 0.2]",
+          "count": 5,
+          "avg_conf": 0.1571,
+          "frac_pos": 0.6
+        },
+        {
+          "bin": "[0.2, 0.3]",
+          "count": 4,
+          "avg_conf": 0.2831,
+          "frac_pos": 0.25
+        },
+        {
+          "bin": "[0.3, 0.4]",
+          "count": 4,
+          "avg_conf": 0.3328,
+          "frac_pos": 0.5
+        },
+        {
+          "bin": "[0.4, 0.5]",
+          "count": 2,
+          "avg_conf": 0.4544,
+          "frac_pos": 0.0
+        },
+        {
+          "bin": "[0.5, 0.6]",
+          "count": 4,
+          "avg_conf": 0.5417,
+          "frac_pos": 0.25
+        },
+        {
+          "bin": "[0.6, 0.7]",
+          "count": 4,
+          "avg_conf": 0.6771,
+          "frac_pos": 1.0
+        },
+        {
+          "bin": "[0.7, 0.8]",
+          "count": 2,
+          "avg_conf": 0.7396,
+          "frac_pos": 0.5
+        },
+        {
+          "bin": "[0.8, 0.9]",
+          "count": 5,
+          "avg_conf": 0.8354,
+          "frac_pos": 0.4
+        },
+        {
+          "bin": "[0.9, 1.0]",
+          "count": 105,
+          "avg_conf": 0.9871,
+          "frac_pos": 0.5238
+        }
+      ]
+    },
+    "v2_full_max_len_128": {
+      "average_precision": 0.638427,
+      "brier_score": 0.081427,
+      "ece": 0.06146,
+      "n_bins": 10,
+      "bins": [
+        {
+          "bin": "[0.0, 0.1]",
+          "count": 722,
+          "avg_conf": 0.0161,
+          "frac_pos": 0.0235
+        },
+        {
+          "bin": "[0.1, 0.2]",
+          "count": 43,
+          "avg_conf": 0.1394,
+          "frac_pos": 0.186
+        },
+        {
+          "bin": "[0.2, 0.3]",
+          "count": 11,
+          "avg_conf": 0.2332,
+          "frac_pos": 0.2727
+        },
+        {
+          "bin": "[0.3, 0.4]",
+          "count": 9,
+          "avg_conf": 0.3541,
+          "frac_pos": 0.5556
+        },
+        {
+          "bin": "[0.4, 0.5]",
+          "count": 9,
+          "avg_conf": 0.4463,
+          "frac_pos": 0.2222
+        },
+        {
+          "bin": "[0.5, 0.6]",
+          "count": 12,
+          "avg_conf": 0.5554,
+          "frac_pos": 0.1667
+        },
+        {
+          "bin": "[0.6, 0.7]",
+          "count": 5,
+          "avg_conf": 0.646,
+          "frac_pos": 0.4
+        },
+        {
+          "bin": "[0.7, 0.8]",
+          "count": 10,
+          "avg_conf": 0.7302,
+          "frac_pos": 0.6
+        },
+        {
+          "bin": "[0.8, 0.9]",
+          "count": 20,
+          "avg_conf": 0.8603,
+          "frac_pos": 0.4
+        },
+        {
+          "bin": "[0.9, 1.0]",
+          "count": 88,
+          "avg_conf": 0.9666,
+          "frac_pos": 0.6364
+        }
+      ]
+    }
+  },
+  "false_positive_and_negative_analysis": {
+    "false_positives_prob_gt_0.90_count": 32,
+    "false_positives_prob_gt_0.90_samples": [
+      {
+        "sentence": "We have a motion.",
+        "v2_prob_len128": 0.975993
+      },
+      {
+        "sentence": "I think that motion carries that was three a an hour here in regards to three B, which is the recommendation to accept the investment report for the quarter ending June 30th, 2017.",
+        "v2_prob_len128": 0.94713
+      },
+      {
+        "sentence": "With the exception of Council Bill 430, which establishes a capital grant fund as part of the intergovernmental agreement regarding I-70, East Project Council will vote to pass Companion Bill 430 later tonight after the conclusion of the one hour courtesy public hearing on Council Bill 381 as amended approving the intergovernmental agreement regarding Montclair and Park Hill Basin drainage improvement and I-70 transportation enhancements.",
+        "v2_prob_len128": 0.952533
+      },
+      {
+        "sentence": "Council secretary let the record reflect that all written testimony, both in favor and in opposition of Council Bill 888 has been read by each member of Council and all written testimony will be submitted to the official record of the hearing.",
+        "v2_prob_len128": 0.940418
+      },
+      {
+        "sentence": "So that's why we need council approval to have the 125,000 come into play.",
+        "v2_prob_len128": 0.953971
+      },
+      {
+        "sentence": "We're ready to go.",
+        "v2_prob_len128": 0.948355
+      },
+      {
+        "sentence": "And what I'd like to do is just simply update the commission with new information as as it was mentioned by the council member, we had a major gas leak.",
+        "v2_prob_len128": 0.975409
+      },
+      {
+        "sentence": "Your charter should give should guide decision making in conformance with state law.",
+        "v2_prob_len128": 0.947576
+      },
+      {
+        "sentence": "And now we're going to start with a staff presentation.",
+        "v2_prob_len128": 0.983941
+      },
+      {
+        "sentence": "Report from Financial Management Recommendation to declare ordinance approving and adopting the official budget of the City of Long Beach for the fiscal year 2018 2019.",
+        "v2_prob_len128": 0.990127
+      }
+    ],
+    "false_negatives_prob_lt_0.10_count": 17,
+    "false_negatives_prob_lt_0.10_samples": [
+      {
+        "sentence": "We're able to do bike lanes and finish lots of other little projects, were able to look at street signs and look at truck routes and get funding to do a health impact assessment.",
+        "v2_prob_len128": 0.03113
+      },
+      {
+        "sentence": "This item forward, this friendly amendment.",
+        "v2_prob_len128": 0.068964
+      },
+      {
+        "sentence": "And signed between now and then.",
+        "v2_prob_len128": 0.019597
+      },
+      {
+        "sentence": "Fails the lack of a second.",
+        "v2_prob_len128": 0.010065
+      },
+      {
+        "sentence": "We did a community needs survey.",
+        "v2_prob_len128": 0.084056
+      },
+      {
+        "sentence": "Judy, if someone else is here that I didn't see.",
+        "v2_prob_len128": 0.007648
+      },
+      {
+        "sentence": "Is there is there a mechanism to increase the number of vouchers for the hotel stay?",
+        "v2_prob_len128": 0.020253
+      },
+      {
+        "sentence": "And said that there are a couple of proceedings that would be of interest and that would likely result in some action.",
+        "v2_prob_len128": 0.087736
+      },
+      {
+        "sentence": "There are requirements that we report.",
+        "v2_prob_len128": 0.020667
+      },
+      {
+        "sentence": "Today we are putting our values of wanting to lift up every worker and protect every worker in this city into action.",
+        "v2_prob_len128": 0.044388
+      }
+    ]
+  },
+  "end_to_end_performance_comparison": {
+    "checkpoint_verification": {
+      "v2_model_dir": "models\\action_classifier_v2_full",
+      "v2_safetensors_sha256": "918a10b45bbe3332ea59f1d3210f0c08f25393b54f170e5aadda5e6c696cda87",
+      "baseline_safetensors_sha256": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+      "distinct_from_baseline": true
+    },
+    "baseline_0.50": {
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "v2_0.50": {
+      "total_predicted_tasks": 36,
+      "task_detection": {
+        "tp": 17,
+        "fp": 19,
+        "fn": 3,
+        "precision": 0.4722,
+        "recall": 0.85,
+        "f1": 0.6071
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "error_analysis_vs_baseline": {
+        "previously_incorrect_tasks_no_longer_generated": [
+          {
+            "conversation_id": "H17",
+            "description": "Today or ?"
+          }
+        ],
+        "previously_missed_tasks_now_detected": [],
+        "previously_correct_tasks_lost": [],
+        "remaining_false_positives": [
+          {
+            "conversation_id": "H02",
+            "description": "Don't deploy anything before approval"
+          },
+          {
+            "conversation_id": "H03",
+            "description": "Keep working on it"
+          },
+          {
+            "conversation_id": "H04",
+            "description": "Take care of that"
+          },
+          {
+            "conversation_id": "H04",
+            "description": "We can discuss that after lunch"
+          },
+          {
+            "conversation_id": "H05",
+            "description": "Do both"
+          },
+          {
+            "conversation_id": "H07",
+            "description": "I can finish it next week instead"
+          },
+          {
+            "conversation_id": "H07",
+            "description": "Move the dashboard deadline to"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "Let's think about it next sprint"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "Maybe adding email alerts would be nice"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "We could switch to PostgreSQL someday"
+          },
+          {
+            "conversation_id": "H11",
+            "description": "I can review them once they're ready"
+          },
+          {
+            "conversation_id": "H11",
+            "description": "Send them later today"
+          },
+          {
+            "conversation_id": "H13",
+            "description": "The customer wrote, \"Please reset my password\" in the feedback form"
+          },
+          {
+            "conversation_id": "H14",
+            "description": "Start"
+          },
+          {
+            "conversation_id": "H15",
+            "description": "Someone should investigate the memory leak"
+          },
+          {
+            "conversation_id": "H16",
+            "description": "I can set that up"
+          },
+          {
+            "conversation_id": "H19",
+            "description": "Reminder to prepare the weekly status report"
+          },
+          {
+            "conversation_id": "H20",
+            "description": "We might replace that dependency eventually"
+          },
+          {
+            "conversation_id": "H20",
+            "description": "We should discuss it later"
+          }
+        ],
+        "newly_introduced_false_positives": []
+      }
+    },
+    "v2_selected_best_f1": {
+      "threshold": 0.35,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "error_analysis_vs_baseline": {
+        "previously_incorrect_tasks_no_longer_generated": [
+          {
+            "conversation_id": "H17",
+            "description": "Today or ?"
+          }
+        ],
+        "previously_missed_tasks_now_detected": [],
+        "previously_correct_tasks_lost": [],
+        "remaining_false_positives": [
+          {
+            "conversation_id": "H02",
+            "description": "Don't deploy anything before approval"
+          },
+          {
+            "conversation_id": "H03",
+            "description": "Keep working on it"
+          },
+          {
+            "conversation_id": "H04",
+            "description": "Take care of that"
+          },
+          {
+            "conversation_id": "H04",
+            "description": "We can discuss that after lunch"
+          },
+          {
+            "conversation_id": "H05",
+            "description": "Do both"
+          },
+          {
+            "conversation_id": "H07",
+            "description": "I can finish it next week instead"
+          },
+          {
+            "conversation_id": "H07",
+            "description": "Move the dashboard deadline to"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "Let's think about it next sprint"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "Maybe adding email alerts would be nice"
+          },
+          {
+            "conversation_id": "H10",
+            "description": "We could switch to PostgreSQL someday"
+          },
+          {
+            "conversation_id": "H11",
+            "description": "I can review them once they're ready"
+          },
+          {
+            "conversation_id": "H11",
+            "description": "Send them later today"
+          },
+          {
+            "conversation_id": "H13",
+            "description": "The customer wrote, \"Please reset my password\" in the feedback form"
+          },
+          {
+            "conversation_id": "H14",
+            "description": "Start"
+          },
+          {
+            "conversation_id": "H15",
+            "description": "Someone should investigate the memory leak"
+          },
+          {
+            "conversation_id": "H16",
+            "description": "I can set that up"
+          },
+          {
+            "conversation_id": "H19",
+            "description": "Reminder to prepare the weekly status report"
+          },
+          {
+            "conversation_id": "H20",
+            "description": "We might replace that dependency eventually"
+          },
+          {
+            "conversation_id": "H20",
+            "description": "We should discuss it later"
+          }
+        ],
+        "newly_introduced_false_positives": [
+          {
+            "conversation_id": "H08",
+            "description": "The authentication endpoint is ready for QA"
+          }
+        ]
+      }
+    }
+  },
+  "checkpoint_verification": {
+    "v2_model_dir": "models\\action_classifier_v2_full",
+    "v2_safetensors_sha256": "918a10b45bbe3332ea59f1d3210f0c08f25393b54f170e5aadda5e6c696cda87",
+    "baseline_safetensors_sha256": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+    "distinct_from_baseline": true
+  },
+  "regression_test_results": {
+    "command": "python -m pytest tests/ -q",
+    "passed": 56,
+    "failed": 0,
+    "duration_seconds": 9.45
+  },
+  "files_created": [
+    "training/train_action_classifier_v2.py",
+    "training/evaluate_v2_experiment.py",
+    "models/action_classifier_v2_full/",
+    "data/evaluation/v2/full_dataset_training/dataset_integrity_report.json",
+    "data/evaluation/v2/full_dataset_training/smoke_test_report.json",
+    "data/evaluation/v2/full_dataset_training/training_history.csv",
+    "data/evaluation/v2/full_dataset_training/training_report.json",
+    "data/evaluation/v2/full_dataset_training/validation_threshold_results.csv",
+    "data/evaluation/v2/full_dataset_training/test_evaluation_report.json",
+    "data/evaluation/v2/full_dataset_training/test_predictions.csv",
+    "data/evaluation/v2/full_dataset_training/calibration_comparison.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_threshold_0.50.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_selected_threshold.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_comparison.json",
+    "data/evaluation/v2/full_dataset_training/e2_final_report.json"
+  ],
+  "warnings_limitations_deviations": [
+    "Offline environment: HF_HUB_OFFLINE=1 used so transformers loaded cached distilbert-base-uncased weights without Hub network retries.",
+    "Aspirational test/E2E targets (>=65% binary P/R/F1; >=60% E2E precision) were only partially met (test recall 67.89%-73.39% met target; test precision 53.69%-56.59% and F1 60.66%-62.02% improved over baseline but fell short of 65%).",
+    "Remaining E2E false positives (19 at t=0.50) are largely driven by discourse-level phenomena (suggestions, negations, quoted speech, vague plans) that discourse_engine.py classifies as UNKNOWN, plus AI-drafted gold annotations requiring human review.",
+    "Production action_pipeline.py was NOT modified; models/action_classifier_v2_full/ is experimental only."
+  ]
+}

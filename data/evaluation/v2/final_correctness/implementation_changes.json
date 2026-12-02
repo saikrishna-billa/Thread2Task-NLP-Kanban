@@ -1,0 +1,23 @@
+{
+  "preserved_reference_files": [
+    "discourse_refinement_v2.py",
+    "action_pipeline.py",
+    "discourse_engine.py",
+    "context_engine.py",
+    "task_state_engine.py",
+    "app.py",
+    "kanban_app.py"
+  ],
+  "new_or_updated_files": [
+    "discourse_refinement_e6.py",
+    "training/run_e6_1_experiment.py",
+    "tests/test_e6_refinements.py"
+  ],
+  "key_fixes": [
+    "Chronological single-pass task creation + structured state updates (deadline mods, postponement, progress, completion, cancellation, reassignment, future start intention without premature IN_PROGRESS).",
+    "Task enrichment at creation time so updates are not overwritten and assignee/due_date safeguards see populated fields.",
+    "Distinct-action pronoun handling vs acceptance with ambiguity retention for review.",
+    "Conservative compound-task splitting with shared prefix/deadline preservation and pronoun object resolution.",
+    "Honest incorrect_merges reporting (null/UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS on 20-conv benchmark; 0 on annotated functional tests)."
+  ]
+}

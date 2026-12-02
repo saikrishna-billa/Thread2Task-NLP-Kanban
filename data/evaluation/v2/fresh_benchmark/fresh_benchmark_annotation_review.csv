@@ -1,0 +1,126 @@
+conversation_id,category,domain,transcript,gold_task_id,gold_description,assignee,due_date,status,source_messages,expected_links,annotation_rationale,ambiguity_note,reviewer_decision,reviewer_notes
+FB01,Explicit assignments and requests,Academic project,"[2026-12-07 09:00] Priya: Good morning everyone, let's check our capstone milestones.
+[2026-12-07 09:02] Priya: Rohan, please upload the dataset ethics form by Wednesday.
+[2026-12-07 09:04] Rohan: The campus portal was slow last night.",FB01_T1,Upload the dataset ethics form,Rohan,2026-12-09,TODO,m0002,{},Explicit polite request directed to Rohan with Wednesday deadline; greeting and portal remark are non-actionable.,,PENDING,
+FB02,Explicit assignments and requests,Event organization,"[2026-12-07 10:00] Elena: Could you confirm the catering headcount with the vendor, Marcus?
+[2026-12-07 10:03] Marcus: What is our maximum budget per person?
+[2026-12-07 10:05] Elena: Twenty-five dollars per guest.",FB02_T1,Confirm the catering headcount with the vendor,Marcus,,TODO,m0001,{},Direct request to Marcus; follow-up budget question and answer are informational.,,PENDING,
+FB03,Explicit assignments and requests,Software development,"[2026-12-07 11:00] Sana: Tariq has been assigned to audit the OAuth token refresh flow.
+[2026-12-07 11:02] Claire: Can you also share the staging logs by 2026-12-10, Devon?
+[2026-12-07 11:04] Tariq: Makes sense.",FB03_T1,Audit the OAuth token refresh flow,Tariq,,TODO,m0001,{},Explicit passive assignment to Tariq.,,PENDING,
+FB03,Explicit assignments and requests,Software development,"[2026-12-07 11:00] Sana: Tariq has been assigned to audit the OAuth token refresh flow.
+[2026-12-07 11:02] Claire: Can you also share the staging logs by 2026-12-10, Devon?
+[2026-12-07 11:04] Tariq: Makes sense.",FB03_T2,Share the staging logs,Devon,2026-12-10,TODO,m0002,{},Explicit request to Devon with ISO date.,,PENDING,
+FB04,Explicit assignments and requests,General workplace,"[2026-12-07 14:00] Hana: Please book the main conference room for Thursday morning.
+[2026-12-07 14:02] Lucas: The projector in Room B was flickering yesterday.",FB04_T1,Book the main conference room for Thursday morning,,2026-12-10,TODO,m0001,{},Explicit request without a named assignee; Thursday resolves to 2026-12-10.,Unassigned group request; assignee left null.,PENDING,
+FB05,Explicit assignments and requests,Academic project,"[2026-12-07 15:00] Meera: Noah, draft the poster abstract by Friday.
+[2026-12-07 15:02] Noah: When is the departmental print shop open?
+[2026-12-07 15:05] Meera: Until 4 PM on weekdays.",FB05_T1,Draft the poster abstract,Noah,2026-12-11,TODO,m0001,{},Direct imperative assignment to Noah with Friday deadline.,,PENDING,
+FB06,Personal commitments,Software development,"[2026-12-08 09:10] Zara: I'll benchmark the PostgreSQL query latency tonight.
+[2026-12-08 09:12] Ben: Our production traffic spiked at midnight.",FB06_T1,Benchmark the PostgreSQL query latency,Zara,,TODO,m0001,{},First-person commitment by Zara introducing a new task.,,PENDING,
+FB07,Personal commitments,Event organization,"[2026-12-08 10:15] Kavya: I'm going to order the name badges by Thursday.
+[2026-12-08 10:18] Owen: Last year's lanyards are still in storage.",FB07_T1,Order the name badges,Kavya,2026-12-10,TODO,m0001,{},First-person commitment by Kavya with Thursday deadline.,,PENDING,
+FB08,Personal commitments,General workplace,"[2026-12-08 11:20] Priya: I will circulate the Q1 travel policy summary tomorrow.
+[2026-12-08 11:22] Rohan: Thanks, that's helpful.",FB08_T1,Circulate the Q1 travel policy summary,Priya,2026-12-09,TODO,m0001,{},Explicit personal commitment with tomorrow deadline.,,PENDING,
+FB09,Personal commitments,Academic project,"[2026-12-08 13:00] Elena: I promise to proofread the literature review section by 2026-12-12.
+[2026-12-08 13:03] Marcus: Good point, the citations look dense.",FB09_T1,Proofread the literature review section,Elena,2026-12-12,TODO,m0001,{},Explicit promise/commitment by Elena.,,PENDING,
+FB10,Personal commitments,Software development,"[2026-12-08 16:00] Sana: I'll rotate the staging API keys before Friday.
+[2026-12-08 16:02] Tariq: I'll start working on the CI cache cleanup tomorrow.",FB10_T1,Rotate the staging API keys,Sana,2026-12-11,TODO,m0001,{},Commitment by Sana.,,PENDING,
+FB10,Personal commitments,Software development,"[2026-12-08 16:00] Sana: I'll rotate the staging API keys before Friday.
+[2026-12-08 16:02] Tariq: I'll start working on the CI cache cleanup tomorrow.",FB10_T2,Work on the CI cache cleanup,Tariq,2026-12-09,TODO,m0002,{},Future start intention by Tariq remains TODO.,Future start intention with 'tomorrow' deadline; status remains TODO.,PENDING,
+FB11,Suggestions and non-actionable discussions,Software development,"[2026-12-09 09:00] Claire: Maybe we could migrate the docs to MkDocs someday.
+[2026-12-09 09:02] Devon: What if we also added dark mode to the admin portal?
+[2026-12-09 09:04] Sana: I agree, that would look cleaner.",,,,,,,,Zero gold tasks in conversation.,,PENDING,
+FB12,Suggestions and non-actionable discussions,Event organization,"[2026-12-09 10:00] Hana: Hello everyone, let's review our event agenda.
+[2026-12-09 10:03] Lucas: Perhaps we could invite an alumni panel.
+[2026-12-09 10:05] Meera: We can discuss that after lunch.",,,,,,,,Zero gold tasks in conversation.,,PENDING,
+FB13,Suggestions and non-actionable discussions,General workplace,"[2026-12-09 11:00] Noah: Don't send the client invoice before finance signs off.
+[2026-12-09 11:02] Zara: The vendor replied yesterday about the holiday schedule.",,,,,,,,Zero gold tasks in conversation.,,PENDING,
+FB14,Suggestions and non-actionable discussions,Academic project,"[2026-12-09 14:00] Ben: Someone should probably check the lab printer toner eventually.
+[2026-12-09 14:02] Kavya: Let's think about the demo layout next week.",,,,,,,,Zero gold tasks in conversation.,,PENDING,
+FB15,Suggestions and non-actionable discussions,Software development,"[2026-12-09 15:30] Owen: We might want to upgrade Node.js later this quarter.
+[2026-12-09 15:32] Priya: How many microservices are still on Node 18?
+[2026-12-09 15:35] Owen: Three internal services.",,,,,,,,Zero gold tasks in conversation.,,PENDING,
+FB16,Compound and multiple tasks,Software development,"[2026-12-10 09:00] Rohan: Please update the API changelog and tag the v2.1 release by Friday.
+[2026-12-10 09:02] Elena: Nice, users have been waiting for that.",FB16_T1,Update the API changelog,,2026-12-11,TODO,m0001,{},First independent obligation in compound request.,,PENDING,
+FB16,Compound and multiple tasks,Software development,"[2026-12-10 09:00] Rohan: Please update the API changelog and tag the v2.1 release by Friday.
+[2026-12-10 09:02] Elena: Nice, users have been waiting for that.",FB16_T2,Tag the v2.1 release,,2026-12-11,TODO,m0001,{},Second independent obligation sharing Friday deadline.,,PENDING,
+FB17,Compound and multiple tasks,Event organization,"[2026-12-10 10:00] Marcus: Sana, print the workshop handouts and reserve the AV cart.
+[2026-12-10 10:03] Tariq: I'll test the auditorium microphones.",FB17_T1,Print the workshop handouts,Sana,,TODO,m0001,{},First clause assigned to Sana.,,PENDING,
+FB17,Compound and multiple tasks,Event organization,"[2026-12-10 10:00] Marcus: Sana, print the workshop handouts and reserve the AV cart.
+[2026-12-10 10:03] Tariq: I'll test the auditorium microphones.",FB17_T2,Reserve the AV cart,Sana,,TODO,m0001,{},Second clause sharing assignee Sana.,,PENDING,
+FB17,Compound and multiple tasks,Event organization,"[2026-12-10 10:00] Marcus: Sana, print the workshop handouts and reserve the AV cart.
+[2026-12-10 10:03] Tariq: I'll test the auditorium microphones.",FB17_T3,Test the auditorium microphones,Tariq,,TODO,m0002,{},Separate commitment by Tariq.,,PENDING,
+FB18,Compound and multiple tasks,Academic project,"[2026-12-10 11:30] Claire: Devon, write the ablation script.
+[2026-12-10 11:32] Claire: Hana, review the ablation script.
+[2026-12-10 11:34] Claire: Lucas, plot the error bars.",FB18_T1,Write the ablation script,Devon,,TODO,m0001,{},First task (write) assigned to Devon.,,PENDING,
+FB18,Compound and multiple tasks,Academic project,"[2026-12-10 11:30] Claire: Devon, write the ablation script.
+[2026-12-10 11:32] Claire: Hana, review the ablation script.
+[2026-12-10 11:34] Claire: Lucas, plot the error bars.",FB18_T2,Review the ablation script,Hana,,TODO,m0002,{},Distinct action (review) on same object assigned to Hana.,,PENDING,
+FB18,Compound and multiple tasks,Academic project,"[2026-12-10 11:30] Claire: Devon, write the ablation script.
+[2026-12-10 11:32] Claire: Hana, review the ablation script.
+[2026-12-10 11:34] Claire: Lucas, plot the error bars.",FB18_T3,Plot the error bars,Lucas,,TODO,m0003,{},Third independent task assigned to Lucas.,,PENDING,
+FB19,Compound and multiple tasks,General workplace,"[2026-12-10 14:00] Meera: Noah, please check and verify the payroll export.
+[2026-12-10 14:02] Meera: Zara, archive the signed vendor contracts by 2026-12-15.",FB19_T1,Check and verify the payroll export,Noah,,TODO,m0001,{},Coupled verb phrase ('check and verify') on a single deliverable remains one task.,,PENDING,
+FB19,Compound and multiple tasks,General workplace,"[2026-12-10 14:00] Meera: Noah, please check and verify the payroll export.
+[2026-12-10 14:02] Meera: Zara, archive the signed vendor contracts by 2026-12-15.",FB19_T2,Archive the signed vendor contracts,Zara,2026-12-15,TODO,m0002,{},Second task assigned to Zara.,,PENDING,
+FB20,Compound and multiple tasks,Software development,"[2026-12-10 16:00] Ben: Kavya, draft the incident postmortem and share it with engineering.
+[2026-12-10 16:02] Owen: The outage lasted twelve minutes.",FB20_T1,Draft the incident postmortem,Kavya,,TODO,m0001,{},First obligation assigned to Kavya.,,PENDING,
+FB20,Compound and multiple tasks,Software development,"[2026-12-10 16:00] Ben: Kavya, draft the incident postmortem and share it with engineering.
+[2026-12-10 16:02] Owen: The outage lasted twelve minutes.",FB20_T2,Share the incident postmortem with engineering,Kavya,,TODO,m0001,{},Second obligation resolving pronoun 'it' to incident postmortem.,,PENDING,
+FB21,Contextual acceptance and references,General workplace,"[2026-12-11 09:00] Priya: Rohan, please renew the SSL certificate.
+[2026-12-11 09:02] Rohan: Got it, I'm on it.",FB21_T1,Renew the SSL certificate,Rohan,,TODO,m0001|m0002,"{""m0002"": ""FB21_T1""}",Rohan accepts the assigned task in m0002.,,PENDING,
+FB22,Contextual acceptance and references,Software development,"[2026-12-11 10:00] Elena: Can someone update the Docker base image?
+[2026-12-11 10:02] Marcus: I'll take care of that.",FB22_T1,Update the Docker base image,Marcus,,TODO,m0001|m0002,"{""m0002"": ""FB22_T1""}","Marcus accepts the open request in m0002, establishing assignee Marcus.",Assignee inferred from Marcus's contextual acceptance.,PENDING,
+FB23,Contextual acceptance and references,Event organization,"[2026-12-11 11:00] Sana: Tariq, prepare the speaker bios.
+[2026-12-11 11:01] Sana: Claire, order the stage banner.
+[2026-12-11 11:03] Devon: I'll handle it.",FB23_T1,Prepare the speaker bios,Tariq,,TODO,m0001,{},Task assigned to Tariq.,m0003 ('I'll handle it' by Devon) is ambiguous and conflicts with named assignees Tariq and Claire; should be flagged for review rather than merged.,PENDING,
+FB23,Contextual acceptance and references,Event organization,"[2026-12-11 11:00] Sana: Tariq, prepare the speaker bios.
+[2026-12-11 11:01] Sana: Claire, order the stage banner.
+[2026-12-11 11:03] Devon: I'll handle it.",FB23_T2,Order the stage banner,Claire,,TODO,m0002,{},Task assigned to Claire.,m0003 ('I'll handle it' by Devon) is ambiguous and conflicts with named assignees Tariq and Claire; should be flagged for review rather than merged.,PENDING,
+FB24,Contextual acceptance and references,Academic project,"[2026-12-11 13:00] Hana: Lucas, compile the survey responses by Monday.
+[2026-12-11 13:02] Lucas: Yes, I'll compile the survey responses.",FB24_T1,Compile the survey responses,Lucas,2026-12-14,TODO,m0001|m0002,"{""m0002"": ""FB24_T1""}",Lucas confirms the immediately preceding assignment.,,PENDING,
+FB25,Contextual acceptance and references,General workplace,"[2026-12-11 15:00] Meera: The new office chairs are comfortable.
+[2026-12-11 15:01] Noah: I agree.
+[2026-12-11 15:03] Meera: Noah, please submit the facility invoice by 2026-12-16.",FB25_T1,Submit the facility invoice,Noah,2026-12-16,TODO,m0003,{},m0002 is opinion agreement on non-task m0001; only m0003 is a task.,,PENDING,
+FB26,Deadline modifications and reassignment,Software development,"[2026-12-14 09:00] Zara: Ben, finish the webhook retry logic by Wednesday.
+[2026-12-14 09:30] Ben: Move the webhook retry logic deadline to Friday.",FB26_T1,Finish the webhook retry logic,Ben,2026-12-18,TODO,m0001|m0002,"{""m0002"": ""FB26_T1""}",Deadline modified from Wednesday (2026-12-16) to Friday (2026-12-18).,,PENDING,
+FB27,Deadline modifications and reassignment,Academic project,"[2026-12-14 10:00] Kavya: Owen, prepare the bibliography.
+[2026-12-14 10:20] Kavya: Correction: Priya will handle the bibliography, not Owen.",FB27_T1,Prepare the bibliography,Priya,,TODO,m0001|m0002,"{""m0002"": ""FB27_T1""}",Reassigned from Owen to Priya in m0002.,,PENDING,
+FB28,Deadline modifications and reassignment,Event organization,"[2026-12-14 11:00] Rohan: Elena, book the keynote flight by 2026-12-16.
+[2026-12-14 11:15] Elena: Marcus will take over the keynote flight instead.",FB28_T1,Book the keynote flight,Marcus,2026-12-16,TODO,m0001|m0002,"{""m0002"": ""FB28_T1""}",Reassigned from Elena to Marcus while preserving deadline.,,PENDING,
+FB29,Deadline modifications and reassignment,General workplace,"[2026-12-14 14:00] Sana: Tariq, submit the quarterly compliance form by Tuesday.
+[2026-12-14 14:30] Tariq: Push the quarterly compliance form deadline to 2026-12-21.",FB29_T1,Submit the quarterly compliance form,Tariq,2026-12-21,TODO,m0001|m0002,"{""m0002"": ""FB29_T1""}",Deadline updated to explicit ISO date 2026-12-21.,,PENDING,
+FB30,Deadline modifications and reassignment,Software development,"[2026-12-14 16:00] Claire: Devon, migrate the redis cache by tomorrow.
+[2026-12-14 16:10] Devon: I can finish the redis cache next Monday instead.",FB30_T1,Migrate the redis cache,Devon,2026-12-21,TODO,m0001|m0002,"{""m0002"": ""FB30_T1""}",Postponed to next Monday (2026-12-21).,Relative 'next Monday' from 2026-12-14 could be interpreted as 2026-12-21.,PENDING,
+FB31,Completion and cancellation,Software development,"[2026-12-15 09:00] Hana: Lucas, patch the CSRF middleware.
+[2026-12-15 10:00] Lucas: I've started working on the CSRF middleware.
+[2026-12-15 11:30] Lucas: The CSRF middleware is complete.",FB31_T1,Patch the CSRF middleware,Lucas,,DONE,m0001|m0002|m0003,"{""m0002"": ""FB31_T1"", ""m0003"": ""FB31_T1""}","Started in m0002, completed in m0003.",,PENDING,
+FB32,Completion and cancellation,Event organization,"[2026-12-15 10:00] Meera: Noah, print the parking passes.
+[2026-12-15 10:45] Meera: Cancel the parking passes.",FB32_T1,Print the parking passes,Noah,,CANCELLED,m0001|m0002,"{""m0002"": ""FB32_T1""}",Explicitly cancelled in m0002.,,PENDING,
+FB33,Completion and cancellation,Academic project,"[2026-12-15 11:00] Zara: Ben, clean the sensor dataset.
+[2026-12-15 11:20] Ben: I'm still working on the sensor dataset.",FB33_T1,Clean the sensor dataset,Ben,,IN_PROGRESS,m0001|m0002,"{""m0002"": ""FB33_T1""}",Ongoing progress update transitions status to IN_PROGRESS.,,PENDING,
+FB34,Completion and cancellation,General workplace,"[2026-12-15 13:00] Kavya: Owen, draft the vendor RFP.
+[2026-12-15 14:00] Kavya: We no longer need the vendor RFP.",FB34_T1,Draft the vendor RFP,Owen,,CANCELLED,m0001|m0002,"{""m0002"": ""FB34_T1""}",Cancelled via 'no longer need' construction.,,PENDING,
+FB35,Completion and cancellation,Software development,"[2026-12-15 15:00] Priya: Rohan, deploy the metrics exporter.
+[2026-12-15 16:00] Rohan: I've finished the metrics exporter.
+[2026-12-15 16:05] Elena: I'll handle it.",FB35_T1,Deploy the metrics exporter,Rohan,,DONE,m0001|m0002,"{""m0002"": ""FB35_T1""}",Completed in m0002; m0003 after DONE must not reopen or steal ownership.,m0003 occurs after task is DONE and by a different speaker; should be rejected/reviewed.,PENDING,
+FB36,"Mixed, difficult conversations",Software development,"[2026-12-16 09:00] Marcus: The reviewer wrote, ""Please add an ablation table"" in the feedback.
+[2026-12-16 09:02] Sana: If the unit tests pass, Tariq will publish the package.
+[2026-12-16 09:05] Claire: Maybe we could also rewrite the README later.",FB36_T1,Publish the package,Tariq,,TODO,m0002,{},Firm conditional assignment to Tariq; m0001 is quoted speech and m0003 is an unconfirmed suggestion.,,PENDING,
+FB37,"Mixed, difficult conversations",General workplace,"[2026-12-16 10:00] Devon: Hana, prepare the monthly expense summary by Friday.
+[2026-12-16 10:10] Hana: Got it.
+[2026-12-16 11:00] Devon: Hana, reminder to prepare the monthly expense summary by Friday.
+[2026-12-16 11:05] Lucas: Did we get receipts from travel?",FB37_T1,Prepare the monthly expense summary,Hana,2026-12-18,TODO,m0001|m0002|m0003,"{""m0002"": ""FB37_T1"", ""m0003"": ""FB37_T1""}",Single task; m0002 is acceptance and m0003 is a duplicate reminder.,,PENDING,
+FB38,"Mixed, difficult conversations",Event organization,"[2026-12-16 13:00] Meera: Don't unlock the registration form before noon.
+[2026-12-16 13:02] Noah: Zara, don't forget to send the sponsor welcome packet by Thursday.
+[2026-12-16 13:04] Ben: What time do doors open?",FB38_T1,Send the sponsor welcome packet,Zara,2026-12-17,TODO,m0002,{},m0001 is a negative constraint; m0002 is a positive reminder ('don't forget to') creating an obligation for Zara.,,PENDING,
+FB39,"Mixed, difficult conversations",Academic project,"[2026-12-16 14:30] Kavya: Owen, write the user study protocol.
+[2026-12-16 14:32] Priya: I can review it once it's ready.
+[2026-12-16 14:35] Owen: I'll start working on the user study protocol tomorrow.",FB39_T1,Write the user study protocol,Owen,,TODO,m0001|m0003,"{""m0003"": ""FB39_T1""}",Written by Owen; m0003 is a future start intention so status remains TODO.,,PENDING,
+FB39,"Mixed, difficult conversations",Academic project,"[2026-12-16 14:30] Kavya: Owen, write the user study protocol.
+[2026-12-16 14:32] Priya: I can review it once it's ready.
+[2026-12-16 14:35] Owen: I'll start working on the user study protocol tomorrow.",FB39_T2,Review the user study protocol,Priya,,TODO,m0002,{},Distinct action (review) by Priya on the user study protocol.,"Pronoun 'it' refers to user study protocol, but conditional on readiness.",PENDING,
+FB40,"Mixed, difficult conversations",General workplace,"[2026-12-16 16:00] Rohan: Good morning everyone, let's go over our meeting agenda.
+[2026-12-16 16:02] Elena: We should consider switching to a quarterly newsletter.
+[2026-12-16 16:04] Marcus: The client said, ""Please resend the invoice"" last week.",,,,,,,,Zero gold tasks in conversation.,,PENDING,

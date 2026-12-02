@@ -1,0 +1,223 @@
+{
+  "experiment": "E5_discourse_and_contextual_decision_refinement",
+  "configuration": {
+    "classifier": "models/action_classifier_v2_full/",
+    "action_threshold": 0.5,
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "duplicate_threshold": 0.78,
+    "context_threshold": 0.65
+  },
+  "implementation_audit": {
+    "why_non_tasks_become_kanban_tasks": [
+      "1) discourse_engine.py has narrow regexes (51/59 benchmark messages = UNKNOWN), so suggestions (Maybe..., We could..., We might..., Let us think...), quoted speech, clarifications, and vague plans fall through to ActionPipeline.decide() where prob >= 0.50 -> CREATE_CANDIDATE.",
+      "2) context_engine.is_task_evidence() promotes decision==CREATE_CANDIDATE OR (decision==REVIEW and intent==ASSIGNMENT) to tasks.",
+      "3) task_state_engine.detect_event() only recognizes 8 rigid regexes; deadline modifications (move deadline to...), informal progress (keep working on it), and vague postponements (finish it next week instead) are not caught as state updates and fall through to task creation.",
+      "4) context_engine.consolidate_tasks() only links bare acknowledgments within 2 turns and matching commitments within 1 turn; multi-turn continuations or pronoun references (I can set that up, I will start tomorrow, I can review them once ready) become standalone tasks.",
+      "5) Negated instructions (Do not deploy...) are not distinguished from positive tasks by discourse_engine or ActionPipeline."
+    ],
+    "how_REVIEW_is_handled": {
+      "ActionPipeline.decide": "SUGGESTION -> REVIEW; ASSIGNMENT/COMMITMENT/REQUEST with prob < threshold -> REVIEW.",
+      "context_engine.is_task_evidence": "REVIEW + ASSIGNMENT -> True (creates task with needs_review=True); REVIEW + SUGGESTION/COMMITMENT/REQUEST -> False (dropped from tasks)."
+    },
+    "semantic_matcher_weaknesses_identified": [
+      "1) Single-task pronoun linking bypassed speaker/assignee/status/compatibility checks.",
+      "2) Single-task pronoun heuristic returned top_similarity=1.0 without embedding calculation.",
+      "3) Reminder phrases like dont forget to triggered NEGATION_MISMATCH.",
+      "4) Generic nouns (task, item, work, issue, thing, update, report) could satisfy object overlap.",
+      "5) Empty contextual queries were not explicitly guarded before retrieval.",
+      "6) local_files_only=True silently fell back to network download on OSError.",
+      "7) Duplicate detection and contextual reference counters could conflate counts.",
+      "8) Same match could be double-counted across duplicate and context counters."
+    ]
+  },
+  "independent_functional_tests": {
+    "note": "Developer-authored functional tests (not independent human-annotated research data; zero overlap with 20-conv benchmark).",
+    "total_cases": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "end_to_end_5way_comparison": {
+    "A_original_v1": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 0,
+      "contextual_references_resolved": 0,
+      "incorrect_merges": 0,
+      "review_candidates_held": 0,
+      "latency_seconds": 0.126
+    },
+    "B_e2_original_rules": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 36,
+      "task_detection": {
+        "tp": 17,
+        "fp": 19,
+        "fn": 3,
+        "precision": 0.4722,
+        "recall": 0.85,
+        "f1": 0.6071
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 0,
+      "contextual_references_resolved": 0,
+      "incorrect_merges": 0,
+      "review_candidates_held": 0,
+      "latency_seconds": 0.125
+    },
+    "C_e4_semantic": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 35,
+      "task_detection": {
+        "tp": 17,
+        "fp": 18,
+        "fn": 3,
+        "precision": 0.4857,
+        "recall": 0.85,
+        "f1": 0.6182
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 1,
+      "contextual_references_resolved": 1,
+      "incorrect_merges": 0,
+      "review_candidates_held": 0,
+      "latency_seconds": 0.265
+    },
+    "D_e5_discourse_only": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 18,
+      "task_detection": {
+        "tp": 17,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.9444,
+        "recall": 0.85,
+        "f1": 0.8947
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 0,
+      "contextual_references_resolved": 5,
+      "incorrect_merges": 0,
+      "review_candidates_held": 7,
+      "latency_seconds": 0.123
+    },
+    "E_e5_discourse_plus_semantic": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 17,
+      "task_detection": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.85,
+        "f1": 0.9189
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 1,
+      "contextual_references_resolved": 6,
+      "incorrect_merges": 0,
+      "review_candidates_held": 7,
+      "latency_seconds": 0.13
+    }
+  },
+  "remaining_errors_in_E": [
+    {
+      "conversation_id": "H05",
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "predicted_count": 1,
+      "comparisons": [
+        {
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true
+        }
+      ],
+      "extra_predicted_tasks": [],
+      "missed_gold_tasks": [
+        "Update the API documentation"
+      ]
+    },
+    {
+      "conversation_id": "H11",
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "predicted_count": 1,
+      "comparisons": [
+        {
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true
+        }
+      ],
+      "extra_predicted_tasks": [],
+      "missed_gold_tasks": [
+        "Review the parser unit tests",
+        "Send the parser unit tests"
+      ]
+    }
+  ],
+  "regression_tests": {
+    "command": "python -m pytest tests/ -q",
+    "total_passed": 67,
+    "failed": 0,
+    "duration_seconds": 14.04
+  },
+  "files_created_or_modified": [
+    "semantic_matcher.py",
+    "discourse_refinement_v2.py",
+    "training/run_e5_discourse_experiment.py",
+    "tests/test_semantic_matcher.py",
+    "data/evaluation/v2/discourse_refinement/implementation_audit.json",
+    "data/evaluation/v2/discourse_refinement/independent_functional_test_report.json",
+    "data/evaluation/v2/discourse_refinement/discourse_decisions.csv",
+    "data/evaluation/v2/discourse_refinement/end_to_end_comparison.json",
+    "data/evaluation/v2/discourse_refinement/regression_test_report.json",
+    "data/evaluation/v2/discourse_refinement/e5_final_report.json"
+  ],
+  "limitations": [
+    "20-conversation benchmark is a starter development benchmark with AI-drafted gold annotations requiring human verification.",
+    "3 remaining FNs (H05 compound do-both and H11 multi-task review-and-send) require multi-task splitting, out of scope for E5.",
+    "Production action_pipeline.py, discourse_engine.py, context_engine.py, and task_state_engine.py remain untouched."
+  ]
+}

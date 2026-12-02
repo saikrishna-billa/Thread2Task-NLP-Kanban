@@ -1,0 +1,6 @@
+# Thread2Task V2 — Training, Evaluation, and Testing Dependencies
+-r requirements.txt
+
+scikit-learn>=1.5.0
+pytest>=8.0.0
+datasets>=2.20.0

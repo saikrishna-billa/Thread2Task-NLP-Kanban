@@ -1,0 +1,219 @@
+{
+  "note": "Developer-authored functional tests (independent of 20-conversation benchmark wording).",
+  "total_cases": 8,
+  "passed": 8,
+  "failed": 0,
+  "total_incorrect_merges": 0,
+  "cases": [
+    {
+      "case_id": "E6_FUNC_01_multi_action_same_object",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Write the migration guide",
+          "assignee": "Omar",
+          "due": null,
+          "status": "TODO"
+        },
+        {
+          "id": "t0002",
+          "desc": "Review the migration guide",
+          "assignee": "Nina",
+          "due": null,
+          "status": "TODO"
+        },
+        {
+          "id": "t0003",
+          "desc": "Send the migration guide to the client",
+          "assignee": "Liam",
+          "due": null,
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": []
+    },
+    {
+      "case_id": "E6_FUNC_02_compound_assignment_shared_deadline",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Update the documentation",
+          "assignee": "Liam",
+          "due": "2026-11-06",
+          "status": "TODO"
+        },
+        {
+          "id": "t0002",
+          "desc": "Publish the release notes",
+          "assignee": "Liam",
+          "due": "2026-11-06",
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": []
+    },
+    {
+      "case_id": "E6_FUNC_03_deadline_modification",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Finish the billing report",
+          "assignee": "Omar",
+          "due": "2026-11-03",
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": []
+    },
+    {
+      "case_id": "E6_FUNC_04_progress_vs_future_intention",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Fix the search index",
+          "assignee": "Liam",
+          "due": null,
+          "status": "IN_PROGRESS"
+        },
+        {
+          "id": "t0002",
+          "desc": "Build the analytics widget",
+          "assignee": "Nina",
+          "due": null,
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": []
+    },
+    {
+      "case_id": "E6_FUNC_05_ambiguous_pronoun_and_conflicting_assignee",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Update the schema",
+          "assignee": "Liam",
+          "due": null,
+          "status": "TODO"
+        },
+        {
+          "id": "t0002",
+          "desc": "Test the webhook",
+          "assignee": "Nina",
+          "due": null,
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": [
+        {
+          "message_id": "m0003",
+          "speaker": "Omar",
+          "text": "I'll handle it.",
+          "intent": "ACCEPTANCE",
+          "reason": "UNRESOLVED_REFERENCE:AMBIGUOUS_PRONOUN_MULTIPLE_TASKS"
+        }
+      ]
+    },
+    {
+      "case_id": "E6_FUNC_06_completed_and_cancelled_chronological",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Fix the search index",
+          "assignee": "Liam",
+          "due": null,
+          "status": "DONE"
+        },
+        {
+          "id": "t0002",
+          "desc": "Prepare the demo script",
+          "assignee": "Nina",
+          "due": null,
+          "status": "CANCELLED"
+        }
+      ],
+      "review_candidates": [
+        {
+          "message_id": "m0003",
+          "speaker": "Omar",
+          "text": "I'll handle it.",
+          "intent": "ACCEPTANCE",
+          "reason": "UNRESOLVED_REFERENCE:TERMINAL_TASK"
+        }
+      ]
+    },
+    {
+      "case_id": "E6_FUNC_07_suggestion_then_approval_and_quoted",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Implement dark mode",
+          "assignee": "Nina",
+          "due": "2026-11-20",
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": [
+        {
+          "message_id": "m0001",
+          "speaker": "Maya",
+          "text": "Maybe we could add dark mode someday.",
+          "intent": "SUGGESTION",
+          "reason": "UNCONFIRMED_SUGGESTION"
+        }
+      ]
+    },
+    {
+      "case_id": "E6_FUNC_08_duplicate_reminder_same_owner",
+      "passed": true,
+      "tasks_count_ok": true,
+      "attribute_checks_ok": true,
+      "review_count_ok": true,
+      "incorrect_merges": 0,
+      "actual_tasks": [
+        {
+          "id": "t0001",
+          "desc": "Prepare the quarterly budget spreadsheet",
+          "assignee": "Omar",
+          "due": "2026-11-10",
+          "status": "TODO"
+        }
+      ],
+      "review_candidates": []
+    }
+  ]
+}

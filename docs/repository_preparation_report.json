@@ -1,0 +1,60 @@
+{
+  "files_created_or_modified_in_e7_1": [
+    ".gitignore (updated)",
+    "requirements.txt (updated: minimal application inference dependencies)",
+    "requirements-train.txt (created: training and evaluation dependencies)",
+    "README.md (rewritten: complete V2 technical documentation)",
+    "docs/github_publication_plan.md (created)",
+    "docs/repository_preparation_report.json (created)"
+  ],
+  "recommended_for_version_control": [
+    "*.py application, inference, training, evaluation, and test files",
+    "README.md, .gitignore, requirements.txt, requirements-train.txt, requirements_v1.txt",
+    "models/*/config.json, metrics.json, tokenizer.json, tokenizer_config.json (metadata only)",
+    "data/evaluation/v2/** (structured evaluation reports and finalized benchmark JSON)",
+    "docs/**"
+  ],
+  "recommended_for_exclusion": [
+    "venv/, .venv/, __pycache__/, .pytest_cache/",
+    "data/raw/, data/processed/ (large corpora and user-generated boards)",
+    "models/**/*.safetensors, models/action_classifier_smoke/",
+    ".env, .streamlit/, *.log"
+  ],
+  "large_file_audit_mb": {
+    "models/action_classifier_v2_full/model.safetensors": 255.43,
+    "models/action_classifier/model.safetensors": 255.43,
+    "models/action_classifier_baseline/model.safetensors": 255.43,
+    "models/action_classifier_smoke/model.safetensors": 255.43,
+    "data/raw/v2_datasets/ami_public_manual_1.6.2.zip": 21.83,
+    "data/processed/v2/ami/ami_dialogue_acts.csv": 17.8
+  },
+  "dependency_audit": {
+    "app_dependencies_file": "requirements.txt",
+    "train_dependencies_file": "requirements-train.txt",
+    "frozen_snapshot_preserved": "requirements_v1.txt",
+    "verified_environment": "Python 3.13.1, torch 2.11.0+cu128, transformers 5.20.1, RTX 2050 4GB"
+  },
+  "model_distribution_requirements": {
+    "v2_checkpoint": "models/action_classifier_v2_full/model.safetensors (255.43 MB, distribute separately)",
+    "v1_checkpoint": "models/action_classifier/model.safetensors (255.43 MB, distribute separately)",
+    "minilm_pretrained": "sentence-transformers/all-MiniLM-L6-v2 (public Hugging Face Hub, pre-cache for offline use)"
+  },
+  "git_status_and_remote": {
+    "current_branch": "master (unborn, 0 commits)",
+    "remote_configured": false,
+    "target_github_repo": "https://github.com/saikrishna-billa/Thread2Task-NLP-Kanban"
+  },
+  "frozen_hash_verification": {
+    "checked": 13,
+    "mismatches": 0
+  },
+  "regression_test_results": {
+    "command": "python -m pytest tests/ -q",
+    "passed": 73,
+    "failed": 0
+  },
+  "remaining_publication_blockers": [
+    "Local workspace has an unborn master branch with no remote; publish via clean staging clone of GitHub repo on a new v2-nlp-upgrade branch.",
+    "Model *.safetensors files (255.43 MB each) must be uploaded separately (e.g. GitHub Release) rather than committed to Git."
+  ]
+}

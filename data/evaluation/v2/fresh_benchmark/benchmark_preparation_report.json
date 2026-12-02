@@ -1,0 +1,113 @@
+{
+  "benchmark_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "number_of_conversations": 40,
+  "number_of_messages": 98,
+  "total_draft_gold_tasks": 45,
+  "category_distribution": {
+    "Explicit assignments and requests": 5,
+    "Personal commitments": 5,
+    "Suggestions and non-actionable discussions": 5,
+    "Compound and multiple tasks": 5,
+    "Contextual acceptance and references": 5,
+    "Deadline modifications and reassignment": 5,
+    "Completion and cancellation": 5,
+    "Mixed, difficult conversations": 5
+  },
+  "domain_distribution": {
+    "Academic project": 9,
+    "Event organization": 8,
+    "Software development": 13,
+    "General workplace": 10
+  },
+  "conversations_without_tasks": [
+    "FB11",
+    "FB12",
+    "FB13",
+    "FB14",
+    "FB15",
+    "FB40"
+  ],
+  "conversations_with_multiple_tasks": [
+    "FB03",
+    "FB10",
+    "FB16",
+    "FB17",
+    "FB18",
+    "FB19",
+    "FB20",
+    "FB23",
+    "FB39"
+  ],
+  "annotation_ambiguities": [
+    {
+      "conversation_id": "FB04",
+      "gold_task_id": "FB04_T1",
+      "note": "Unassigned group request; assignee left null."
+    },
+    {
+      "conversation_id": "FB10",
+      "gold_task_id": "FB10_T2",
+      "note": "Future start intention with 'tomorrow' deadline; status remains TODO."
+    },
+    {
+      "conversation_id": "FB22",
+      "gold_task_id": "FB22_T1",
+      "note": "Assignee inferred from Marcus's contextual acceptance."
+    },
+    {
+      "conversation_id": "FB23",
+      "gold_task_id": null,
+      "note": "m0003 ('I'll handle it' by Devon) is ambiguous and conflicts with named assignees Tariq and Claire; should be flagged for review rather than merged."
+    },
+    {
+      "conversation_id": "FB30",
+      "gold_task_id": "FB30_T1",
+      "note": "Relative 'next Monday' from 2026-12-14 could be interpreted as 2026-12-21."
+    },
+    {
+      "conversation_id": "FB35",
+      "gold_task_id": null,
+      "note": "m0003 occurs after task is DONE and by a different speaker; should be rejected/reviewed."
+    },
+    {
+      "conversation_id": "FB39",
+      "gold_task_id": "FB39_T2",
+      "note": "Pronoun 'it' refers to user study protocol, but conditional on readiness."
+    }
+  ],
+  "duplicate_checks": {
+    "unique_conversation_ids": true,
+    "unique_gold_task_ids": true,
+    "exact_duplicates_within_benchmark": 0,
+    "exact_duplicates_against_dev_benchmark": 0
+  },
+  "frozen_configurations": {
+    "A_original_v1": {
+      "classifier_checkpoint": "models/action_classifier/",
+      "discourse_module": "discourse_engine.py",
+      "context_module": "context_engine.py",
+      "state_module": "task_state_engine.py",
+      "action_threshold": 0.5
+    },
+    "B_e6_1_corrected": {
+      "classifier_checkpoint": "models/action_classifier_v2_full/",
+      "pipeline_module": "discourse_refinement_e6.py",
+      "semantic_matcher_module": "semantic_matcher.py",
+      "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "action_threshold": 0.5,
+      "duplicate_similarity_threshold": 0.78,
+      "context_similarity_threshold": 0.65
+    }
+  },
+  "files_created": [
+    "data/evaluation/v2/fresh_benchmark/frozen_configuration.json",
+    "data/evaluation/v2/fresh_benchmark/benchmark_annotation_guidelines.md",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_gold_draft.json",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_annotation_review.csv",
+    "data/evaluation/v2/fresh_benchmark/benchmark_preparation_report.json"
+  ],
+  "dataset_limitations": [
+    "This is a fresh developer-authored evaluation benchmark, not a naturally collected or externally validated dataset.",
+    "All gold annotations are AI_DRAFT_PENDING_HUMAN_REVIEW and require human review before running the final evaluation."
+  ]
+}

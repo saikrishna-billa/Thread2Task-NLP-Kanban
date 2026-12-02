@@ -1,0 +1,17 @@
+conversation_id,message_id,stage,query_text,candidate_task_ids,top_similarity,compatibility_reason,final_decision
+H02,m0003,duplicate_detection,Don't deploy anything before approval.,t0001,0.426591,BELOW_THRESHOLD,CREATE_NEW_TASK
+H03,m0003,duplicate_detection,Please keep working on it.,t0001,0.175531,BELOW_THRESHOLD,CREATE_NEW_TASK
+H04,m0003,duplicate_detection,We can discuss that after lunch.,t0001,0.042739,BELOW_THRESHOLD,CREATE_NEW_TASK
+H04,m0004,duplicate_detection,I'll take care of that.,t0002|t0001,0.289097,BELOW_THRESHOLD,CREATE_NEW_TASK
+H05,m0002,duplicate_detection,I'll do both.,t0001,0.110677,BELOW_THRESHOLD,CREATE_NEW_TASK
+H07,m0002,duplicate_detection,I can finish it next week instead.,t0001,0.164056,BELOW_THRESHOLD,CREATE_NEW_TASK
+H07,m0003,duplicate_detection,"Okay, move the dashboard deadline to next Tuesday.",t0001|t0002,0.49844,BELOW_THRESHOLD,CREATE_NEW_TASK
+H09,m0002,duplicate_detection,"Arjun, test the login API.",t0001,0.575523,BELOW_THRESHOLD,CREATE_NEW_TASK
+H10,m0002,duplicate_detection,Maybe adding email alerts would be nice.,t0001,0.198687,BELOW_THRESHOLD,CREATE_NEW_TASK
+H10,m0003,duplicate_detection,Let's think about it next sprint.,t0001|t0002,0.253074,BELOW_THRESHOLD,CREATE_NEW_TASK
+H11,m0002,duplicate_detection,I can review them once they're ready.,t0001,0.121547,BELOW_THRESHOLD,CREATE_NEW_TASK
+H11,m0003,duplicate_detection,I'll send them later today.,t0002|t0001,0.452931,BELOW_THRESHOLD,CREATE_NEW_TASK
+H14,m0003,duplicate_detection,I'll start tomorrow.,t0001,0.161313,BELOW_THRESHOLD,CREATE_NEW_TASK
+H16,m0003,duplicate_detection,I can set that up.,t0001,0.061065,BELOW_THRESHOLD,CREATE_NEW_TASK
+H19,m0002,duplicate_detection,"David, reminder to prepare the weekly status report by Thursday.",t0001,0.905735,DUPLICATE_MERGED,MERGED_DUPLICATE
+H20,m0004,duplicate_detection,We should discuss it later.,t0001,0.230136,BELOW_THRESHOLD,CREATE_NEW_TASK

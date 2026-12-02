@@ -1,0 +1,272 @@
+{
+  "experiment": "E4_semantic_task_matching_and_deduplication",
+  "implementation_details": {
+    "module": "semantic_matcher.py",
+    "backbone": "sentence-transformers/all-MiniLM-L6-v2 (via Transformers with attention-mask mean pooling + L2 normalization)",
+    "embedding_dim": 384,
+    "provisional_duplicate_threshold": 0.78,
+    "provisional_context_threshold": 0.65,
+    "tie_margin": 0.05,
+    "safeguards": [
+      "TERMINAL_TASK",
+      "NEGATION_MISMATCH",
+      "CONFLICTING_ASSIGNEES",
+      "CONFLICTING_DEADLINES",
+      "AMBIGUOUS_PRONOUN_REFERENCE",
+      "CONFLICTING_ACTION_VERBS",
+      "DISTINCT_TASK_OBJECTS",
+      "AMBIGUOUS_MULTIPLE_CANDIDATES"
+    ]
+  },
+  "model_verification": {
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "device": "cuda",
+    "embedding_dim": 384,
+    "expected_dim_384_ok": true,
+    "l2_norms": [
+      1.0,
+      1.0
+    ],
+    "normalized_ok": true,
+    "sample_cosine_similarity": 0.721528,
+    "cache_size_after_check": 2,
+    "paid_api_dependency": false,
+    "offline_local_cache_ok": true
+  },
+  "independent_validation": {
+    "total_pairs": 14,
+    "provisional_duplicate_threshold": 0.78,
+    "provisional_context_threshold": 0.65,
+    "tp": 3,
+    "tn": 9,
+    "fp": 0,
+    "fn": 2,
+    "accuracy": 0.8571,
+    "precision": 1.0,
+    "recall": 0.6,
+    "f1": 0.75,
+    "limitation": "Validation pairs are developer-authored independent test cases (zero overlap with the 20-conversation benchmark). Thresholds are provisional and not tuned on E2E data.",
+    "pair_results": [
+      {
+        "pair_id": "V01",
+        "category": "exact_duplicate_reminder",
+        "expected_match": true,
+        "predicted_match": true,
+        "correct": true,
+        "similarity": 0.897665,
+        "reason": "DUPLICATE_MERGED"
+      },
+      {
+        "pair_id": "V02",
+        "category": "exact_duplicate_reminder",
+        "expected_match": true,
+        "predicted_match": false,
+        "correct": false,
+        "similarity": 0.943072,
+        "reason": "NEGATION_MISMATCH"
+      },
+      {
+        "pair_id": "V03",
+        "category": "paraphrased_duplicate",
+        "expected_match": true,
+        "predicted_match": false,
+        "correct": false,
+        "similarity": 0.66333,
+        "reason": "BELOW_THRESHOLD"
+      },
+      {
+        "pair_id": "V04",
+        "category": "paraphrased_duplicate",
+        "expected_match": true,
+        "predicted_match": true,
+        "correct": true,
+        "similarity": 0.869232,
+        "reason": "DUPLICATE_MERGED"
+      },
+      {
+        "pair_id": "V05",
+        "category": "different_action_same_object",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.902874,
+        "reason": "CONFLICTING_ACTION_VERBS"
+      },
+      {
+        "pair_id": "V06",
+        "category": "different_action_same_object",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.603101,
+        "reason": "BELOW_THRESHOLD"
+      },
+      {
+        "pair_id": "V07",
+        "category": "similar_action_different_object",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.208448,
+        "reason": "BELOW_THRESHOLD"
+      },
+      {
+        "pair_id": "V08",
+        "category": "similar_action_different_object",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.417622,
+        "reason": "BELOW_THRESHOLD"
+      },
+      {
+        "pair_id": "V09",
+        "category": "different_assignee",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.938683,
+        "reason": "CONFLICTING_ASSIGNEES"
+      },
+      {
+        "pair_id": "V10",
+        "category": "different_assignee",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 1.0,
+        "reason": "CONFLICTING_ASSIGNEES"
+      },
+      {
+        "pair_id": "V11",
+        "category": "negated_action",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.86675,
+        "reason": "NEGATION_MISMATCH"
+      },
+      {
+        "pair_id": "V12",
+        "category": "different_deadline",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 1.0,
+        "reason": "CONFLICTING_DEADLINES"
+      },
+      {
+        "pair_id": "V13",
+        "category": "context_reference_positive",
+        "expected_match": true,
+        "predicted_match": true,
+        "correct": true,
+        "similarity": 0.870819,
+        "reason": "DUPLICATE_MERGED"
+      },
+      {
+        "pair_id": "V14",
+        "category": "context_reference_ambiguous",
+        "expected_match": false,
+        "predicted_match": false,
+        "correct": true,
+        "similarity": 0.014526,
+        "reason": "BELOW_THRESHOLD"
+      }
+    ]
+  },
+  "end_to_end_comparison": {
+    "A_original_v1": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_eliminated": 0,
+      "contextual_references_resolved": 0,
+      "latency_seconds": 0.215
+    },
+    "B_e2_lexical": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 36,
+      "task_detection": {
+        "tp": 17,
+        "fp": 19,
+        "fn": 3,
+        "precision": 0.4722,
+        "recall": 0.85,
+        "f1": 0.6071
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_eliminated": 0,
+      "contextual_references_resolved": 0,
+      "latency_seconds": 0.136
+    },
+    "C_e2_semantic": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 35,
+      "task_detection": {
+        "tp": 17,
+        "fp": 18,
+        "fn": 3,
+        "precision": 0.4857,
+        "recall": 0.85,
+        "f1": 0.6182
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_eliminated": 1,
+      "contextual_references_resolved": 1,
+      "latency_seconds": 0.266
+    },
+    "semantic_decisions_logged": 16
+  },
+  "regression_tests": {
+    "command": "python -m pytest tests/ -q",
+    "total_passed": 63,
+    "existing_tests_passed": 56,
+    "new_semantic_matcher_tests_passed": 7,
+    "failed": 0,
+    "duration_seconds": 14.63,
+    "new_test_file": "tests/test_semantic_matcher.py"
+  },
+  "files_created": [
+    "semantic_matcher.py",
+    "training/run_e4_semantic_experiment.py",
+    "tests/test_semantic_matcher.py",
+    "data/evaluation/v2/semantic_matching/semantic_model_verification.json",
+    "data/evaluation/v2/semantic_matching/semantic_validation_report.json",
+    "data/evaluation/v2/semantic_matching/semantic_matching_decisions.csv",
+    "data/evaluation/v2/semantic_matching/end_to_end_comparison.json",
+    "data/evaluation/v2/semantic_matching/regression_test_report.json",
+    "data/evaluation/v2/semantic_matching/e4_final_report.json"
+  ],
+  "limitations": [
+    "sentence-transformers package is not installed; implemented equivalent mean-pooling + L2 normalization directly via installed transformers 5.20.1.",
+    "Independent validation pairs (14 pairs) are developer-authored; thresholds (0.78 duplicate, 0.65 context) are provisional and conservative (100% precision, 60% recall on validation pairs).",
+    "Production context_engine.py, task_state_engine.py, and action_pipeline.py were NOT modified."
+  ]
+}

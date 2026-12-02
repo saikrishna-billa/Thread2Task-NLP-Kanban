@@ -1,0 +1,48 @@
+{
+  "application_entry_point": "kanban_app.py",
+  "launch_commands": [
+    ".\\\\venv\\\\Scripts\\\\activate",
+    "streamlit run kanban_app.py"
+  ],
+  "active_inference_configuration": {
+    "pipeline_mode_default": "V2 (E6.1)",
+    "v1_reproducibility_option": "V1 (Baseline)",
+    "distilbert_checkpoint": "models/action_classifier_v2_full/",
+    "max_sequence_length": 128,
+    "action_threshold": 0.5,
+    "discourse_pipeline": "discourse_refinement_e6.run_e6_pipeline",
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "duplicate_similarity_threshold": 0.78,
+    "context_similarity_threshold": 0.65,
+    "tie_margin": 0.05,
+    "local_files_only": true
+  },
+  "files_created_or_modified": [
+    "v2_pipeline_wrapper.py (created)",
+    "kanban_app.py (modified: @st.cache_resource V2 model caching, V2/V1 selector, held review & unresolved items UI)",
+    "tests/test_v2_integration.py (created: 3 integration test functions)",
+    "data/evaluation/v2/final_integration/integration_report.json (created)"
+  ],
+  "regression_test_results": {
+    "command": "python -m pytest tests/ -q",
+    "passed": 73,
+    "failed": 0,
+    "duration_seconds": 14.37
+  },
+  "application_smoke_test_results": {
+    "py_compile_kanban_and_wrapper": "PASSED",
+    "wrapper_e6_parity_and_demo_tests": "PASSED (tests/test_v2_integration.py)",
+    "live_streamlit_http_server": "BLOCKED_IN_SANDBOX (requires manual browser verification outside sandbox)"
+  },
+  "integrity_verification": {
+    "frozen_hashes_checked": 13,
+    "mismatches": 0,
+    "v1_and_v2_checkpoints_unchanged": true,
+    "e6_1_logic_unchanged": true,
+    "fresh_benchmark_reports_unchanged": true
+  },
+  "known_limitations": [
+    "known_speakers UI field is accepted by V1 mode; V2 run_e6_pipeline uses frozen discourse_refinement_e6.py without speaker-list override.",
+    "Live Streamlit browser rendering and interactive widget clicks require manual verification via streamlit run kanban_app.py."
+  ]
+}

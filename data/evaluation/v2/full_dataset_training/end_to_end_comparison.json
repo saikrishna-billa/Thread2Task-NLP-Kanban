@@ -1,0 +1,243 @@
+{
+  "checkpoint_verification": {
+    "v2_model_dir": "models\\action_classifier_v2_full",
+    "v2_safetensors_sha256": "918a10b45bbe3332ea59f1d3210f0c08f25393b54f170e5aadda5e6c696cda87",
+    "baseline_safetensors_sha256": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+    "distinct_from_baseline": true
+  },
+  "baseline_0.50": {
+    "total_predicted_tasks": 37,
+    "task_detection": {
+      "tp": 17,
+      "fp": 20,
+      "fn": 3,
+      "precision": 0.4595,
+      "recall": 0.85,
+      "f1": 0.5965
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 17,
+      "assignee_accuracy": 0.9412,
+      "deadline_accuracy": 0.8235,
+      "status_accuracy": 0.8235
+    }
+  },
+  "v2_0.50": {
+    "total_predicted_tasks": 36,
+    "task_detection": {
+      "tp": 17,
+      "fp": 19,
+      "fn": 3,
+      "precision": 0.4722,
+      "recall": 0.85,
+      "f1": 0.6071
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 17,
+      "assignee_accuracy": 0.9412,
+      "deadline_accuracy": 0.8235,
+      "status_accuracy": 0.8235
+    },
+    "error_analysis_vs_baseline": {
+      "previously_incorrect_tasks_no_longer_generated": [
+        {
+          "conversation_id": "H17",
+          "description": "Today or ?"
+        }
+      ],
+      "previously_missed_tasks_now_detected": [],
+      "previously_correct_tasks_lost": [],
+      "remaining_false_positives": [
+        {
+          "conversation_id": "H02",
+          "description": "Don't deploy anything before approval"
+        },
+        {
+          "conversation_id": "H03",
+          "description": "Keep working on it"
+        },
+        {
+          "conversation_id": "H04",
+          "description": "Take care of that"
+        },
+        {
+          "conversation_id": "H04",
+          "description": "We can discuss that after lunch"
+        },
+        {
+          "conversation_id": "H05",
+          "description": "Do both"
+        },
+        {
+          "conversation_id": "H07",
+          "description": "I can finish it next week instead"
+        },
+        {
+          "conversation_id": "H07",
+          "description": "Move the dashboard deadline to"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "Let's think about it next sprint"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "Maybe adding email alerts would be nice"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "We could switch to PostgreSQL someday"
+        },
+        {
+          "conversation_id": "H11",
+          "description": "I can review them once they're ready"
+        },
+        {
+          "conversation_id": "H11",
+          "description": "Send them later today"
+        },
+        {
+          "conversation_id": "H13",
+          "description": "The customer wrote, \"Please reset my password\" in the feedback form"
+        },
+        {
+          "conversation_id": "H14",
+          "description": "Start"
+        },
+        {
+          "conversation_id": "H15",
+          "description": "Someone should investigate the memory leak"
+        },
+        {
+          "conversation_id": "H16",
+          "description": "I can set that up"
+        },
+        {
+          "conversation_id": "H19",
+          "description": "Reminder to prepare the weekly status report"
+        },
+        {
+          "conversation_id": "H20",
+          "description": "We might replace that dependency eventually"
+        },
+        {
+          "conversation_id": "H20",
+          "description": "We should discuss it later"
+        }
+      ],
+      "newly_introduced_false_positives": []
+    }
+  },
+  "v2_selected_best_f1": {
+    "threshold": 0.35,
+    "total_predicted_tasks": 37,
+    "task_detection": {
+      "tp": 17,
+      "fp": 20,
+      "fn": 3,
+      "precision": 0.4595,
+      "recall": 0.85,
+      "f1": 0.5965
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 17,
+      "assignee_accuracy": 0.9412,
+      "deadline_accuracy": 0.8235,
+      "status_accuracy": 0.8235
+    },
+    "error_analysis_vs_baseline": {
+      "previously_incorrect_tasks_no_longer_generated": [
+        {
+          "conversation_id": "H17",
+          "description": "Today or ?"
+        }
+      ],
+      "previously_missed_tasks_now_detected": [],
+      "previously_correct_tasks_lost": [],
+      "remaining_false_positives": [
+        {
+          "conversation_id": "H02",
+          "description": "Don't deploy anything before approval"
+        },
+        {
+          "conversation_id": "H03",
+          "description": "Keep working on it"
+        },
+        {
+          "conversation_id": "H04",
+          "description": "Take care of that"
+        },
+        {
+          "conversation_id": "H04",
+          "description": "We can discuss that after lunch"
+        },
+        {
+          "conversation_id": "H05",
+          "description": "Do both"
+        },
+        {
+          "conversation_id": "H07",
+          "description": "I can finish it next week instead"
+        },
+        {
+          "conversation_id": "H07",
+          "description": "Move the dashboard deadline to"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "Let's think about it next sprint"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "Maybe adding email alerts would be nice"
+        },
+        {
+          "conversation_id": "H10",
+          "description": "We could switch to PostgreSQL someday"
+        },
+        {
+          "conversation_id": "H11",
+          "description": "I can review them once they're ready"
+        },
+        {
+          "conversation_id": "H11",
+          "description": "Send them later today"
+        },
+        {
+          "conversation_id": "H13",
+          "description": "The customer wrote, \"Please reset my password\" in the feedback form"
+        },
+        {
+          "conversation_id": "H14",
+          "description": "Start"
+        },
+        {
+          "conversation_id": "H15",
+          "description": "Someone should investigate the memory leak"
+        },
+        {
+          "conversation_id": "H16",
+          "description": "I can set that up"
+        },
+        {
+          "conversation_id": "H19",
+          "description": "Reminder to prepare the weekly status report"
+        },
+        {
+          "conversation_id": "H20",
+          "description": "We might replace that dependency eventually"
+        },
+        {
+          "conversation_id": "H20",
+          "description": "We should discuss it later"
+        }
+      ],
+      "newly_introduced_false_positives": [
+        {
+          "conversation_id": "H08",
+          "description": "The authentication endpoint is ready for QA"
+        }
+      ]
+    }
+  }
+}

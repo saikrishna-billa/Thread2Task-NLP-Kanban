@@ -1,0 +1,176 @@
+{
+  "experiment": "E6_1_final_correctness_and_evaluation_integrity",
+  "implementation_changes": {
+    "preserved_reference_files": [
+      "discourse_refinement_v2.py",
+      "action_pipeline.py",
+      "discourse_engine.py",
+      "context_engine.py",
+      "task_state_engine.py",
+      "app.py",
+      "kanban_app.py"
+    ],
+    "new_or_updated_files": [
+      "discourse_refinement_e6.py",
+      "training/run_e6_1_experiment.py",
+      "tests/test_e6_refinements.py"
+    ],
+    "key_fixes": [
+      "Chronological single-pass task creation + structured state updates (deadline mods, postponement, progress, completion, cancellation, reassignment, future start intention without premature IN_PROGRESS).",
+      "Task enrichment at creation time so updates are not overwritten and assignee/due_date safeguards see populated fields.",
+      "Distinct-action pronoun handling vs acceptance with ambiguity retention for review.",
+      "Conservative compound-task splitting with shared prefix/deadline preservation and pronoun object resolution.",
+      "Honest incorrect_merges reporting (null/UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS on 20-conv benchmark; 0 on annotated functional tests)."
+    ]
+  },
+  "strengthened_functional_tests": {
+    "note": "Developer-authored functional tests (independent of 20-conversation benchmark wording).",
+    "total_cases": 8,
+    "passed": 8,
+    "failed": 0,
+    "total_incorrect_merges": 0
+  },
+  "end_to_end_3way_comparison": {
+    "A_original_v1": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "confirmed_tasks_count": 37,
+      "needs_review_tasks_count": 0,
+      "held_review_candidates_count": 0,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 0,
+      "contextual_references_resolved": 0,
+      "successfully_applied_updates": 0,
+      "unresolved_updates": 0,
+      "unresolved_references": 0,
+      "compound_splits": 0,
+      "incorrect_merges": null,
+      "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+      "latency_seconds": 0.133
+    },
+    "B_e5_combined": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 17,
+      "confirmed_tasks_count": 17,
+      "needs_review_tasks_count": 0,
+      "held_review_candidates_count": 7,
+      "task_detection": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.85,
+        "f1": 0.9189
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      },
+      "duplicates_removed": 1,
+      "contextual_references_resolved": 6,
+      "successfully_applied_updates": 0,
+      "unresolved_updates": 0,
+      "unresolved_references": 0,
+      "compound_splits": 0,
+      "incorrect_merges": null,
+      "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+      "latency_seconds": 0.152
+    },
+    "C_e6_1_corrected": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 18,
+      "confirmed_tasks_count": 18,
+      "needs_review_tasks_count": 0,
+      "held_review_candidates_count": 9,
+      "task_detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 18,
+        "assignee_accuracy": 0.9444,
+        "deadline_accuracy": 0.8889,
+        "status_accuracy": 0.8333
+      },
+      "duplicates_removed": 1,
+      "contextual_references_resolved": 11,
+      "successfully_applied_updates": 7,
+      "unresolved_updates": 1,
+      "unresolved_references": 2,
+      "compound_splits": 1,
+      "incorrect_merges": null,
+      "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+      "latency_seconds": 0.125
+    }
+  },
+  "review_candidate_report": {
+    "confirmed_tasks_count": 18,
+    "needs_review_tasks_count": 0,
+    "held_review_candidates_count": 9,
+    "unresolved_references_count": 2,
+    "unresolved_updates_count": 1,
+    "successfully_applied_updates_count": 7
+  },
+  "remaining_errors_in_C": [
+    {
+      "conversation_id": "H11",
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "predicted_count": 1,
+      "comparisons": [
+        {
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true
+        }
+      ],
+      "extra_predicted_tasks": [],
+      "missed_gold_tasks": [
+        "Review the parser unit tests",
+        "Send the parser unit tests"
+      ]
+    }
+  ],
+  "regression_tests": {
+    "command": "python -m pytest tests/ -q",
+    "total_passed": 70,
+    "failed": 0,
+    "duration_seconds": 12.01
+  },
+  "files_created": [
+    "discourse_refinement_e6.py",
+    "training/run_e6_1_experiment.py",
+    "tests/test_e6_refinements.py",
+    "data/evaluation/v2/final_correctness/e6_1_final_report.json",
+    "data/evaluation/v2/final_correctness/end_to_end_comparison.json",
+    "data/evaluation/v2/final_correctness/strengthened_functional_test_report.json",
+    "data/evaluation/v2/final_correctness/task_linking_decisions.csv",
+    "data/evaluation/v2/final_correctness/state_update_decisions.csv",
+    "data/evaluation/v2/final_correctness/review_candidate_report.json",
+    "data/evaluation/v2/final_correctness/regression_test_report.json",
+    "data/evaluation/v2/final_correctness/implementation_changes.json"
+  ]
+}

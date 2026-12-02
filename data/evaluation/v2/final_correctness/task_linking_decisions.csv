@@ -1,0 +1,10 @@
+conversation_id,message_id,source_task,target_task,match_type,evidence,compatibility_checks,similarity_score,final_decision
+H04,m0004,I'll take care of that.,t0001,SINGLE_TASK_PRONOUN_LINK,I'll take care of that.,COMPATIBLE,,LINKED_EXISTING_TASK
+H05,m0001,"Tara, publish the release notes by Friday.",,SEMANTIC_DUPLICATE_CHECK,"Tara, publish the release notes by Friday.",BELOW_THRESHOLD,0.34528,CREATE_NEW_TASK
+H05,m0002,I'll do both.,t0002,HEURISTIC_ADJACENT_ACCEPTANCE,I'll do both.,COMPATIBLE,,LINKED_EXISTING_TASK
+H09,m0002,"Arjun, test the login API.",,SEMANTIC_DUPLICATE_CHECK,"Arjun, test the login API.",BELOW_THRESHOLD,0.575523,CREATE_NEW_TASK
+H11,m0002,I can review them once they're ready.,,DISTINCT_PRONOUN_ACTION,I can review them once they're ready.,PRONOUN_OBJECT_AMBIGUOUS,,RETAINED_FOR_REVIEW
+H11,m0003,I'll send them later today.,,DISTINCT_PRONOUN_ACTION,I'll send them later today.,PRONOUN_OBJECT_AMBIGUOUS,,RETAINED_FOR_REVIEW
+H16,m0003,I can set that up.,t0001,HEURISTIC_ADJACENT_ACCEPTANCE,I can set that up.,COMPATIBLE,,LINKED_EXISTING_TASK
+H19,m0002,"David, reminder to prepare the weekly status report by Thursday.",t0001,SEMANTIC_DUPLICATE_CHECK,"David, reminder to prepare the weekly status report by Thursday.",DUPLICATE_MERGED,0.905735,MERGED_DUPLICATE
+H19,m0003,Got it.,t0001,HEURISTIC_ADJACENT_ACCEPTANCE,Got it.,COMPATIBLE,,LINKED_EXISTING_TASK

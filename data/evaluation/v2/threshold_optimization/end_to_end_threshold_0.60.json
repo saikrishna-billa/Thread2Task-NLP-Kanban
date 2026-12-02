@@ -1,0 +1,828 @@
+{
+  "experiment": "E1_threshold_optimization",
+  "action_threshold": 0.6,
+  "evaluation_type": "starter_conversation_benchmark_dev_only",
+  "gold_annotation_status": "REQUIRES_HUMAN_REVIEW",
+  "matching_method": "normalized token F1 >= 0.50",
+  "total_conversations": 20,
+  "total_gold_tasks": 20,
+  "total_predicted_tasks": 37,
+  "task_detection": {
+    "tp": 17,
+    "fp": 20,
+    "fn": 3,
+    "precision": 0.4595,
+    "recall": 0.85,
+    "f1": 0.5965
+  },
+  "matched_task_attributes": {
+    "matched_tasks": 17,
+    "assignee_accuracy": 0.9412,
+    "deadline_accuracy": 0.8235,
+    "status_accuracy": 0.8235
+  },
+  "per_conversation": [
+    {
+      "conversation_id": "H01",
+      "category": "Indirect request",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Handle the deployment checklist",
+          "predicted_description": "Take care of the deployment checklist, Arjun?",
+          "matching_similarity": 0.5,
+          "assignee_correct": false,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Handle the deployment checklist",
+            "assignee": "Arjun",
+            "due_date": null,
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": null,
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H02",
+      "category": "Conditional work",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Deploy the new payment gateway",
+          "predicted_description": "If security approves, deploy the new payment gateway",
+          "matching_similarity": 0.7273,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Deploy the new payment gateway",
+            "assignee": null,
+            "due_date": null,
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": null,
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Don't deploy anything before approval",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H03",
+      "category": "Negated completion",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Prepare the incident report",
+          "predicted_description": "Prepare the incident report",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": false,
+          "gold": {
+            "description": "Prepare the incident report",
+            "assignee": "Omar",
+            "due_date": "2026-11-11",
+            "status": "IN_PROGRESS"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Omar",
+            "due_date": "2026-11-11",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Keep working on it",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H04",
+      "category": "Nonadjacent reference",
+      "gold_count": 1,
+      "predicted_count": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Migrate the customer records",
+          "predicted_description": "Migrate the customer records",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Migrate the customer records",
+            "assignee": "Ravi",
+            "due_date": "2026-11-12",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Ravi",
+            "due_date": "2026-11-12",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "We can discuss that after lunch",
+          "task_id": "t0002"
+        },
+        {
+          "description": "Take care of that",
+          "task_id": "t0003"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H05",
+      "category": "Two tasks in one message",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "comparisons": [
+        {
+          "gold_description": "Publish the release notes",
+          "predicted_description": "Update the API documentation and publish the release notes",
+          "matching_similarity": 0.6667,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Publish the release notes",
+            "assignee": "Tara",
+            "due_date": "2026-11-13",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Tara",
+            "due_date": "2026-11-13",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [
+        {
+          "description": "Update the API documentation",
+          "assignee": "Tara",
+          "due_date": "2026-11-13",
+          "status": "TODO"
+        }
+      ],
+      "extra_predicted_tasks": [
+        {
+          "description": "Do both",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H06",
+      "category": "Reassignment correction",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Create the onboarding tutorial",
+          "predicted_description": "Create the onboarding tutorial",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Create the onboarding tutorial",
+            "assignee": "Meera",
+            "due_date": null,
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Meera",
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001",
+              "m0002"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H07",
+      "category": "Deadline change",
+      "gold_count": 1,
+      "predicted_count": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Complete the analytics dashboard",
+          "predicted_description": "Complete the analytics dashboard",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "gold": {
+            "description": "Complete the analytics dashboard",
+            "assignee": "Emma",
+            "due_date": "2026-11-17",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Emma",
+            "due_date": "2026-11-13",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "I can finish it next week instead",
+          "task_id": "t0002"
+        },
+        {
+          "description": "Move the dashboard deadline to",
+          "task_id": "t0003"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H08",
+      "category": "Paraphrased completion",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Fix the login API",
+          "predicted_description": "Fix the login API",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": false,
+          "gold": {
+            "description": "Fix the login API",
+            "assignee": "Alex",
+            "due_date": "2026-11-12",
+            "status": "IN_PROGRESS"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Alex",
+            "due_date": "2026-11-12",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H09",
+      "category": "Two similar tasks",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Test the payment API",
+          "predicted_description": "Test the payment API",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Test the payment API",
+            "assignee": "Priya",
+            "due_date": null,
+            "status": "DONE"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Priya",
+            "due_date": null,
+            "status": "DONE",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001",
+              "m0003"
+            ]
+          }
+        },
+        {
+          "gold_description": "Test the login API",
+          "predicted_description": "Test the login API",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Test the login API",
+            "assignee": "Arjun",
+            "due_date": null,
+            "status": "IN_PROGRESS"
+          },
+          "predicted": {
+            "task_id": "t0002",
+            "assignee": "Arjun",
+            "due_date": null,
+            "status": "IN_PROGRESS",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0002",
+              "m0004"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H10",
+      "category": "Suggestions only",
+      "gold_count": 0,
+      "predicted_count": 3,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "We could switch to PostgreSQL someday",
+          "task_id": "t0001"
+        },
+        {
+          "description": "Maybe adding email alerts would be nice",
+          "task_id": "t0002"
+        },
+        {
+          "description": "Let's think about it next sprint",
+          "task_id": "t0003"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H11",
+      "category": "Pronoun and follow-up",
+      "gold_count": 3,
+      "predicted_count": 3,
+      "tp": 1,
+      "fp": 2,
+      "fn": 2,
+      "comparisons": [
+        {
+          "gold_description": "Write unit tests for the parser",
+          "predicted_description": "Write the unit tests for the parser",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Write unit tests for the parser",
+            "assignee": "Kiran",
+            "due_date": null,
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Kiran",
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [
+        {
+          "description": "Review the parser unit tests",
+          "assignee": "Aditi",
+          "due_date": null,
+          "status": "TODO"
+        },
+        {
+          "description": "Send the parser unit tests",
+          "assignee": "Kiran",
+          "due_date": "2026-11-12",
+          "status": "TODO"
+        }
+      ],
+      "extra_predicted_tasks": [
+        {
+          "description": "I can review them once they're ready",
+          "task_id": "t0002"
+        },
+        {
+          "description": "Send them later today",
+          "task_id": "t0003"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H12",
+      "category": "Cancellation",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Prepare the customer survey",
+          "predicted_description": "Prepare the customer survey",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Prepare the customer survey",
+            "assignee": "Sara",
+            "due_date": null,
+            "status": "CANCELLED"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Sara",
+            "due_date": null,
+            "status": "CANCELLED",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001",
+              "m0003"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H13",
+      "category": "Quoted request",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "The customer wrote, \"Please reset my password\" in the feedback form",
+          "task_id": "t0001"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H14",
+      "category": "Historical vs future work",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Draft the next monthly report",
+          "predicted_description": "Draft the next monthly report by November 20",
+          "matching_similarity": 0.8,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "gold": {
+            "description": "Draft the next monthly report",
+            "assignee": "Emma",
+            "due_date": "2026-11-20",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Emma",
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0002"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Start",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H15",
+      "category": "Unknown assignee",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Someone should investigate the memory leak",
+          "task_id": "t0001"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H16",
+      "category": "Status vs task",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Prepare a recovery drill",
+          "predicted_description": "Prepare a recovery drill",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Prepare a recovery drill",
+            "assignee": "Anjali",
+            "due_date": "2026-11-16",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Anjali",
+            "due_date": "2026-11-16",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0002"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "I can set that up",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H17",
+      "category": "Deadline clarification",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Submit the slides",
+          "predicted_description": "Submit the slides",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "gold": {
+            "description": "Submit the slides",
+            "assignee": "Vikram",
+            "due_date": "2026-11-21",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Vikram",
+            "due_date": "2026-11-14",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Today or ?",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H18",
+      "category": "Blocked state",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Integrate the billing service",
+          "predicted_description": "Integrate the billing service",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": false,
+          "gold": {
+            "description": "Integrate the billing service",
+            "assignee": "Maya",
+            "due_date": null,
+            "status": "IN_PROGRESS"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "Maya",
+            "due_date": null,
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H19",
+      "category": "Duplicate reminder",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_description": "Prepare the weekly status report",
+          "predicted_description": "Prepare the weekly status report",
+          "matching_similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "gold": {
+            "description": "Prepare the weekly status report",
+            "assignee": "David",
+            "due_date": "2026-11-19",
+            "status": "TODO"
+          },
+          "predicted": {
+            "task_id": "t0001",
+            "assignee": "David",
+            "due_date": "2026-11-19",
+            "status": "TODO",
+            "needs_review": false,
+            "source_message_ids": [
+              "m0001"
+            ]
+          }
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "Reminder to prepare the weekly status report",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    },
+    {
+      "conversation_id": "H20",
+      "category": "No actionable item",
+      "gold_count": 0,
+      "predicted_count": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "description": "We might replace that dependency eventually",
+          "task_id": "t0001"
+        },
+        {
+          "description": "We should discuss it later",
+          "task_id": "t0002"
+        }
+      ],
+      "unmatched_events": []
+    }
+  ]
+}
