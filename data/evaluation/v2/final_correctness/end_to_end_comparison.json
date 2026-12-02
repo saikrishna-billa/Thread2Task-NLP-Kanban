@@ -1,0 +1,406 @@
+{
+  "A_original_v1": {
+    "total_conversations": 20,
+    "total_gold_tasks": 20,
+    "total_predicted_tasks": 37,
+    "confirmed_tasks_count": 37,
+    "needs_review_tasks_count": 0,
+    "held_review_candidates_count": 0,
+    "task_detection": {
+      "tp": 17,
+      "fp": 20,
+      "fn": 3,
+      "precision": 0.4595,
+      "recall": 0.85,
+      "f1": 0.5965
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 17,
+      "assignee_accuracy": 0.9412,
+      "deadline_accuracy": 0.8235,
+      "status_accuracy": 0.8235
+    },
+    "duplicates_removed": 0,
+    "contextual_references_resolved": 0,
+    "successfully_applied_updates": 0,
+    "unresolved_updates": 0,
+    "unresolved_references": 0,
+    "compound_splits": 0,
+    "incorrect_merges": null,
+    "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+    "latency_seconds": 0.133
+  },
+  "B_e5_combined": {
+    "total_conversations": 20,
+    "total_gold_tasks": 20,
+    "total_predicted_tasks": 17,
+    "confirmed_tasks_count": 17,
+    "needs_review_tasks_count": 0,
+    "held_review_candidates_count": 7,
+    "task_detection": {
+      "tp": 17,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.85,
+      "f1": 0.9189
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 17,
+      "assignee_accuracy": 0.9412,
+      "deadline_accuracy": 0.8235,
+      "status_accuracy": 0.8235
+    },
+    "duplicates_removed": 1,
+    "contextual_references_resolved": 6,
+    "successfully_applied_updates": 0,
+    "unresolved_updates": 0,
+    "unresolved_references": 0,
+    "compound_splits": 0,
+    "incorrect_merges": null,
+    "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+    "latency_seconds": 0.152
+  },
+  "C_e6_1_corrected": {
+    "total_conversations": 20,
+    "total_gold_tasks": 20,
+    "total_predicted_tasks": 18,
+    "confirmed_tasks_count": 18,
+    "needs_review_tasks_count": 0,
+    "held_review_candidates_count": 9,
+    "task_detection": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9474
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 18,
+      "assignee_accuracy": 0.9444,
+      "deadline_accuracy": 0.8889,
+      "status_accuracy": 0.8333
+    },
+    "duplicates_removed": 1,
+    "contextual_references_resolved": 11,
+    "successfully_applied_updates": 7,
+    "unresolved_updates": 1,
+    "unresolved_references": 2,
+    "compound_splits": 1,
+    "incorrect_merges": null,
+    "incorrect_merges_status": "UNAVAILABLE_WITHOUT_LINK_ANNOTATIONS",
+    "latency_seconds": 0.125,
+    "per_conversation": [
+      {
+        "conversation_id": "H01",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": false,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H02",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H03",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": false
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H04",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H05",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 2,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          },
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H06",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H07",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H08",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": false
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H09",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 2,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          },
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H10",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 0,
+        "comparisons": [],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H11",
+        "tp": 1,
+        "fp": 0,
+        "fn": 2,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": [
+          "Review the parser unit tests",
+          "Send the parser unit tests"
+        ]
+      },
+      {
+        "conversation_id": "H12",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H13",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 0,
+        "comparisons": [],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H14",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": false,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H15",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 0,
+        "comparisons": [],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H16",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H17",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": false,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H18",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": false
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H19",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 1,
+        "comparisons": [
+          {
+            "assignee_correct": true,
+            "deadline_correct": true,
+            "status_correct": true
+          }
+        ],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      },
+      {
+        "conversation_id": "H20",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predicted_count": 0,
+        "comparisons": [],
+        "extra_predicted_tasks": [],
+        "missed_gold_tasks": []
+      }
+    ]
+  }
+}

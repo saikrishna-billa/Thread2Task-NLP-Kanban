@@ -1,0 +1,6 @@
+{
+  "command": "python -m pytest tests/ -q",
+  "total_passed": 70,
+  "failed": 0,
+  "duration_seconds": 12.01
+}

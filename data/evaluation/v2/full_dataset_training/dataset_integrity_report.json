@@ -1,0 +1,112 @@
+{
+  "splits": {
+    "train": {
+      "total_rows": 6971,
+      "class_distribution": {
+        "NONE": 6012,
+        "ACTION_ITEM": 959
+      },
+      "label_encoding_consistent": true,
+      "missing_values": {
+        "source_row": 0,
+        "meeting_id": 11,
+        "sentence": 0,
+        "label": 0,
+        "binary_label": 0
+      },
+      "empty_text_count": 0,
+      "duplicate_normalized_text_rows": 0,
+      "conflicting_label_texts": 0,
+      "unique_non_null_meeting_ids": 2147
+    },
+    "val": {
+      "total_rows": 848,
+      "class_distribution": {
+        "NONE": 739,
+        "ACTION_ITEM": 109
+      },
+      "label_encoding_consistent": true,
+      "missing_values": {
+        "source_row": 0,
+        "meeting_id": 2,
+        "sentence": 0,
+        "label": 0,
+        "binary_label": 0
+      },
+      "empty_text_count": 0,
+      "duplicate_normalized_text_rows": 0,
+      "conflicting_label_texts": 0,
+      "unique_non_null_meeting_ids": 268
+    },
+    "test": {
+      "total_rows": 929,
+      "class_distribution": {
+        "NONE": 820,
+        "ACTION_ITEM": 109
+      },
+      "label_encoding_consistent": true,
+      "missing_values": {
+        "source_row": 0,
+        "meeting_id": 2,
+        "sentence": 0,
+        "label": 0,
+        "binary_label": 0
+      },
+      "empty_text_count": 0,
+      "duplicate_normalized_text_rows": 0,
+      "conflicting_label_texts": 0,
+      "unique_non_null_meeting_ids": 268
+    }
+  },
+  "cross_split_checks": {
+    "train__val": {
+      "non_null_meeting_id_overlap": 0,
+      "normalized_text_overlap": 0
+    },
+    "train__test": {
+      "non_null_meeting_id_overlap": 0,
+      "normalized_text_overlap": 0
+    },
+    "val__test": {
+      "non_null_meeting_id_overlap": 0,
+      "normalized_text_overlap": 0
+    },
+    "global_conflicting_label_texts": 0
+  },
+  "baseline_provenance": {
+    "checkpoint_dir": "models/action_classifier",
+    "metrics_json": {
+      "note": "Metrics are measured against weak validation labels.",
+      "model": "distilbert-base-uncased",
+      "train_samples": 1200,
+      "val_samples": 300,
+      "epochs_completed": 2,
+      "validation_metrics": {
+        "accuracy": 0.9,
+        "precision": 0.6956521739130435,
+        "recall": 0.41025641025641024,
+        "f1": 0.5161290322580645,
+        "confusion_matrix": [
+          [
+            254,
+            7
+          ],
+          [
+            23,
+            16
+          ]
+        ]
+      }
+    },
+    "label2id": {
+      "ACTION_ITEM": 1,
+      "NONE": 0
+    },
+    "id2label": {
+      "0": "NONE",
+      "1": "ACTION_ITEM"
+    },
+    "training_script": "training/train_action_classifier.py"
+  },
+  "integrity_conclusion": "Dataset splits match expected sizes (6971/848/929) and class distributions, with 0 missing/empty sentences, 0 within-split duplicates, 0 cross-split text overlaps, 0 conflicting labels, and 0 non-null meeting_id overlaps across splits. No leakage detected; safe to proceed with full-dataset training."
+}

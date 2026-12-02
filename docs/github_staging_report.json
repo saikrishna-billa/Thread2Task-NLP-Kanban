@@ -1,0 +1,189 @@
+{
+  "staging_repository_path": "D:\\Thread2Task_GitHub_Staging",
+  "current_branch": "v2-nlp-upgrade",
+  "remote_url": "https://github.com/saikrishna-billa/Thread2Task-NLP-Kanban.git",
+  "base_commit": "9977b511d38b020f083f941559623e3864332652",
+  "descends_from_origin_main": true,
+  "deleted_v1_files_count": 0,
+  "forbidden_staged_files_count": 0,
+  "staged_file_count": 88,
+  "largest_staged_files_kb": [
+    {
+      "file": "models/action_classifier_baseline/tokenizer.json",
+      "size_kb": 694.98
+    },
+    {
+      "file": "models/action_classifier_v2_full/tokenizer.json",
+      "size_kb": 694.82
+    },
+    {
+      "file": "data/evaluation/v2/fresh_benchmark/v1_fresh_evaluation_report.json",
+      "size_kb": 41.54
+    },
+    {
+      "file": "data/evaluation/v2/fresh_benchmark/v2_fresh_evaluation_report.json",
+      "size_kb": 38.87
+    },
+    {
+      "file": "data/evaluation/v2/fresh_benchmark/fresh_benchmark_gold_draft.json",
+      "size_kb": 38.69
+    },
+    {
+      "file": "data/evaluation/v2/fresh_benchmark/fresh_benchmark_gold_final.json",
+      "size_kb": 38.41
+    },
+    {
+      "file": "data/evaluation/v2/threshold_diagnostics/message_level_diagnostics.csv",
+      "size_kb": 35.91
+    },
+    {
+      "file": "training/prepare_fresh_benchmark.py",
+      "size_kb": 34.29
+    },
+    {
+      "file": "discourse_refinement_e6.py",
+      "size_kb": 29.29
+    },
+    {
+      "file": "data/evaluation/v2/full_dataset_training/e2_final_report.json",
+      "size_kb": 27.41
+    }
+  ],
+  "staged_file_list": [
+    ".gitignore",
+    "README.md",
+    "data/evaluation/baseline/baseline_v1.json",
+    "data/evaluation/v2/discourse_refinement/discourse_decisions.csv",
+    "data/evaluation/v2/discourse_refinement/e5_final_report.json",
+    "data/evaluation/v2/discourse_refinement/end_to_end_comparison.json",
+    "data/evaluation/v2/discourse_refinement/implementation_audit.json",
+    "data/evaluation/v2/discourse_refinement/independent_functional_test_report.json",
+    "data/evaluation/v2/discourse_refinement/regression_test_report.json",
+    "data/evaluation/v2/final_correctness/e6_1_final_report.json",
+    "data/evaluation/v2/final_correctness/end_to_end_comparison.json",
+    "data/evaluation/v2/final_correctness/implementation_changes.json",
+    "data/evaluation/v2/final_correctness/regression_test_report.json",
+    "data/evaluation/v2/final_correctness/review_candidate_report.json",
+    "data/evaluation/v2/final_correctness/state_update_decisions.csv",
+    "data/evaluation/v2/final_correctness/strengthened_functional_test_report.json",
+    "data/evaluation/v2/final_correctness/task_linking_decisions.csv",
+    "data/evaluation/v2/final_integration/integration_report.json",
+    "data/evaluation/v2/fresh_benchmark/benchmark_annotation_guidelines.md",
+    "data/evaluation/v2/fresh_benchmark/benchmark_preparation_report.json",
+    "data/evaluation/v2/fresh_benchmark/e6_2_final_report.json",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_annotation_review.csv",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_comparison.json",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_gold_draft.json",
+    "data/evaluation/v2/fresh_benchmark/fresh_benchmark_gold_final.json",
+    "data/evaluation/v2/fresh_benchmark/frozen_configuration.json",
+    "data/evaluation/v2/fresh_benchmark/v1_fresh_evaluation_report.json",
+    "data/evaluation/v2/fresh_benchmark/v2_fresh_evaluation_report.json",
+    "data/evaluation/v2/full_dataset_training/calibration_comparison.json",
+    "data/evaluation/v2/full_dataset_training/dataset_integrity_report.json",
+    "data/evaluation/v2/full_dataset_training/e2_final_report.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_baseline_0.50_reference.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_comparison.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_selected_threshold.json",
+    "data/evaluation/v2/full_dataset_training/end_to_end_threshold_0.50.json",
+    "data/evaluation/v2/full_dataset_training/smoke_test_report.json",
+    "data/evaluation/v2/full_dataset_training/test_evaluation_report.json",
+    "data/evaluation/v2/full_dataset_training/training_history.csv",
+    "data/evaluation/v2/full_dataset_training/training_report.json",
+    "data/evaluation/v2/full_dataset_training/validation_threshold_results.csv",
+    "data/evaluation/v2/semantic_matching/e4_final_report.json",
+    "data/evaluation/v2/semantic_matching/end_to_end_comparison.json",
+    "data/evaluation/v2/semantic_matching/regression_test_report.json",
+    "data/evaluation/v2/semantic_matching/semantic_matching_decisions.csv",
+    "data/evaluation/v2/semantic_matching/semantic_model_verification.json",
+    "data/evaluation/v2/semantic_matching/semantic_validation_report.json",
+    "data/evaluation/v2/threshold_diagnostics/checkpoint_verification.json",
+    "data/evaluation/v2/threshold_diagnostics/message_level_diagnostics.csv",
+    "data/evaluation/v2/threshold_diagnostics/threshold_diagnostic_summary.json",
+    "data/evaluation/v2/threshold_optimization/end_to_end_threshold_0.45.json",
+    "data/evaluation/v2/threshold_optimization/end_to_end_threshold_0.50.json",
+    "data/evaluation/v2/threshold_optimization/end_to_end_threshold_0.60.json",
+    "data/evaluation/v2/threshold_optimization/test_threshold_results.csv",
+    "data/evaluation/v2/threshold_optimization/threshold_optimization_report.json",
+    "data/evaluation/v2/threshold_optimization/validation_threshold_results.csv",
+    "discourse_refinement_e6.py",
+    "discourse_refinement_v2.py",
+    "docs/github_publication_plan.md",
+    "docs/github_staging_report.json",
+    "docs/repository_preparation_report.json",
+    "evaluation/evaluate_fresh_benchmark.py",
+    "kanban_app.py",
+    "models/action_classifier_baseline/config.json",
+    "models/action_classifier_baseline/metrics.json",
+    "models/action_classifier_baseline/tokenizer.json",
+    "models/action_classifier_baseline/tokenizer_config.json",
+    "models/action_classifier_v2_full/config.json",
+    "models/action_classifier_v2_full/tokenizer.json",
+    "models/action_classifier_v2_full/tokenizer_config.json",
+    "requirements-train.txt",
+    "requirements.txt",
+    "requirements_v1.txt",
+    "semantic_matcher.py",
+    "tests/test_e6_refinements.py",
+    "tests/test_semantic_matcher.py",
+    "tests/test_v2_integration.py",
+    "training/analyze_leda_dataset.py",
+    "training/diagnose_threshold_behavior.py",
+    "training/evaluate_v2_experiment.py",
+    "training/optimize_action_threshold.py",
+    "training/prepare_ami_dataset.py",
+    "training/prepare_discourse_annotation.py",
+    "training/prepare_fresh_benchmark.py",
+    "training/run_e4_semantic_experiment.py",
+    "training/run_e5_discourse_experiment.py",
+    "training/run_e6_1_experiment.py",
+    "training/train_action_classifier_v2.py",
+    "v2_pipeline_wrapper.py"
+  ],
+  "excluded_files": [
+    ".git/ from D:/Thread2Task_V2",
+    "venv/",
+    "data/raw/",
+    "data/processed/",
+    "models/**/*.safetensors",
+    "models/action_classifier_smoke/",
+    "data/evaluation/v2/full_dataset_training/test_predictions.csv",
+    "__pycache__/",
+    ".pytest_cache/",
+    "*.log",
+    ".env"
+  ],
+  "model_archives": {
+    "v2_archive": {
+      "path": "D:\\Thread2Task_Model_Archives\\thread2task_v2_distilbert_full.zip",
+      "extract_to": "models/action_classifier_v2_full/",
+      "size_mb": 235.75,
+      "sha256": "9d7db81d6c08bc18f524899c95c6a8086cb26587e81be61ac2e7414d2d3d34ef"
+    },
+    "v1_archive": {
+      "path": "D:\\Thread2Task_Model_Archives\\thread2task_v1_distilbert_baseline.zip",
+      "extract_to": "models/action_classifier/",
+      "size_mb": 235.75,
+      "sha256": "569681ca8ad7aa1eaef41e7020ced6c105f71bb3c12c3416ea2e3769b4038689"
+    }
+  },
+  "licensing_and_privacy_concerns": [
+    "distilbert-base-uncased and sentence-transformers/all-MiniLM-L6-v2 are Apache-2.0 licensed.",
+    "Underlying binary training data (data/raw/action_item_source/) derives from MeetingBank + Gemini API pseudo-labeling and has no explicit LICENSE file in the source folder; redistribution rights for fine-tuned weights should be verified before public release.",
+    "test_predictions.csv was excluded from GitHub staging to avoid redistributing raw third-party test sentences."
+  ],
+  "documentation_corrections_applied": [
+    "Replaced absolute zero meeting-ID leakage claim with zero detected overlap among records with available meeting IDs and documented the 15 missing-ID records.",
+    "Distinguished weak-label binary classifier test results from manually reviewed end-to-end benchmark results.",
+    "Clarified that minimum dependency versions in requirements.txt have not been independently tested.",
+    "Documented that trained checkpoint download links are pending publication.",
+    "Converted requirements.txt and requirements_v1.txt to UTF-8."
+  ],
+  "unresolved_installation_requirements": [
+    "Trained model *.safetensors archives must be uploaded/distributed separately and extracted to models/action_classifier_v2_full/ and models/action_classifier/."
+  ],
+  "recommended_commit_and_push_commands": [
+    "cd D:\\Thread2Task_GitHub_Staging",
+    "git commit -m \"Add Thread2Task V2 (E2 DistilBERT, E6.1 discourse/state, MiniLM matcher, fresh benchmark)\"",
+    "git push -u origin v2-nlp-upgrade"
+  ]
+}

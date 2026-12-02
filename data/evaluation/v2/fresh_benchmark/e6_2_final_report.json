@@ -1,0 +1,286 @@
+{
+  "experiment": "E6.2_fresh_benchmark_final_evaluation",
+  "frozen_hashes_verified_before": {
+    "verified_files": 13,
+    "mismatches": []
+  },
+  "frozen_hashes_verified_after": {
+    "verified_files": 13,
+    "mismatches": []
+  },
+  "final_gold_sha256": "f3619149fd5ee69c993a7129a52893f60a2eb9cb0fcb87173da0bb94e9e617d3",
+  "comparison": {
+    "Original_V1": {
+      "model_name": "Original_V1",
+      "checkpoint_path": "models/action_classifier/",
+      "benchmark": "fresh_benchmark_gold_final.json",
+      "benchmark_provenance": "Developer-authored and author-reviewed (40 conversations, 45 gold tasks)",
+      "total_conversations": 40,
+      "total_gold_tasks": 45,
+      "total_predicted_tasks": 57,
+      "task_detection": {
+        "tp": 41,
+        "fp": 16,
+        "fn": 4,
+        "precision": 0.7193,
+        "recall": 0.9111,
+        "f1": 0.8039
+      },
+      "confirmed_only_task_detection": {
+        "total_confirmed_predicted": 54,
+        "tp": 38,
+        "fp": 16,
+        "fn": 7,
+        "precision": 0.7037,
+        "recall": 0.8444,
+        "f1": 0.7677
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 41,
+        "assignee_correct": 36,
+        "assignee_denominator": 41,
+        "assignee_accuracy": 0.878,
+        "deadline_correct": 35,
+        "deadline_denominator": 41,
+        "deadline_accuracy": 0.8537,
+        "status_correct": 40,
+        "status_denominator": 40,
+        "status_accuracy": 1.0,
+        "status_excluded_tasks": [
+          "FB35_T1"
+        ]
+      },
+      "pipeline_behaviour": {
+        "needs_review_tasks": 3,
+        "held_review_candidates": 0,
+        "unresolved_references": "unavailable",
+        "unresolved_updates": "unavailable",
+        "successfully_applied_updates": "unavailable",
+        "duplicates_removed": "unavailable",
+        "contextual_references_resolved": "unavailable",
+        "compound_splits": "unavailable"
+      }
+    },
+    "E6.1_Final_V2": {
+      "model_name": "E6.1_Final_V2",
+      "checkpoint_path": "models/action_classifier_v2_full/",
+      "benchmark": "fresh_benchmark_gold_final.json",
+      "benchmark_provenance": "Developer-authored and author-reviewed (40 conversations, 45 gold tasks)",
+      "total_conversations": 40,
+      "total_gold_tasks": 45,
+      "total_predicted_tasks": 43,
+      "task_detection": {
+        "tp": 39,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.907,
+        "recall": 0.8667,
+        "f1": 0.8864
+      },
+      "confirmed_only_task_detection": {
+        "total_confirmed_predicted": 41,
+        "tp": 39,
+        "fp": 2,
+        "fn": 6,
+        "precision": 0.9512,
+        "recall": 0.8667,
+        "f1": 0.907
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 39,
+        "assignee_correct": 36,
+        "assignee_denominator": 39,
+        "assignee_accuracy": 0.9231,
+        "deadline_correct": 38,
+        "deadline_denominator": 39,
+        "deadline_accuracy": 0.9744,
+        "status_correct": 38,
+        "status_denominator": 38,
+        "status_accuracy": 1.0,
+        "status_excluded_tasks": [
+          "FB35_T1"
+        ]
+      },
+      "pipeline_behaviour": {
+        "needs_review_tasks": 2,
+        "held_review_candidates": 12,
+        "unresolved_references": 4,
+        "unresolved_updates": 1,
+        "successfully_applied_updates": 12,
+        "duplicates_removed": 1,
+        "contextual_references_resolved": 13,
+        "compound_splits": 1
+      }
+    }
+  },
+  "v2_remaining_errors": {
+    "false_positives": [
+      {
+        "conversation_id": "FB08",
+        "extra": [
+          {
+            "task_id": "t0002",
+            "description": "That's helpful"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB16",
+        "extra": [
+          {
+            "task_id": "t0002",
+            "description": "Users have been waiting for that"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB24",
+        "extra": [
+          {
+            "task_id": "t0002",
+            "description": "I'll compile the survey responses"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB36",
+        "extra": [
+          {
+            "task_id": "t0001",
+            "description": "If the unit tests pass, Tariq will publish the package"
+          }
+        ]
+      }
+    ],
+    "false_negatives": [
+      {
+        "conversation_id": "FB10",
+        "missed": [
+          {
+            "gold_task_id": "FB10_T2",
+            "description": "Work on the CI cache cleanup"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB16",
+        "missed": [
+          {
+            "gold_task_id": "FB16_T1",
+            "description": "Update the API changelog"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB17",
+        "missed": [
+          {
+            "gold_task_id": "FB17_T1",
+            "description": "Print the workshop handouts"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB22",
+        "missed": [
+          {
+            "gold_task_id": "FB22_T1",
+            "description": "Update the Docker base image"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB36",
+        "missed": [
+          {
+            "gold_task_id": "FB36_T1",
+            "description": "Publish the package"
+          }
+        ]
+      },
+      {
+        "conversation_id": "FB39",
+        "missed": [
+          {
+            "gold_task_id": "FB39_T2",
+            "description": "Review the user study protocol"
+          }
+        ]
+      }
+    ],
+    "attribute_errors": [
+      {
+        "conversation_id": "FB02",
+        "gold_task_id": "FB02_T1",
+        "assignee_ok": false,
+        "deadline_ok": true,
+        "status_ok": true,
+        "gold": {
+          "a": "Marcus",
+          "d": null,
+          "s": "TODO"
+        },
+        "pred": {
+          "a": null,
+          "d": null,
+          "s": "TODO"
+        }
+      },
+      {
+        "conversation_id": "FB03",
+        "gold_task_id": "FB03_T2",
+        "assignee_ok": false,
+        "deadline_ok": true,
+        "status_ok": true,
+        "gold": {
+          "a": "Devon",
+          "d": "2026-12-10",
+          "s": "TODO"
+        },
+        "pred": {
+          "a": null,
+          "d": "2026-12-10",
+          "s": "TODO"
+        }
+      },
+      {
+        "conversation_id": "FB06",
+        "gold_task_id": "FB06_T1",
+        "assignee_ok": true,
+        "deadline_ok": false,
+        "status_ok": true,
+        "gold": {
+          "a": "Zara",
+          "d": "2026-12-08",
+          "s": "TODO"
+        },
+        "pred": {
+          "a": "Zara",
+          "d": null,
+          "s": "TODO"
+        }
+      },
+      {
+        "conversation_id": "FB08",
+        "gold_task_id": "FB08_T1",
+        "assignee_ok": false,
+        "deadline_ok": true,
+        "status_ok": true,
+        "gold": {
+          "a": "Priya",
+          "d": "2026-12-09",
+          "s": "TODO"
+        },
+        "pred": {
+          "a": "I",
+          "d": "2026-12-09",
+          "s": "TODO"
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Fresh benchmark (40 conversations, 45 gold tasks) is developer-authored and author-reviewed, not naturally collected real-world conversation data.",
+    "FB35_T1 status is excluded from status accuracy due to post-completion ambiguity."
+  ]
+}

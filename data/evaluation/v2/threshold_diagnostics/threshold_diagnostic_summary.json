@@ -1,0 +1,116 @@
+{
+  "total_conversations": 20,
+  "messages_per_threshold": 59,
+  "checkpoints_identical": true,
+  "end_to_end_metrics_by_threshold": {
+    "0.00": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 54,
+      "task_detection": {
+        "tp": 17,
+        "fp": 37,
+        "fn": 3,
+        "precision": 0.3148,
+        "recall": 0.85,
+        "f1": 0.4595
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.7647
+      }
+    },
+    "0.45": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "0.50": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "0.60": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "1.00": {
+      "total_conversations": 20,
+      "total_gold_tasks": 20,
+      "total_predicted_tasks": 0,
+      "task_detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 0,
+        "assignee_accuracy": null,
+        "deadline_accuracy": null,
+        "status_accuracy": null
+      }
+    }
+  },
+  "probability_distribution_045_060": {
+    "total_messages": 59,
+    "probs_lt_0.45": 21,
+    "probs_in_[0.45, 0.50)": 0,
+    "probs_in_[0.50, 0.60)": 0,
+    "probs_ge_0.60": 38,
+    "messages_changing_across_0.45_to_0.60": []
+  },
+  "rule_based_override_counts_at_0.50": {
+    "NONE": 54,
+    "STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK": 4,
+    "LINKED_TO_EXISTING_TASK": 1
+  },
+  "root_cause_explanation": "1) Threshold propagation works correctly (0.00 creates 54 tasks, 1.00 creates 0 tasks). 2) Between 0.45, 0.50, and 0.60, classifier probabilities are strongly polarized: 0 of 59 messages fall in [0.45, 0.60) (21 have p < 0.45 and 38 have p >= 0.60). 3) Consequently, 0 messages change threshold-pass status, pipeline decision, or task creation across 0.45, 0.50, and 0.60."
+}

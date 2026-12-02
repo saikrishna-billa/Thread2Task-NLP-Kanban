@@ -1,0 +1,162 @@
+{
+  "note": "Developer-authored functional tests (not independent human-annotated research data; zero overlap with 20-conv benchmark).",
+  "total_cases": 10,
+  "passed": 10,
+  "failed": 0,
+  "cases": [
+    {
+      "case_id": "FUNC_01_suggestion_vs_request",
+      "passed": true,
+      "expected_tasks": 1,
+      "actual_tasks": 1,
+      "expected_reviews": 1,
+      "actual_reviews": 1,
+      "expected_statuses": [
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_02_conditional_assignment",
+      "passed": true,
+      "expected_tasks": 1,
+      "actual_tasks": 1,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_03_negated_and_quoted",
+      "passed": true,
+      "expected_tasks": 0,
+      "actual_tasks": 0,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [],
+      "actual_statuses": [],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_04_acceptance_and_opinion",
+      "passed": true,
+      "expected_tasks": 1,
+      "actual_tasks": 1,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_05_duplicate_reminder",
+      "passed": true,
+      "expected_tasks": 1,
+      "actual_tasks": 1,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO"
+      ],
+      "duplicates_removed": 1
+    },
+    {
+      "case_id": "FUNC_06_distinct_actions_same_object",
+      "passed": true,
+      "expected_tasks": 2,
+      "actual_tasks": 2,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_07_similar_actions_different_objects",
+      "passed": true,
+      "expected_tasks": 2,
+      "actual_tasks": 2,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_08_ambiguous_pronouns_multi_task",
+      "passed": true,
+      "expected_tasks": 2,
+      "actual_tasks": 2,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO",
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_09_completion_and_cancellation",
+      "passed": true,
+      "expected_tasks": 2,
+      "actual_tasks": 2,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "DONE",
+        "CANCELLED"
+      ],
+      "actual_statuses": [
+        "DONE",
+        "CANCELLED"
+      ],
+      "duplicates_removed": 0
+    },
+    {
+      "case_id": "FUNC_10_deadline_modification",
+      "passed": true,
+      "expected_tasks": 1,
+      "actual_tasks": 1,
+      "expected_reviews": 0,
+      "actual_reviews": 0,
+      "expected_statuses": [
+        "TODO"
+      ],
+      "actual_statuses": [
+        "TODO"
+      ],
+      "duplicates_removed": 0
+    }
+  ]
+}

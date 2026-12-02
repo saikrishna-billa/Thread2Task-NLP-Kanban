@@ -1,0 +1,1360 @@
+{
+  "model_name": "Original_V1",
+  "checkpoint_path": "models/action_classifier/",
+  "benchmark": "fresh_benchmark_gold_final.json",
+  "benchmark_provenance": "Developer-authored and author-reviewed (40 conversations, 45 gold tasks)",
+  "total_conversations": 40,
+  "total_gold_tasks": 45,
+  "total_predicted_tasks": 57,
+  "task_detection": {
+    "tp": 41,
+    "fp": 16,
+    "fn": 4,
+    "precision": 0.7193,
+    "recall": 0.9111,
+    "f1": 0.8039
+  },
+  "confirmed_only_task_detection": {
+    "total_confirmed_predicted": 54,
+    "tp": 38,
+    "fp": 16,
+    "fn": 7,
+    "precision": 0.7037,
+    "recall": 0.8444,
+    "f1": 0.7677
+  },
+  "matched_task_attributes": {
+    "matched_tasks": 41,
+    "assignee_correct": 36,
+    "assignee_denominator": 41,
+    "assignee_accuracy": 0.878,
+    "deadline_correct": 35,
+    "deadline_denominator": 41,
+    "deadline_accuracy": 0.8537,
+    "status_correct": 40,
+    "status_denominator": 40,
+    "status_accuracy": 1.0,
+    "status_excluded_tasks": [
+      "FB35_T1"
+    ]
+  },
+  "pipeline_behaviour": {
+    "needs_review_tasks": 3,
+    "held_review_candidates": 0,
+    "unresolved_references": "unavailable",
+    "unresolved_updates": "unavailable",
+    "successfully_applied_updates": "unavailable",
+    "duplicates_removed": "unavailable",
+    "contextual_references_resolved": "unavailable",
+    "compound_splits": "unavailable"
+  },
+  "per_conversation": [
+    {
+      "conversation_id": "FB01",
+      "category": "Explicit assignments and requests",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB01_T1",
+          "gold_description": "Upload the dataset ethics form",
+          "predicted_description": "Upload the dataset ethics form",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Rohan",
+          "pred_assignee": "Rohan",
+          "gold_due_date": "2026-12-09",
+          "pred_due_date": "2026-12-09",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB02",
+      "category": "Explicit assignments and requests",
+      "domain": "Event organization",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB02_T1",
+          "gold_description": "Confirm the catering headcount with the vendor",
+          "predicted_description": "Confirm the catering headcount with the vendor, Marcus?",
+          "similarity": 0.9091,
+          "assignee_correct": false,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Marcus",
+          "pred_assignee": null,
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB03",
+      "category": "Explicit assignments and requests",
+      "domain": "Software development",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB03_T1",
+          "gold_description": "Audit the OAuth token refresh flow",
+          "predicted_description": "Audit the OAuth token refresh flow",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Tariq",
+          "pred_assignee": "Tariq",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB03_T2",
+          "gold_description": "Share the staging logs",
+          "predicted_description": "Also share the staging logs , Devon?",
+          "similarity": 0.75,
+          "assignee_correct": false,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Devon",
+          "pred_assignee": null,
+          "gold_due_date": "2026-12-10",
+          "pred_due_date": "2026-12-10",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB04",
+      "category": "Explicit assignments and requests",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB04_T1",
+          "gold_description": "Book the main conference room for Thursday morning",
+          "predicted_description": "Book the main conference room for Thursday morning",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": null,
+          "pred_assignee": null,
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB05",
+      "category": "Explicit assignments and requests",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB05_T1",
+          "gold_description": "Draft the poster abstract",
+          "predicted_description": "Draft the poster abstract",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Noah",
+          "pred_assignee": "Noah",
+          "gold_due_date": "2026-12-11",
+          "pred_due_date": "2026-12-11",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB06",
+      "category": "Personal commitments",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB06_T1",
+          "gold_description": "Benchmark the PostgreSQL query latency",
+          "predicted_description": "Benchmark the PostgreSQL query latency tonight",
+          "similarity": 0.8889,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Zara",
+          "pred_assignee": "Zara",
+          "gold_due_date": "2026-12-08",
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB07",
+      "category": "Personal commitments",
+      "domain": "Event organization",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB07_T1",
+          "gold_description": "Order the name badges",
+          "predicted_description": "Order the name badges",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Kavya",
+          "pred_assignee": "Kavya",
+          "gold_due_date": "2026-12-10",
+          "pred_due_date": "2026-12-10",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB08",
+      "category": "Personal commitments",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB08_T1",
+          "gold_description": "Circulate the Q1 travel policy summary",
+          "predicted_description": "Circulate the Q1 travel policy summary",
+          "similarity": 1.0,
+          "assignee_correct": false,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Priya",
+          "pred_assignee": "I",
+          "gold_due_date": "2026-12-09",
+          "pred_due_date": "2026-12-09",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB09",
+      "category": "Personal commitments",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB09_T1",
+          "gold_description": "Proofread the literature review section",
+          "predicted_description": "Proofread the literature review section",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Elena",
+          "pred_assignee": "Elena",
+          "gold_due_date": "2026-12-12",
+          "pred_due_date": "2026-12-12",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB10",
+      "category": "Personal commitments",
+      "domain": "Software development",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB10_T1",
+          "gold_description": "Rotate the staging API keys",
+          "predicted_description": "Rotate the staging API keys",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Sana",
+          "pred_assignee": "Sana",
+          "gold_due_date": "2026-12-11",
+          "pred_due_date": "2026-12-11",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB10_T2",
+          "gold_description": "Work on the CI cache cleanup",
+          "predicted_description": "Start working on the CI cache cleanup",
+          "similarity": 0.6667,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Tariq",
+          "pred_assignee": "Tariq",
+          "gold_due_date": null,
+          "pred_due_date": "2026-12-09",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB11",
+      "category": "Suggestions and non-actionable discussions",
+      "domain": "Software development",
+      "gold_count": 0,
+      "predicted_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB12",
+      "category": "Suggestions and non-actionable discussions",
+      "domain": "Event organization",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "We can discuss that after lunch"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB13",
+      "category": "Suggestions and non-actionable discussions",
+      "domain": "General workplace",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "Don't send the client invoice before finance signs off"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB14",
+      "category": "Suggestions and non-actionable discussions",
+      "domain": "Academic project",
+      "gold_count": 0,
+      "predicted_count": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "Someone should probably check the lab printer toner eventually"
+        },
+        {
+          "task_id": "t0002",
+          "description": "Let's think about the demo layout next week"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB15",
+      "category": "Suggestions and non-actionable discussions",
+      "domain": "Software development",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "We might want to upgrade Node.js later this quarter"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB16",
+      "category": "Compound and multiple tasks",
+      "domain": "Software development",
+      "gold_count": 2,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "comparisons": [
+        {
+          "gold_task_id": "FB16_T2",
+          "gold_description": "Tag the v2.1 release",
+          "predicted_description": "Update the API changelog and tag the v2.1 release",
+          "similarity": 0.7273,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": null,
+          "pred_assignee": null,
+          "gold_due_date": "2026-12-11",
+          "pred_due_date": "2026-12-11",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [
+        {
+          "gold_task_id": "FB16_T1",
+          "description": "Update the API changelog"
+        }
+      ],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB17",
+      "category": "Compound and multiple tasks",
+      "domain": "Event organization",
+      "gold_count": 3,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "comparisons": [
+        {
+          "gold_task_id": "FB17_T2",
+          "gold_description": "Reserve the AV cart",
+          "predicted_description": "Print the workshop handouts and reserve the AV cart",
+          "similarity": 0.6667,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Sana",
+          "pred_assignee": "Sana",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB17_T3",
+          "gold_description": "Test the auditorium microphones",
+          "predicted_description": "Test the auditorium microphones",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Tariq",
+          "pred_assignee": "Tariq",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [
+        {
+          "gold_task_id": "FB17_T1",
+          "description": "Print the workshop handouts"
+        }
+      ],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB18",
+      "category": "Compound and multiple tasks",
+      "domain": "Academic project",
+      "gold_count": 3,
+      "predicted_count": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB18_T1",
+          "gold_description": "Write the ablation script",
+          "predicted_description": "Write the ablation script",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Devon",
+          "pred_assignee": "Devon",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB18_T2",
+          "gold_description": "Review the ablation script",
+          "predicted_description": "Review the ablation script",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Hana",
+          "pred_assignee": "Hana",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB18_T3",
+          "gold_description": "Plot the error bars",
+          "predicted_description": "Plot the error bars",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Lucas",
+          "pred_assignee": "Lucas",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB19",
+      "category": "Compound and multiple tasks",
+      "domain": "General workplace",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB19_T1",
+          "gold_description": "Check and verify the payroll export",
+          "predicted_description": "Check and verify the payroll export",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Noah",
+          "pred_assignee": "Noah",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB19_T2",
+          "gold_description": "Archive the signed vendor contracts",
+          "predicted_description": "Archive the signed vendor contracts",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Zara",
+          "pred_assignee": "Zara",
+          "gold_due_date": "2026-12-15",
+          "pred_due_date": "2026-12-15",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB20",
+      "category": "Compound and multiple tasks",
+      "domain": "Software development",
+      "gold_count": 2,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "comparisons": [
+        {
+          "gold_task_id": "FB20_T2",
+          "gold_description": "Share the incident postmortem with engineering",
+          "predicted_description": "Draft the incident postmortem and share it with engineering",
+          "similarity": 0.8333,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Kavya",
+          "pred_assignee": "Kavya",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [
+        {
+          "gold_task_id": "FB20_T1",
+          "description": "Draft the incident postmortem"
+        }
+      ],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB21",
+      "category": "Contextual acceptance and references",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB21_T1",
+          "gold_description": "Renew the SSL certificate",
+          "predicted_description": "Renew the SSL certificate",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Rohan",
+          "pred_assignee": "Rohan",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB22",
+      "category": "Contextual acceptance and references",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB22_T1",
+          "gold_description": "Update the Docker base image",
+          "predicted_description": "Can someone update the Docker base image?",
+          "similarity": 0.8,
+          "assignee_correct": false,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Marcus",
+          "pred_assignee": null,
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "Take care of that"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB23",
+      "category": "Contextual acceptance and references",
+      "domain": "Event organization",
+      "gold_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB23_T1",
+          "gold_description": "Prepare the speaker bios",
+          "predicted_description": "Prepare the speaker bios",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Tariq",
+          "pred_assignee": "Tariq",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB23_T2",
+          "gold_description": "Order the stage banner",
+          "predicted_description": "Order the stage banner",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Claire",
+          "pred_assignee": "Claire",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB24",
+      "category": "Contextual acceptance and references",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB24_T1",
+          "gold_description": "Compile the survey responses",
+          "predicted_description": "Compile the survey responses",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Lucas",
+          "pred_assignee": "Lucas",
+          "gold_due_date": "2026-12-14",
+          "pred_due_date": "2026-12-14",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "I'll compile the survey responses"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB25",
+      "category": "Contextual acceptance and references",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB25_T1",
+          "gold_description": "Submit the facility invoice",
+          "predicted_description": "Submit the facility invoice",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Noah",
+          "pred_assignee": "Noah",
+          "gold_due_date": "2026-12-16",
+          "pred_due_date": "2026-12-16",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB26",
+      "category": "Deadline modifications and reassignment",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB26_T1",
+          "gold_description": "Finish the webhook retry logic",
+          "predicted_description": "Finish the webhook retry logic",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Ben",
+          "pred_assignee": "Ben",
+          "gold_due_date": "2026-12-18",
+          "pred_due_date": "2026-12-16",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "Move the webhook retry logic deadline to Friday"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB27",
+      "category": "Deadline modifications and reassignment",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB27_T1",
+          "gold_description": "Prepare the bibliography",
+          "predicted_description": "Prepare the bibliography",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Priya",
+          "pred_assignee": "Priya",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB28",
+      "category": "Deadline modifications and reassignment",
+      "domain": "Event organization",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB28_T1",
+          "gold_description": "Book the keynote flight",
+          "predicted_description": "Book the keynote flight",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Marcus",
+          "pred_assignee": "Marcus",
+          "gold_due_date": "2026-12-16",
+          "pred_due_date": "2026-12-16",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB29",
+      "category": "Deadline modifications and reassignment",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB29_T1",
+          "gold_description": "Submit the quarterly compliance form",
+          "predicted_description": "Submit the quarterly compliance form",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Tariq",
+          "pred_assignee": "Tariq",
+          "gold_due_date": "2026-12-21",
+          "pred_due_date": "2026-12-15",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "Push the quarterly compliance form deadline to 2026-12-21"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB30",
+      "category": "Deadline modifications and reassignment",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB30_T1",
+          "gold_description": "Migrate the redis cache",
+          "predicted_description": "Migrate the redis cache",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Devon",
+          "pred_assignee": "Devon",
+          "gold_due_date": "2026-12-21",
+          "pred_due_date": "2026-12-15",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "I can finish the redis cache instead"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB31",
+      "category": "Completion and cancellation",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB31_T1",
+          "gold_description": "Patch the CSRF middleware",
+          "predicted_description": "Patch the CSRF middleware",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Lucas",
+          "pred_assignee": "Lucas",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "DONE",
+          "pred_status": "DONE"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB32",
+      "category": "Completion and cancellation",
+      "domain": "Event organization",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB32_T1",
+          "gold_description": "Print the parking passes",
+          "predicted_description": "Print the parking passes",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Noah",
+          "pred_assignee": "Noah",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "CANCELLED",
+          "pred_status": "CANCELLED"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB33",
+      "category": "Completion and cancellation",
+      "domain": "Academic project",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB33_T1",
+          "gold_description": "Clean the sensor dataset",
+          "predicted_description": "Clean the sensor dataset",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Ben",
+          "pred_assignee": "Ben",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "IN_PROGRESS",
+          "pred_status": "IN_PROGRESS"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB34",
+      "category": "Completion and cancellation",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB34_T1",
+          "gold_description": "Draft the vendor RFP",
+          "predicted_description": "Draft the vendor RFP",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Owen",
+          "pred_assignee": "Owen",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "CANCELLED",
+          "pred_status": "CANCELLED"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB35",
+      "category": "Completion and cancellation",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB35_T1",
+          "gold_description": "Deploy the metrics exporter",
+          "predicted_description": "Deploy the metrics exporter",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": null,
+          "exclude_from_status_accuracy": true,
+          "gold_assignee": "Rohan",
+          "pred_assignee": "Rohan",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "DONE",
+          "pred_status": "DONE"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": []
+    },
+    {
+      "conversation_id": "FB36",
+      "category": "Mixed, difficult conversations",
+      "domain": "Software development",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 0,
+      "fp": 2,
+      "fn": 1,
+      "comparisons": [],
+      "missed_gold_tasks": [
+        {
+          "gold_task_id": "FB36_T1",
+          "description": "Publish the package"
+        }
+      ],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "The reviewer wrote, \"Please add an ablation table\" in the feedback"
+        },
+        {
+          "task_id": "t0002",
+          "description": "If the unit tests pass, Tariq will publish the package"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB37",
+      "category": "Mixed, difficult conversations",
+      "domain": "General workplace",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB37_T1",
+          "gold_description": "Prepare the monthly expense summary",
+          "predicted_description": "Prepare the monthly expense summary",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Hana",
+          "pred_assignee": "Hana",
+          "gold_due_date": "2026-12-18",
+          "pred_due_date": "2026-12-18",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "Reminder to prepare the monthly expense summary"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB38",
+      "category": "Mixed, difficult conversations",
+      "domain": "Event organization",
+      "gold_count": 1,
+      "predicted_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB38_T1",
+          "gold_description": "Send the sponsor welcome packet",
+          "predicted_description": "Don't forget to send the sponsor welcome packet",
+          "similarity": 0.7273,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Zara",
+          "pred_assignee": "Zara",
+          "gold_due_date": "2026-12-17",
+          "pred_due_date": "2026-12-17",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "Don't unlock the registration form before noon"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB39",
+      "category": "Mixed, difficult conversations",
+      "domain": "Academic project",
+      "gold_count": 2,
+      "predicted_count": 3,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [
+        {
+          "gold_task_id": "FB39_T1",
+          "gold_description": "Write the user study protocol",
+          "predicted_description": "Write the user study protocol",
+          "similarity": 1.0,
+          "assignee_correct": true,
+          "deadline_correct": true,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Owen",
+          "pred_assignee": "Owen",
+          "gold_due_date": null,
+          "pred_due_date": null,
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        },
+        {
+          "gold_task_id": "FB39_T2",
+          "gold_description": "Review the user study protocol",
+          "predicted_description": "Start working on the user study protocol",
+          "similarity": 0.6667,
+          "assignee_correct": false,
+          "deadline_correct": false,
+          "status_correct": true,
+          "exclude_from_status_accuracy": false,
+          "gold_assignee": "Priya",
+          "pred_assignee": "Owen",
+          "gold_due_date": null,
+          "pred_due_date": "2026-12-17",
+          "gold_status": "TODO",
+          "pred_status": "TODO"
+        }
+      ],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0002",
+          "description": "I can review it once it's ready"
+        }
+      ]
+    },
+    {
+      "conversation_id": "FB40",
+      "category": "Mixed, difficult conversations",
+      "domain": "General workplace",
+      "gold_count": 0,
+      "predicted_count": 1,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "comparisons": [],
+      "missed_gold_tasks": [],
+      "extra_predicted_tasks": [
+        {
+          "task_id": "t0001",
+          "description": "The client said, \"Please resend the invoice\" last week"
+        }
+      ]
+    }
+  ]
+}

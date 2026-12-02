@@ -7,10 +7,17 @@ from pathlib import Path
 
 import streamlit as st
 
-from run_pipeline import (
-    run_thread2task,
-    DEMO_TRANSCRIPT,
+from run_pipeline import DEMO_TRANSCRIPT
+from v2_pipeline_wrapper import (
+    load_v2_models,
+    run_thread2task_v2,
 )
+
+
+@st.cache_resource(show_spinner="Loading Thread2Task V2 models...")
+def get_cached_v2_models():
+    """Cache DistilBERT V2 and MiniLM models across Streamlit reruns."""
+    return load_v2_models()
 
 
 ROOT = Path(__file__).resolve().parent
@@ -99,6 +106,9 @@ def initialize_board():
         st.session_state.board_metadata = (
             saved_board.get("metadata", {})
         )
+        st.session_state.review_candidates = saved_board.get("review_candidates", [])
+        st.session_state.unresolved_references = saved_board.get("unresolved_references", [])
+        st.session_state.unresolved_updates = saved_board.get("unresolved_updates", [])
         st.session_state.board_source = "Saved board"
 
     else:
@@ -111,12 +121,18 @@ def initialize_board():
             st.session_state.board_metadata = (
                 ai_result.get("metadata", {})
             )
+            st.session_state.review_candidates = ai_result.get("review_candidates", [])
+            st.session_state.unresolved_references = ai_result.get("unresolved_references", [])
+            st.session_state.unresolved_updates = ai_result.get("unresolved_updates", [])
             st.session_state.board_source = (
                 "Latest NLP output"
             )
         else:
             st.session_state.board_tasks = []
             st.session_state.board_metadata = {}
+            st.session_state.review_candidates = []
+            st.session_state.unresolved_references = []
+            st.session_state.unresolved_updates = []
             st.session_state.board_source = (
                 "Empty board"
             )
@@ -132,7 +148,7 @@ def save_board():
     """
 
     payload = {
-        "format_version": 1,
+        "format_version": 2,
         "saved_at": datetime.now().isoformat(
             timespec="seconds"
         ),
@@ -140,6 +156,9 @@ def save_board():
             st.session_state.board_metadata
         ),
         "tasks": st.session_state.board_tasks,
+        "review_candidates": st.session_state.get("review_candidates", []),
+        "unresolved_references": st.session_state.get("unresolved_references", []),
+        "unresolved_updates": st.session_state.get("unresolved_updates", []),
     }
 
     write_json(BOARD_PATH, payload)
@@ -148,13 +167,23 @@ def save_board():
     st.session_state.board_source = "Saved board"
 
 
-def replace_board(tasks, metadata, source):
+def replace_board(
+    tasks,
+    metadata,
+    source,
+    review_candidates=None,
+    unresolved_references=None,
+    unresolved_updates=None,
+):
     st.session_state.board_tasks = deepcopy(
         tasks
     )
     st.session_state.board_metadata = deepcopy(
         metadata
     )
+    st.session_state.review_candidates = deepcopy(review_candidates or [])
+    st.session_state.unresolved_references = deepcopy(unresolved_references or [])
+    st.session_state.unresolved_updates = deepcopy(unresolved_updates or [])
     st.session_state.board_source = source
     st.session_state.unsaved_changes = True
 
@@ -215,6 +244,9 @@ with st.sidebar:
                 saved.get("tasks", []),
                 saved.get("metadata", {}),
                 "Saved board",
+                review_candidates=saved.get("review_candidates", []),
+                unresolved_references=saved.get("unresolved_references", []),
+                unresolved_updates=saved.get("unresolved_updates", []),
             )
 
             st.session_state.unsaved_changes = False
@@ -256,9 +288,18 @@ with st.sidebar:
 
     st.divider()
 
+    pipeline_choice = st.radio(
+        "NLP pipeline",
+        options=["V2 (E6.1)", "V1 (Baseline)"],
+        index=0,
+        help="V2 uses full-dataset DistilBERT, E6.1 discourse refinement, and MiniLM semantic matching.",
+    )
+    selected_mode = "V2" if pipeline_choice.startswith("V2") else "V1"
+
     st.caption(
-        "Model: Fine-tuned DistilBERT "
-        "+ discourse and context analysis"
+        "Active: DistilBERT V2 (0.50) + E6.1 + MiniLM (0.78/0.65)"
+        if selected_mode == "V2"
+        else "Active: V1 Baseline DistilBERT (0.50)"
     )
 
 
@@ -309,15 +350,24 @@ with st.expander(
         ]
 
         with st.spinner(
-            "Running the Thread2Task NLP pipeline..."
+            f"Running the Thread2Task {selected_mode} NLP pipeline..."
         ):
             try:
-                result = run_thread2task(
-                    transcript,
-                    known_speakers=(
-                        known_speakers or None
-                    ),
-                )
+                if selected_mode == "V2":
+                    v2_pipe, v2_matcher = get_cached_v2_models()
+                    result = run_thread2task_v2(
+                        transcript,
+                        known_speakers=(known_speakers or None),
+                        action_pipeline=v2_pipe,
+                        matcher=v2_matcher,
+                        pipeline_mode="V2",
+                    )
+                else:
+                    result = run_thread2task_v2(
+                        transcript,
+                        known_speakers=(known_speakers or None),
+                        pipeline_mode="V1",
+                    )
 
                 # Store the original inference result.
                 # User edits are stored elsewhere.
@@ -334,7 +384,10 @@ with st.expander(
                 replace_board(
                     result.get("tasks", []),
                     metadata,
-                    "New NLP extraction",
+                    f"New NLP extraction ({selected_mode})",
+                    review_candidates=result.get("review_candidates", []),
+                    unresolved_references=result.get("unresolved_references", []),
+                    unresolved_updates=result.get("unresolved_updates", []),
                 )
 
                 st.rerun()
@@ -656,6 +709,35 @@ else:
         ):
             for task in cancelled_tasks:
                 render_task_card(task)
+
+
+# ---------------------------------------------------
+# Held review candidates & unresolved items
+# ---------------------------------------------------
+held_reviews = st.session_state.get("review_candidates", [])
+unres_refs = st.session_state.get("unresolved_references", [])
+unres_updates = st.session_state.get("unresolved_updates", [])
+
+if held_reviews or unres_refs or unres_updates:
+    st.subheader("4. Review & unresolved items")
+    if held_reviews:
+        with st.expander(f"Held review candidates ({len(held_reviews)})", expanded=False):
+            for item in held_reviews:
+                st.write(f"**{item.get('speaker', 'Unknown')}** ({item.get('message_id', '-')}) — `{item.get('intent', 'REVIEW')}`")
+                st.caption(item.get("text", ""))
+                st.caption(f"Reason: {item.get('reason', '')}")
+    if unres_refs:
+        with st.expander(f"Unresolved contextual references ({len(unres_refs)})", expanded=False):
+            for item in unres_refs:
+                st.write(f"**{item.get('speaker', 'Unknown')}** ({item.get('message_id', '-')})")
+                st.caption(item.get("text", ""))
+                st.caption(f"Reason: {item.get('reason', '')}")
+    if unres_updates:
+        with st.expander(f"Unresolved state updates ({len(unres_updates)})", expanded=False):
+            for item in unres_updates:
+                st.write(f"Event `{item.get('event_type', 'UPDATE')}` ({item.get('message_id', '-')})")
+                st.caption(item.get("text", ""))
+                st.caption(f"Reason: {item.get('reason', '')}")
 
 
 st.divider()

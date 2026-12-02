@@ -1,0 +1,174 @@
+{
+  "experiment": "E1_action_threshold_optimization",
+  "checkpoint_path": "models\\action_classifier",
+  "dataset_sizes": {
+    "train": {
+      "total": 6971,
+      "class_distribution": {
+        "NONE": 6012,
+        "ACTION_ITEM": 959
+      }
+    },
+    "val": {
+      "total": 848,
+      "class_distribution": {
+        "NONE": 739,
+        "ACTION_ITEM": 109
+      }
+    },
+    "test": {
+      "total": 929,
+      "class_distribution": {
+        "NONE": 820,
+        "ACTION_ITEM": 109
+      }
+    }
+  },
+  "selection_criteria": {
+    "sweep_range": "0.10 to 0.95 step 0.05",
+    "best_f1": "Maximize validation F1 (tie-break: precision, closest to 0.50)",
+    "best_precision_recall_ge_baseline": "Maximize validation precision subject to validation recall >= recall at 0.50"
+  },
+  "selected_thresholds_validation": {
+    "baseline_0.50": {
+      "threshold": 0.5,
+      "precision": 0.576577,
+      "recall": 0.587156,
+      "f1": 0.581818,
+      "accuracy": 0.891509,
+      "tp": 64,
+      "tn": 692,
+      "fp": 47,
+      "fn": 45
+    },
+    "best_f1": {
+      "threshold": 0.45,
+      "precision": 0.570175,
+      "recall": 0.59633,
+      "f1": 0.58296,
+      "accuracy": 0.89033,
+      "tp": 65,
+      "tn": 690,
+      "fp": 49,
+      "fn": 44
+    },
+    "best_precision_recall_ge_baseline": {
+      "threshold": 0.6,
+      "precision": 0.576577,
+      "recall": 0.587156,
+      "f1": 0.581818,
+      "accuracy": 0.891509,
+      "tp": 64,
+      "tn": 692,
+      "fp": 47,
+      "fn": 45
+    }
+  },
+  "frozen_thresholds_evaluated": [
+    0.5,
+    0.45,
+    0.6
+  ],
+  "test_results_for_selected_thresholds": {
+    "baseline_0.50": {
+      "threshold": 0.5,
+      "precision": 0.525,
+      "recall": 0.577982,
+      "f1": 0.550218,
+      "accuracy": 0.889128,
+      "tp": 63,
+      "tn": 763,
+      "fp": 57,
+      "fn": 46
+    },
+    "best_f1": {
+      "threshold": 0.45,
+      "precision": 0.520661,
+      "recall": 0.577982,
+      "f1": 0.547826,
+      "accuracy": 0.888052,
+      "tp": 63,
+      "tn": 762,
+      "fp": 58,
+      "fn": 46
+    },
+    "best_precision_recall_ge_baseline": {
+      "threshold": 0.6,
+      "precision": 0.534483,
+      "recall": 0.568807,
+      "f1": 0.551111,
+      "accuracy": 0.891281,
+      "tp": 62,
+      "tn": 766,
+      "fp": 54,
+      "fn": 47
+    }
+  },
+  "end_to_end_benchmark_results": {
+    "0.50": {
+      "report_file": "data\\evaluation\\v2\\threshold_optimization\\end_to_end_threshold_0.50.json",
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "0.45": {
+      "report_file": "data\\evaluation\\v2\\threshold_optimization\\end_to_end_threshold_0.45.json",
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    },
+    "0.60": {
+      "report_file": "data\\evaluation\\v2\\threshold_optimization\\end_to_end_threshold_0.60.json",
+      "total_predicted_tasks": 37,
+      "task_detection": {
+        "tp": 17,
+        "fp": 20,
+        "fn": 3,
+        "precision": 0.4595,
+        "recall": 0.85,
+        "f1": 0.5965
+      },
+      "matched_task_attributes": {
+        "matched_tasks": 17,
+        "assignee_accuracy": 0.9412,
+        "deadline_accuracy": 0.8235,
+        "status_accuracy": 0.8235
+      }
+    }
+  },
+  "gpu_info": {
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 2050",
+    "peak_vram_mb": 364.98
+  },
+  "warnings": [
+    "Baseline DistilBERT checkpoint was trained on weak/noisy labels (1,200 train / 300 val subset).",
+    "End-to-end conversations (10 starter conversations) serve as a development benchmark, not an independent unbiased test set.",
+    "action_pipeline.py was NOT modified; threshold changes are experimental only."
+  ]
+}

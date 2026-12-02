@@ -3,28 +3,37 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .pytest_cache/
 
 # Local configuration and secrets
 .env
 .env.*
+.streamlit/
 .streamlit/secrets.toml
 
-# Generated data
+# Generated and downloaded data
 data/raw/
 data/processed/
 
-# Evaluation outputs
+# Evaluation outputs (temporary / draft reports)
 data/evaluation/heldout/evaluation_report_*.json
 
-# Large trained model weights
-# Trained model weights and checkpoints
+# Large trained model weights and checkpoints
 models/**/*.safetensors
+models/**/*.bin
 *.pth
 *.pt
 *.ckpt
-
+*.h5
 models/action_classifier_smoke/
+
+# Logs and caches
+*.log
+*.tmp
+logs/
+.cache/
 
 # IDE configuration
 .vscode/

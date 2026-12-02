@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-12-02T12:26:02+05:30",
+  "configurations": {
+    "A_original_v1": {
+      "classifier_checkpoint": "models/action_classifier/",
+      "discourse_module": "discourse_engine.py",
+      "context_module": "context_engine.py",
+      "state_module": "task_state_engine.py",
+      "action_threshold": 0.5
+    },
+    "B_e6_1_corrected": {
+      "classifier_checkpoint": "models/action_classifier_v2_full/",
+      "pipeline_module": "discourse_refinement_e6.py",
+      "semantic_matcher_module": "semantic_matcher.py",
+      "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "action_threshold": 0.5,
+      "duplicate_similarity_threshold": 0.78,
+      "context_similarity_threshold": 0.65
+    }
+  },
+  "sha256_hashes": {
+    "action_pipeline.py": "db8a4fff3b7854f9bc258f4ce49ed5c09a0170f6497e1b82736601095951b888",
+    "discourse_engine.py": "68f29958e74c3b43881cd40c3fdd6db600adab3d8bca3b43bb5155d4f3f12735",
+    "context_engine.py": "97bd788da9aca58cf8629a001f60cac5143ecb0427f4f16ba337e35e4808d360",
+    "task_extractor.py": "f6f26950b4503e5c63985a8aa8e735eed74abfec95250d89fd02d6b48e19551e",
+    "task_state_engine.py": "0c4370382713281d9da60e95f10926db1901921077141bef589f8a8ad5fb71e0",
+    "run_pipeline.py": "1faaa046ff3a5d4e5acd582f3de76f98acb049ac0163342b86c96c827901cb4e",
+    "parser_v2.py": "3ca6071a1fe96d9d6605562a768a3b2af151aaf0309962e912a0e77e7f8ae547",
+    "discourse_refinement_e6.py": "290e132625bfc939c91db0e8945572e72f3aaef348fee38601b503c16605a40e",
+    "semantic_matcher.py": "00e82cd67d79855a57446dd2301dc9dbdcda6a35ab3d133a9719d80abbdbe78d",
+    "models/action_classifier/model.safetensors": "6f73d09dc11dbe0452bec542b7dd40ba3e0b27a9e1b588d1ad2ed5d354d8a7c8",
+    "models/action_classifier/config.json": "220baa700f34dbea0eb3ae056b103ac802395f54dde234dbb32818a59af1e5f7",
+    "models/action_classifier_v2_full/model.safetensors": "918a10b45bbe3332ea59f1d3210f0c08f25393b54f170e5aadda5e6c696cda87",
+    "models/action_classifier_v2_full/config.json": "220baa700f34dbea0eb3ae056b103ac802395f54dde234dbb32818a59af1e5f7"
+  }
+}

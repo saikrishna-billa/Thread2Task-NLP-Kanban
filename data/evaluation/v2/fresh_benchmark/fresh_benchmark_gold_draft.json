@@ -1,0 +1,1070 @@
+[
+  {
+    "conversation_id": "FB01",
+    "category": "Explicit assignments and requests",
+    "domain": "Academic project",
+    "transcript": "[2026-12-07 09:00] Priya: Good morning everyone, let's check our capstone milestones.\n[2026-12-07 09:02] Priya: Rohan, please upload the dataset ethics form by Wednesday.\n[2026-12-07 09:04] Rohan: The campus portal was slow last night.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB01_T1",
+        "description": "Upload the dataset ethics form",
+        "assignee": "Rohan",
+        "due_date": "2026-12-09",
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit polite request directed to Rohan with Wednesday deadline; greeting and portal remark are non-actionable.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB02",
+    "category": "Explicit assignments and requests",
+    "domain": "Event organization",
+    "transcript": "[2026-12-07 10:00] Elena: Could you confirm the catering headcount with the vendor, Marcus?\n[2026-12-07 10:03] Marcus: What is our maximum budget per person?\n[2026-12-07 10:05] Elena: Twenty-five dollars per guest.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB02_T1",
+        "description": "Confirm the catering headcount with the vendor",
+        "assignee": "Marcus",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Direct request to Marcus; follow-up budget question and answer are informational.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB03",
+    "category": "Explicit assignments and requests",
+    "domain": "Software development",
+    "transcript": "[2026-12-07 11:00] Sana: Tariq has been assigned to audit the OAuth token refresh flow.\n[2026-12-07 11:02] Claire: Can you also share the staging logs by 2026-12-10, Devon?\n[2026-12-07 11:04] Tariq: Makes sense.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB03_T1",
+        "description": "Audit the OAuth token refresh flow",
+        "assignee": "Tariq",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit passive assignment to Tariq.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB03_T2",
+        "description": "Share the staging logs",
+        "assignee": "Devon",
+        "due_date": "2026-12-10",
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit request to Devon with ISO date.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB04",
+    "category": "Explicit assignments and requests",
+    "domain": "General workplace",
+    "transcript": "[2026-12-07 14:00] Hana: Please book the main conference room for Thursday morning.\n[2026-12-07 14:02] Lucas: The projector in Room B was flickering yesterday.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB04_T1",
+        "description": "Book the main conference room for Thursday morning",
+        "assignee": null,
+        "due_date": "2026-12-10",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit request without a named assignee; Thursday resolves to 2026-12-10.",
+        "ambiguity_note": "Unassigned group request; assignee left null."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB05",
+    "category": "Explicit assignments and requests",
+    "domain": "Academic project",
+    "transcript": "[2026-12-07 15:00] Meera: Noah, draft the poster abstract by Friday.\n[2026-12-07 15:02] Noah: When is the departmental print shop open?\n[2026-12-07 15:05] Meera: Until 4 PM on weekdays.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB05_T1",
+        "description": "Draft the poster abstract",
+        "assignee": "Noah",
+        "due_date": "2026-12-11",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Direct imperative assignment to Noah with Friday deadline.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB06",
+    "category": "Personal commitments",
+    "domain": "Software development",
+    "transcript": "[2026-12-08 09:10] Zara: I'll benchmark the PostgreSQL query latency tonight.\n[2026-12-08 09:12] Ben: Our production traffic spiked at midnight.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB06_T1",
+        "description": "Benchmark the PostgreSQL query latency",
+        "assignee": "Zara",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First-person commitment by Zara introducing a new task.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB07",
+    "category": "Personal commitments",
+    "domain": "Event organization",
+    "transcript": "[2026-12-08 10:15] Kavya: I'm going to order the name badges by Thursday.\n[2026-12-08 10:18] Owen: Last year's lanyards are still in storage.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB07_T1",
+        "description": "Order the name badges",
+        "assignee": "Kavya",
+        "due_date": "2026-12-10",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First-person commitment by Kavya with Thursday deadline.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB08",
+    "category": "Personal commitments",
+    "domain": "General workplace",
+    "transcript": "[2026-12-08 11:20] Priya: I will circulate the Q1 travel policy summary tomorrow.\n[2026-12-08 11:22] Rohan: Thanks, that's helpful.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB08_T1",
+        "description": "Circulate the Q1 travel policy summary",
+        "assignee": "Priya",
+        "due_date": "2026-12-09",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit personal commitment with tomorrow deadline.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB09",
+    "category": "Personal commitments",
+    "domain": "Academic project",
+    "transcript": "[2026-12-08 13:00] Elena: I promise to proofread the literature review section by 2026-12-12.\n[2026-12-08 13:03] Marcus: Good point, the citations look dense.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB09_T1",
+        "description": "Proofread the literature review section",
+        "assignee": "Elena",
+        "due_date": "2026-12-12",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Explicit promise/commitment by Elena.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB10",
+    "category": "Personal commitments",
+    "domain": "Software development",
+    "transcript": "[2026-12-08 16:00] Sana: I'll rotate the staging API keys before Friday.\n[2026-12-08 16:02] Tariq: I'll start working on the CI cache cleanup tomorrow.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB10_T1",
+        "description": "Rotate the staging API keys",
+        "assignee": "Sana",
+        "due_date": "2026-12-11",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Commitment by Sana.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB10_T2",
+        "description": "Work on the CI cache cleanup",
+        "assignee": "Tariq",
+        "due_date": "2026-12-09",
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Future start intention by Tariq remains TODO.",
+        "ambiguity_note": "Future start intention with 'tomorrow' deadline; status remains TODO."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB11",
+    "category": "Suggestions and non-actionable discussions",
+    "domain": "Software development",
+    "transcript": "[2026-12-09 09:00] Claire: Maybe we could migrate the docs to MkDocs someday.\n[2026-12-09 09:02] Devon: What if we also added dark mode to the admin portal?\n[2026-12-09 09:04] Sana: I agree, that would look cleaner.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  },
+  {
+    "conversation_id": "FB12",
+    "category": "Suggestions and non-actionable discussions",
+    "domain": "Event organization",
+    "transcript": "[2026-12-09 10:00] Hana: Hello everyone, let's review our event agenda.\n[2026-12-09 10:03] Lucas: Perhaps we could invite an alumni panel.\n[2026-12-09 10:05] Meera: We can discuss that after lunch.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  },
+  {
+    "conversation_id": "FB13",
+    "category": "Suggestions and non-actionable discussions",
+    "domain": "General workplace",
+    "transcript": "[2026-12-09 11:00] Noah: Don't send the client invoice before finance signs off.\n[2026-12-09 11:02] Zara: The vendor replied yesterday about the holiday schedule.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  },
+  {
+    "conversation_id": "FB14",
+    "category": "Suggestions and non-actionable discussions",
+    "domain": "Academic project",
+    "transcript": "[2026-12-09 14:00] Ben: Someone should probably check the lab printer toner eventually.\n[2026-12-09 14:02] Kavya: Let's think about the demo layout next week.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  },
+  {
+    "conversation_id": "FB15",
+    "category": "Suggestions and non-actionable discussions",
+    "domain": "Software development",
+    "transcript": "[2026-12-09 15:30] Owen: We might want to upgrade Node.js later this quarter.\n[2026-12-09 15:32] Priya: How many microservices are still on Node 18?\n[2026-12-09 15:35] Owen: Three internal services.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  },
+  {
+    "conversation_id": "FB16",
+    "category": "Compound and multiple tasks",
+    "domain": "Software development",
+    "transcript": "[2026-12-10 09:00] Rohan: Please update the API changelog and tag the v2.1 release by Friday.\n[2026-12-10 09:02] Elena: Nice, users have been waiting for that.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB16_T1",
+        "description": "Update the API changelog",
+        "assignee": null,
+        "due_date": "2026-12-11",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First independent obligation in compound request.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB16_T2",
+        "description": "Tag the v2.1 release",
+        "assignee": null,
+        "due_date": "2026-12-11",
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Second independent obligation sharing Friday deadline.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB17",
+    "category": "Compound and multiple tasks",
+    "domain": "Event organization",
+    "transcript": "[2026-12-10 10:00] Marcus: Sana, print the workshop handouts and reserve the AV cart.\n[2026-12-10 10:03] Tariq: I'll test the auditorium microphones.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB17_T1",
+        "description": "Print the workshop handouts",
+        "assignee": "Sana",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First clause assigned to Sana.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB17_T2",
+        "description": "Reserve the AV cart",
+        "assignee": "Sana",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Second clause sharing assignee Sana.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB17_T3",
+        "description": "Test the auditorium microphones",
+        "assignee": "Tariq",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Separate commitment by Tariq.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB18",
+    "category": "Compound and multiple tasks",
+    "domain": "Academic project",
+    "transcript": "[2026-12-10 11:30] Claire: Devon, write the ablation script.\n[2026-12-10 11:32] Claire: Hana, review the ablation script.\n[2026-12-10 11:34] Claire: Lucas, plot the error bars.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB18_T1",
+        "description": "Write the ablation script",
+        "assignee": "Devon",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First task (write) assigned to Devon.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB18_T2",
+        "description": "Review the ablation script",
+        "assignee": "Hana",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Distinct action (review) on same object assigned to Hana.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB18_T3",
+        "description": "Plot the error bars",
+        "assignee": "Lucas",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0003"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Third independent task assigned to Lucas.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB19",
+    "category": "Compound and multiple tasks",
+    "domain": "General workplace",
+    "transcript": "[2026-12-10 14:00] Meera: Noah, please check and verify the payroll export.\n[2026-12-10 14:02] Meera: Zara, archive the signed vendor contracts by 2026-12-15.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB19_T1",
+        "description": "Check and verify the payroll export",
+        "assignee": "Noah",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Coupled verb phrase ('check and verify') on a single deliverable remains one task.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB19_T2",
+        "description": "Archive the signed vendor contracts",
+        "assignee": "Zara",
+        "due_date": "2026-12-15",
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Second task assigned to Zara.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB20",
+    "category": "Compound and multiple tasks",
+    "domain": "Software development",
+    "transcript": "[2026-12-10 16:00] Ben: Kavya, draft the incident postmortem and share it with engineering.\n[2026-12-10 16:02] Owen: The outage lasted twelve minutes.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB20_T1",
+        "description": "Draft the incident postmortem",
+        "assignee": "Kavya",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "First obligation assigned to Kavya.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB20_T2",
+        "description": "Share the incident postmortem with engineering",
+        "assignee": "Kavya",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Second obligation resolving pronoun 'it' to incident postmortem.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB21",
+    "category": "Contextual acceptance and references",
+    "domain": "General workplace",
+    "transcript": "[2026-12-11 09:00] Priya: Rohan, please renew the SSL certificate.\n[2026-12-11 09:02] Rohan: Got it, I'm on it.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB21_T1",
+        "description": "Renew the SSL certificate",
+        "assignee": "Rohan",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB21_T1"
+        },
+        "annotation_rationale": "Rohan accepts the assigned task in m0002.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB22",
+    "category": "Contextual acceptance and references",
+    "domain": "Software development",
+    "transcript": "[2026-12-11 10:00] Elena: Can someone update the Docker base image?\n[2026-12-11 10:02] Marcus: I'll take care of that.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB22_T1",
+        "description": "Update the Docker base image",
+        "assignee": "Marcus",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB22_T1"
+        },
+        "annotation_rationale": "Marcus accepts the open request in m0002, establishing assignee Marcus.",
+        "ambiguity_note": "Assignee inferred from Marcus's contextual acceptance."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB23",
+    "category": "Contextual acceptance and references",
+    "domain": "Event organization",
+    "transcript": "[2026-12-11 11:00] Sana: Tariq, prepare the speaker bios.\n[2026-12-11 11:01] Sana: Claire, order the stage banner.\n[2026-12-11 11:03] Devon: I'll handle it.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB23_T1",
+        "description": "Prepare the speaker bios",
+        "assignee": "Tariq",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Task assigned to Tariq.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB23_T2",
+        "description": "Order the stage banner",
+        "assignee": "Claire",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Task assigned to Claire.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB24",
+    "category": "Contextual acceptance and references",
+    "domain": "Academic project",
+    "transcript": "[2026-12-11 13:00] Hana: Lucas, compile the survey responses by Monday.\n[2026-12-11 13:02] Lucas: Yes, I'll compile the survey responses.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB24_T1",
+        "description": "Compile the survey responses",
+        "assignee": "Lucas",
+        "due_date": "2026-12-14",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB24_T1"
+        },
+        "annotation_rationale": "Lucas confirms the immediately preceding assignment.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB25",
+    "category": "Contextual acceptance and references",
+    "domain": "General workplace",
+    "transcript": "[2026-12-11 15:00] Meera: The new office chairs are comfortable.\n[2026-12-11 15:01] Noah: I agree.\n[2026-12-11 15:03] Meera: Noah, please submit the facility invoice by 2026-12-16.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB25_T1",
+        "description": "Submit the facility invoice",
+        "assignee": "Noah",
+        "due_date": "2026-12-16",
+        "status": "TODO",
+        "source_messages": [
+          "m0003"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "m0002 is opinion agreement on non-task m0001; only m0003 is a task.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB26",
+    "category": "Deadline modifications and reassignment",
+    "domain": "Software development",
+    "transcript": "[2026-12-14 09:00] Zara: Ben, finish the webhook retry logic by Wednesday.\n[2026-12-14 09:30] Ben: Move the webhook retry logic deadline to Friday.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB26_T1",
+        "description": "Finish the webhook retry logic",
+        "assignee": "Ben",
+        "due_date": "2026-12-18",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB26_T1"
+        },
+        "annotation_rationale": "Deadline modified from Wednesday (2026-12-16) to Friday (2026-12-18).",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB27",
+    "category": "Deadline modifications and reassignment",
+    "domain": "Academic project",
+    "transcript": "[2026-12-14 10:00] Kavya: Owen, prepare the bibliography.\n[2026-12-14 10:20] Kavya: Correction: Priya will handle the bibliography, not Owen.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB27_T1",
+        "description": "Prepare the bibliography",
+        "assignee": "Priya",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB27_T1"
+        },
+        "annotation_rationale": "Reassigned from Owen to Priya in m0002.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB28",
+    "category": "Deadline modifications and reassignment",
+    "domain": "Event organization",
+    "transcript": "[2026-12-14 11:00] Rohan: Elena, book the keynote flight by 2026-12-16.\n[2026-12-14 11:15] Elena: Marcus will take over the keynote flight instead.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB28_T1",
+        "description": "Book the keynote flight",
+        "assignee": "Marcus",
+        "due_date": "2026-12-16",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB28_T1"
+        },
+        "annotation_rationale": "Reassigned from Elena to Marcus while preserving deadline.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB29",
+    "category": "Deadline modifications and reassignment",
+    "domain": "General workplace",
+    "transcript": "[2026-12-14 14:00] Sana: Tariq, submit the quarterly compliance form by Tuesday.\n[2026-12-14 14:30] Tariq: Push the quarterly compliance form deadline to 2026-12-21.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB29_T1",
+        "description": "Submit the quarterly compliance form",
+        "assignee": "Tariq",
+        "due_date": "2026-12-21",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB29_T1"
+        },
+        "annotation_rationale": "Deadline updated to explicit ISO date 2026-12-21.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB30",
+    "category": "Deadline modifications and reassignment",
+    "domain": "Software development",
+    "transcript": "[2026-12-14 16:00] Claire: Devon, migrate the redis cache by tomorrow.\n[2026-12-14 16:10] Devon: I can finish the redis cache next Monday instead.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB30_T1",
+        "description": "Migrate the redis cache",
+        "assignee": "Devon",
+        "due_date": "2026-12-21",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB30_T1"
+        },
+        "annotation_rationale": "Postponed to next Monday (2026-12-21).",
+        "ambiguity_note": "Relative 'next Monday' from 2026-12-14 could be interpreted as 2026-12-21."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB31",
+    "category": "Completion and cancellation",
+    "domain": "Software development",
+    "transcript": "[2026-12-15 09:00] Hana: Lucas, patch the CSRF middleware.\n[2026-12-15 10:00] Lucas: I've started working on the CSRF middleware.\n[2026-12-15 11:30] Lucas: The CSRF middleware is complete.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB31_T1",
+        "description": "Patch the CSRF middleware",
+        "assignee": "Lucas",
+        "due_date": null,
+        "status": "DONE",
+        "source_messages": [
+          "m0001",
+          "m0002",
+          "m0003"
+        ],
+        "expected_links": {
+          "m0002": "FB31_T1",
+          "m0003": "FB31_T1"
+        },
+        "annotation_rationale": "Started in m0002, completed in m0003.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB32",
+    "category": "Completion and cancellation",
+    "domain": "Event organization",
+    "transcript": "[2026-12-15 10:00] Meera: Noah, print the parking passes.\n[2026-12-15 10:45] Meera: Cancel the parking passes.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB32_T1",
+        "description": "Print the parking passes",
+        "assignee": "Noah",
+        "due_date": null,
+        "status": "CANCELLED",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB32_T1"
+        },
+        "annotation_rationale": "Explicitly cancelled in m0002.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB33",
+    "category": "Completion and cancellation",
+    "domain": "Academic project",
+    "transcript": "[2026-12-15 11:00] Zara: Ben, clean the sensor dataset.\n[2026-12-15 11:20] Ben: I'm still working on the sensor dataset.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB33_T1",
+        "description": "Clean the sensor dataset",
+        "assignee": "Ben",
+        "due_date": null,
+        "status": "IN_PROGRESS",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB33_T1"
+        },
+        "annotation_rationale": "Ongoing progress update transitions status to IN_PROGRESS.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB34",
+    "category": "Completion and cancellation",
+    "domain": "General workplace",
+    "transcript": "[2026-12-15 13:00] Kavya: Owen, draft the vendor RFP.\n[2026-12-15 14:00] Kavya: We no longer need the vendor RFP.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB34_T1",
+        "description": "Draft the vendor RFP",
+        "assignee": "Owen",
+        "due_date": null,
+        "status": "CANCELLED",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB34_T1"
+        },
+        "annotation_rationale": "Cancelled via 'no longer need' construction.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB35",
+    "category": "Completion and cancellation",
+    "domain": "Software development",
+    "transcript": "[2026-12-15 15:00] Priya: Rohan, deploy the metrics exporter.\n[2026-12-15 16:00] Rohan: I've finished the metrics exporter.\n[2026-12-15 16:05] Elena: I'll handle it.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB35_T1",
+        "description": "Deploy the metrics exporter",
+        "assignee": "Rohan",
+        "due_date": null,
+        "status": "DONE",
+        "source_messages": [
+          "m0001",
+          "m0002"
+        ],
+        "expected_links": {
+          "m0002": "FB35_T1"
+        },
+        "annotation_rationale": "Completed in m0002; m0003 after DONE must not reopen or steal ownership.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB36",
+    "category": "Mixed, difficult conversations",
+    "domain": "Software development",
+    "transcript": "[2026-12-16 09:00] Marcus: The reviewer wrote, \"Please add an ablation table\" in the feedback.\n[2026-12-16 09:02] Sana: If the unit tests pass, Tariq will publish the package.\n[2026-12-16 09:05] Claire: Maybe we could also rewrite the README later.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB36_T1",
+        "description": "Publish the package",
+        "assignee": "Tariq",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Firm conditional assignment to Tariq; m0001 is quoted speech and m0003 is an unconfirmed suggestion.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB37",
+    "category": "Mixed, difficult conversations",
+    "domain": "General workplace",
+    "transcript": "[2026-12-16 10:00] Devon: Hana, prepare the monthly expense summary by Friday.\n[2026-12-16 10:10] Hana: Got it.\n[2026-12-16 11:00] Devon: Hana, reminder to prepare the monthly expense summary by Friday.\n[2026-12-16 11:05] Lucas: Did we get receipts from travel?",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB37_T1",
+        "description": "Prepare the monthly expense summary",
+        "assignee": "Hana",
+        "due_date": "2026-12-18",
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0002",
+          "m0003"
+        ],
+        "expected_links": {
+          "m0002": "FB37_T1",
+          "m0003": "FB37_T1"
+        },
+        "annotation_rationale": "Single task; m0002 is acceptance and m0003 is a duplicate reminder.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB38",
+    "category": "Mixed, difficult conversations",
+    "domain": "Event organization",
+    "transcript": "[2026-12-16 13:00] Meera: Don't unlock the registration form before noon.\n[2026-12-16 13:02] Noah: Zara, don't forget to send the sponsor welcome packet by Thursday.\n[2026-12-16 13:04] Ben: What time do doors open?",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB38_T1",
+        "description": "Send the sponsor welcome packet",
+        "assignee": "Zara",
+        "due_date": "2026-12-17",
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "m0001 is a negative constraint; m0002 is a positive reminder ('don't forget to') creating an obligation for Zara.",
+        "ambiguity_note": ""
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB39",
+    "category": "Mixed, difficult conversations",
+    "domain": "Academic project",
+    "transcript": "[2026-12-16 14:30] Kavya: Owen, write the user study protocol.\n[2026-12-16 14:32] Priya: I can review it once it's ready.\n[2026-12-16 14:35] Owen: I'll start working on the user study protocol tomorrow.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": [
+      {
+        "gold_task_id": "FB39_T1",
+        "description": "Write the user study protocol",
+        "assignee": "Owen",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0001",
+          "m0003"
+        ],
+        "expected_links": {
+          "m0003": "FB39_T1"
+        },
+        "annotation_rationale": "Written by Owen; m0003 is a future start intention so status remains TODO.",
+        "ambiguity_note": ""
+      },
+      {
+        "gold_task_id": "FB39_T2",
+        "description": "Review the user study protocol",
+        "assignee": "Priya",
+        "due_date": null,
+        "status": "TODO",
+        "source_messages": [
+          "m0002"
+        ],
+        "expected_links": {},
+        "annotation_rationale": "Distinct action (review) by Priya on the user study protocol.",
+        "ambiguity_note": "Pronoun 'it' refers to user study protocol, but conditional on readiness."
+      }
+    ]
+  },
+  {
+    "conversation_id": "FB40",
+    "category": "Mixed, difficult conversations",
+    "domain": "General workplace",
+    "transcript": "[2026-12-16 16:00] Rohan: Good morning everyone, let's go over our meeting agenda.\n[2026-12-16 16:02] Elena: We should consider switching to a quarterly newsletter.\n[2026-12-16 16:04] Marcus: The client said, \"Please resend the invoice\" last week.",
+    "reviewed": false,
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "annotation_source": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "gold_tasks": []
+  }
+]

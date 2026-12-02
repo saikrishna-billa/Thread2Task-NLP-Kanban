@@ -1,0 +1,47 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 2050",
+  "fp16_amp": true,
+  "max_length": 128,
+  "batch_size": 8,
+  "grad_accum_steps": 2,
+  "effective_batch_size": 16,
+  "max_epochs": 1,
+  "epochs_completed": 1,
+  "learning_rate": 2e-05,
+  "seed": 42,
+  "patience": 1,
+  "train_samples": 64,
+  "val_samples": 32,
+  "class_weights": {
+    "NONE": 0.581818,
+    "ACTION_ITEM": 3.555556
+  },
+  "best_epoch": 1,
+  "best_val_f1": 0.333333,
+  "nan_or_inf_seen": false,
+  "total_duration_seconds": 1.55,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.693896,
+      "val_loss": 0.688044,
+      "val_precision": 0.5,
+      "val_recall": 0.25,
+      "val_f1": 0.333333,
+      "val_accuracy": 0.875,
+      "tp": 1,
+      "tn": 27,
+      "fp": 1,
+      "fn": 3,
+      "learning_rate": 0.0,
+      "gpu_peak_memory_mb": 1302.11,
+      "duration_seconds": 1.25
+    }
+  ],
+  "saved_checkpoint_dir": "data\\evaluation\\v2\\full_dataset_training\\smoke_test_checkpoint",
+  "checkpoint_reload_verified": true,
+  "throughput_samples_per_sec": 51.2,
+  "estimated_full_3_epochs_seconds": 449.3
+}

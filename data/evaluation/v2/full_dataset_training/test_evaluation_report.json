@@ -1,0 +1,414 @@
+{
+  "baseline_max_len_96_at_0.50": {
+    "threshold": 0.5,
+    "precision": 0.525,
+    "recall": 0.577982,
+    "positive_f1": 0.550218,
+    "macro_f1": 0.743495,
+    "accuracy": 0.889128,
+    "tp": 63,
+    "tn": 763,
+    "fp": 57,
+    "fn": 46,
+    "confusion_matrix": [
+      [
+        763,
+        57
+      ],
+      [
+        46,
+        63
+      ]
+    ]
+  },
+  "v2_selected_thresholds_validation": {
+    "reference_0.50": {
+      "threshold": 0.5,
+      "precision": 0.607692,
+      "recall": 0.724771,
+      "positive_f1": 0.661088,
+      "macro_f1": 0.802747,
+      "accuracy": 0.904481,
+      "tp": 79,
+      "tn": 688,
+      "fp": 51,
+      "fn": 30,
+      "confusion_matrix": [
+        [
+          688,
+          51
+        ],
+        [
+          30,
+          79
+        ]
+      ]
+    },
+    "best_f1": {
+      "threshold": 0.35,
+      "precision": 0.593103,
+      "recall": 0.788991,
+      "positive_f1": 0.677165,
+      "macro_f1": 0.81015,
+      "accuracy": 0.903302,
+      "tp": 86,
+      "tn": 680,
+      "fp": 59,
+      "fn": 23,
+      "confusion_matrix": [
+        [
+          680,
+          59
+        ],
+        [
+          23,
+          86
+        ]
+      ]
+    },
+    "best_precision_recall_ge_0.50": {
+      "threshold": 0.55,
+      "precision": 0.617188,
+      "recall": 0.724771,
+      "positive_f1": 0.666667,
+      "macro_f1": 0.80626,
+      "accuracy": 0.90684,
+      "tp": 79,
+      "tn": 690,
+      "fp": 49,
+      "fn": 30,
+      "confusion_matrix": [
+        [
+          690,
+          49
+        ],
+        [
+          30,
+          79
+        ]
+      ]
+    }
+  },
+  "v2_test_results_max_len_128": {
+    "0.50": {
+      "threshold": 0.5,
+      "precision": 0.548148,
+      "recall": 0.678899,
+      "positive_f1": 0.606557,
+      "macro_f1": 0.773539,
+      "accuracy": 0.896663,
+      "tp": 74,
+      "tn": 759,
+      "fp": 61,
+      "fn": 35,
+      "confusion_matrix": [
+        [
+          759,
+          61
+        ],
+        [
+          35,
+          74
+        ]
+      ]
+    },
+    "0.35": {
+      "threshold": 0.35,
+      "precision": 0.536913,
+      "recall": 0.733945,
+      "positive_f1": 0.620155,
+      "macro_f1": 0.779453,
+      "accuracy": 0.89451,
+      "tp": 80,
+      "tn": 751,
+      "fp": 69,
+      "fn": 29,
+      "confusion_matrix": [
+        [
+          751,
+          69
+        ],
+        [
+          29,
+          80
+        ]
+      ]
+    },
+    "0.55": {
+      "threshold": 0.55,
+      "precision": 0.565891,
+      "recall": 0.669725,
+      "positive_f1": 0.613445,
+      "macro_f1": 0.778328,
+      "accuracy": 0.900969,
+      "tp": 73,
+      "tn": 764,
+      "fp": 56,
+      "fn": 36,
+      "confusion_matrix": [
+        [
+          764,
+          56
+        ],
+        [
+          36,
+          73
+        ]
+      ]
+    }
+  },
+  "controlled_sequence_length_comparison": {
+    "v2_max_len_96_at_0.50": {
+      "threshold": 0.5,
+      "precision": 0.548148,
+      "recall": 0.678899,
+      "positive_f1": 0.606557,
+      "macro_f1": 0.773539,
+      "accuracy": 0.896663,
+      "tp": 74,
+      "tn": 759,
+      "fp": 61,
+      "fn": 35,
+      "confusion_matrix": [
+        [
+          759,
+          61
+        ],
+        [
+          35,
+          74
+        ]
+      ]
+    },
+    "baseline_max_len_128_at_0.50": {
+      "threshold": 0.5,
+      "precision": 0.525,
+      "recall": 0.577982,
+      "positive_f1": 0.550218,
+      "macro_f1": 0.743495,
+      "accuracy": 0.889128,
+      "tp": 63,
+      "tn": 763,
+      "fp": 57,
+      "fn": 46,
+      "confusion_matrix": [
+        [
+          763,
+          57
+        ],
+        [
+          46,
+          63
+        ]
+      ]
+    }
+  },
+  "probability_distributions": {
+    "baseline_len96": {
+      "min": 0.00192,
+      "p10": 0.002205,
+      "p25": 0.002423,
+      "median": 0.002913,
+      "p75": 0.005072,
+      "p90": 0.969816,
+      "max": 0.995867,
+      "lt_0.10": 794,
+      "in_[0.10, 0.45)": 14,
+      "in_[0.45, 0.60)": 5,
+      "in_[0.60, 0.90]": 11,
+      "gt_0.90": 105
+    },
+    "v2_len128": {
+      "min": 0.004481,
+      "p10": 0.006149,
+      "p25": 0.007555,
+      "median": 0.012392,
+      "p75": 0.068964,
+      "p90": 0.872184,
+      "max": 0.991417,
+      "lt_0.10": 722,
+      "in_[0.10, 0.45)": 68,
+      "in_[0.45, 0.60)": 16,
+      "in_[0.60, 0.90]": 35,
+      "gt_0.90": 88
+    }
+  },
+  "extreme_errors_v2_at_0.50": {
+    "false_positives_prob_gt_0.90_count": 32,
+    "false_positives_prob_gt_0.90_samples": [
+      {
+        "sentence": "We have a motion.",
+        "v2_prob_len128": 0.975993
+      },
+      {
+        "sentence": "I think that motion carries that was three a an hour here in regards to three B, which is the recommendation to accept the investment report for the quarter ending June 30th, 2017.",
+        "v2_prob_len128": 0.94713
+      },
+      {
+        "sentence": "With the exception of Council Bill 430, which establishes a capital grant fund as part of the intergovernmental agreement regarding I-70, East Project Council will vote to pass Companion Bill 430 later tonight after the conclusion of the one hour courtesy public hearing on Council Bill 381 as amended approving the intergovernmental agreement regarding Montclair and Park Hill Basin drainage improvement and I-70 transportation enhancements.",
+        "v2_prob_len128": 0.952533
+      },
+      {
+        "sentence": "Council secretary let the record reflect that all written testimony, both in favor and in opposition of Council Bill 888 has been read by each member of Council and all written testimony will be submitted to the official record of the hearing.",
+        "v2_prob_len128": 0.940418
+      },
+      {
+        "sentence": "So that's why we need council approval to have the 125,000 come into play.",
+        "v2_prob_len128": 0.953971
+      },
+      {
+        "sentence": "We're ready to go.",
+        "v2_prob_len128": 0.948355
+      },
+      {
+        "sentence": "And what I'd like to do is just simply update the commission with new information as as it was mentioned by the council member, we had a major gas leak.",
+        "v2_prob_len128": 0.975409
+      },
+      {
+        "sentence": "Your charter should give should guide decision making in conformance with state law.",
+        "v2_prob_len128": 0.947576
+      },
+      {
+        "sentence": "And now we're going to start with a staff presentation.",
+        "v2_prob_len128": 0.983941
+      },
+      {
+        "sentence": "Report from Financial Management Recommendation to declare ordinance approving and adopting the official budget of the City of Long Beach for the fiscal year 2018 2019.",
+        "v2_prob_len128": 0.990127
+      }
+    ],
+    "false_negatives_prob_lt_0.10_count": 17,
+    "false_negatives_prob_lt_0.10_samples": [
+      {
+        "sentence": "We're able to do bike lanes and finish lots of other little projects, were able to look at street signs and look at truck routes and get funding to do a health impact assessment.",
+        "v2_prob_len128": 0.03113
+      },
+      {
+        "sentence": "This item forward, this friendly amendment.",
+        "v2_prob_len128": 0.068964
+      },
+      {
+        "sentence": "And signed between now and then.",
+        "v2_prob_len128": 0.019597
+      },
+      {
+        "sentence": "Fails the lack of a second.",
+        "v2_prob_len128": 0.010065
+      },
+      {
+        "sentence": "We did a community needs survey.",
+        "v2_prob_len128": 0.084056
+      },
+      {
+        "sentence": "Judy, if someone else is here that I didn't see.",
+        "v2_prob_len128": 0.007648
+      },
+      {
+        "sentence": "Is there is there a mechanism to increase the number of vouchers for the hotel stay?",
+        "v2_prob_len128": 0.020253
+      },
+      {
+        "sentence": "And said that there are a couple of proceedings that would be of interest and that would likely result in some action.",
+        "v2_prob_len128": 0.087736
+      },
+      {
+        "sentence": "There are requirements that we report.",
+        "v2_prob_len128": 0.020667
+      },
+      {
+        "sentence": "Today we are putting our values of wanting to lift up every worker and protect every worker in this city into action.",
+        "v2_prob_len128": 0.044388
+      }
+    ]
+  },
+  "representative_samples_v2_at_0.50": {
+    "correct_tp": [
+      {
+        "sentence": "If you had one, can you come up to the microphone, please?",
+        "v2_prob_len128": 0.975231
+      },
+      {
+        "sentence": "And number four, ensure the availability of the dome for expanded cruise operations that increase the passenger count and enhance the guest experience.",
+        "v2_prob_len128": 0.577491
+      },
+      {
+        "sentence": "Keep up the great work we will be looking for big things from from my team moving forward.",
+        "v2_prob_len128": 0.953139
+      },
+      {
+        "sentence": "The committee recommends a resolution be adopted as amended.",
+        "v2_prob_len128": 0.989919
+      },
+      {
+        "sentence": "Communication from Mayor Garcia and Vice Mayor Lowenthal, recommendation to request the city manager to convene a 12 member Queen Mary Land Development Task Force.",
+        "v2_prob_len128": 0.990974
+      }
+    ],
+    "correct_tn": [
+      {
+        "sentence": "Thanks.",
+        "v2_prob_len128": 0.009128
+      },
+      {
+        "sentence": "When we refer to wraparound services, we generally mean that we're offering clients assistance from our community partners that's related to providing case management, medical and mental health care, finding permanent housing, helping individuals get driver's license, applying for benefits such as disability or unemployment, acquiring job skills, etc.",
+        "v2_prob_len128": 0.040275
+      },
+      {
+        "sentence": "I have a bachelor party that night.",
+        "v2_prob_len128": 0.016258
+      },
+      {
+        "sentence": "Well, I guess I wasn't clear.",
+        "v2_prob_len128": 0.009503
+      },
+      {
+        "sentence": "All right.",
+        "v2_prob_len128": 0.006237
+      }
+    ],
+    "misclassified_fp": [
+      {
+        "sentence": "Had asked when she left to give her time to Seth also.",
+        "v2_prob_len128": 0.873418
+      },
+      {
+        "sentence": "It was to look at how do we address human life and property and safety access.",
+        "v2_prob_len128": 0.592818
+      },
+      {
+        "sentence": "We have a motion.",
+        "v2_prob_len128": 0.975993
+      },
+      {
+        "sentence": "I think that motion carries that was three a an hour here in regards to three B, which is the recommendation to accept the investment report for the quarter ending June 30th, 2017.",
+        "v2_prob_len128": 0.94713
+      },
+      {
+        "sentence": "With the exception of Council Bill 430, which establishes a capital grant fund as part of the intergovernmental agreement regarding I-70, East Project Council will vote to pass Companion Bill 430 later tonight after the conclusion of the one hour courtesy public hearing on Council Bill 381 as amended approving the intergovernmental agreement regarding Montclair and Park Hill Basin drainage improvement and I-70 transportation enhancements.",
+        "v2_prob_len128": 0.952533
+      }
+    ],
+    "misclassified_fn": [
+      {
+        "sentence": "So the item is basically three, move.",
+        "v2_prob_len128": 0.450778
+      },
+      {
+        "sentence": "Maybe that's going to need to be fine.",
+        "v2_prob_len128": 0.393152
+      },
+      {
+        "sentence": "We're able to do bike lanes and finish lots of other little projects, were able to look at street signs and look at truck routes and get funding to do a health impact assessment.",
+        "v2_prob_len128": 0.03113
+      },
+      {
+        "sentence": "I have talked to the CBO and I understand that they're in the process of providing a sort of emergency fiscal note so that we can have a more real time understanding of how various proposals that are being sent down actually impact our budget.",
+        "v2_prob_len128": 0.388634
+      },
+      {
+        "sentence": "Next week, your police.",
+        "v2_prob_len128": 0.155371
+      }
+    ]
+  }
+}

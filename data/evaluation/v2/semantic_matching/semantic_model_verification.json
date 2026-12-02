@@ -1,0 +1,15 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cuda",
+  "embedding_dim": 384,
+  "expected_dim_384_ok": true,
+  "l2_norms": [
+    1.0,
+    1.0
+  ],
+  "normalized_ok": true,
+  "sample_cosine_similarity": 0.721528,
+  "cache_size_after_check": 2,
+  "paid_api_dependency": false,
+  "offline_local_cache_ok": true
+}

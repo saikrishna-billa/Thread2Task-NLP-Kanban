@@ -1,0 +1,296 @@
+conversation_id,message_id,speaker,original_message,action_probability,classification_threshold,passes_threshold,discourse_intent,detected_state_event,rule_based_override,final_pipeline_decision,task_created,linked_to_existing_task,resulting_task_requires_review
+H01,m0001,Maya,"Can you take care of the deployment checklist, Arjun?",0.9937,0.00,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0002,Arjun,"Sure, I can own that.",0.0152,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0003,Maya,The staging environment was slow yesterday.,0.0022,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0001,Priya,"If security approves, deploy the new payment gateway.",0.9954,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0002,Dev,Approval has not arrived yet.,0.0033,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0003,Priya,Don't deploy anything before approval.,0.994,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0001,Sara,"Omar, prepare the incident report by Wednesday.",0.9956,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0002,Omar,I haven't finished the incident report.,0.004,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0003,Sara,Please keep working on it.,0.9951,0.00,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0001,Leena,"Ravi, migrate the customer records by Thursday.",0.9947,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0002,Nina,Does the old server have sufficient space?,0.0022,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0003,Leena,We can discuss that after lunch.,0.9935,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0004,Ravi,I'll take care of that.,0.9937,0.00,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0001,Nikhil,"Tara, update the API documentation and publish the release notes by Friday.",0.9957,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0002,Tara,I'll do both.,0.9948,0.00,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0001,Asha,"Rohan, create the onboarding tutorial.",0.9952,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0002,Asha,"Correction: Meera will handle the onboarding tutorial, not Rohan.",0.014,0.00,True,UNKNOWN,"{'event_type': 'REASSIGNED', 'topic': 'the onboarding tutorial', 'new_assignee': 'Meera'}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H06,m0003,Meera,Understood.,0.0024,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0001,David,"Emma, complete the analytics dashboard by Friday.",0.995,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0002,Emma,I can finish it next week instead.,0.995,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0003,David,"Okay, move the dashboard deadline to next Tuesday.",0.9956,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0001,Nina,"Alex, fix the login API by tomorrow.",0.9952,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0002,Alex,The authentication endpoint is ready for QA.,0.007,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0001,Raj,"Priya, test the payment API.",0.9953,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0002,Raj,"Arjun, test the login API.",0.9953,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0003,Priya,The payment API is complete.,0.0021,0.00,True,UNKNOWN,"{'event_type': 'COMPLETED', 'topic': 'The payment API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H09,m0004,Arjun,I'm still working on the login API.,0.0077,0.00,True,UNKNOWN,"{'event_type': 'STARTED', 'topic': 'the login API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H10,m0001,Meera,We could switch to PostgreSQL someday.,0.9896,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0002,Jay,Maybe adding email alerts would be nice.,0.8207,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0003,Meera,Let's think about it next sprint.,0.9949,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0001,Kiran,I'll write the unit tests for the parser.,0.9954,0.00,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0002,Aditi,I can review them once they're ready.,0.9922,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0003,Kiran,I'll send them later today.,0.9951,0.00,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0001,Omar,"Sara, prepare the customer survey.",0.9955,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0002,Sara,I haven't started the survey.,0.0032,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0003,Omar,Cancel the survey. Research already covered it.,0.9942,0.00,True,UNKNOWN,"{'event_type': 'CANCELLED', 'topic': 'the survey', 'new_assignee': None}",STATE_EVENT_BYPASS,CREATE_CANDIDATE,False,False,
+H13,m0001,Ben,"The customer wrote, ""Please reset my password"" in the feedback form.",0.9945,0.00,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H13,m0002,Maya,That's an example for our presentation.,0.0023,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0001,Emma,The report was delivered yesterday.,0.0025,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0002,David,"Emma, draft the next monthly report by November 20.",0.9955,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0003,Emma,I'll start tomorrow.,0.9949,0.00,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0001,Lead,Someone should investigate the memory leak.,0.9951,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0002,Alex,It might be a driver issue.,0.0049,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0003,Lead,We haven't assigned an owner yet.,0.0025,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0001,Noor,The backup finished at midnight.,0.0035,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0002,Noor,"Anjali, prepare a recovery drill by Monday.",0.9951,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0003,Anjali,I can set that up.,0.9952,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0001,Tara,"Vikram, submit the slides by Saturday.",0.9956,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0002,Vikram,Today or next Saturday?,0.8779,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0003,Tara,"Next Saturday, November 21.",0.012,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H18,m0001,Arjun,"Maya, integrate the billing service.",0.9945,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H18,m0002,Maya,I'm blocked because the vendor API is down.,0.0023,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0001,Sara,"David, prepare the weekly status report by Thursday.",0.9956,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0002,Sara,"David, reminder to prepare the weekly status report by Thursday.",0.9956,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0003,David,Got it.,0.0044,0.00,True,UNKNOWN,,LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H20,m0001,Alex,Why was the build broken on Friday?,0.0022,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0002,Emma,The registry was unavailable.,0.0021,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0003,Alex,We might replace that dependency eventually.,0.908,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0004,Emma,We should discuss it later.,0.9953,0.00,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0001,Maya,"Can you take care of the deployment checklist, Arjun?",0.9937,0.45,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0002,Arjun,"Sure, I can own that.",0.0152,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H01,m0003,Maya,The staging environment was slow yesterday.,0.0022,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0001,Priya,"If security approves, deploy the new payment gateway.",0.9954,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0002,Dev,Approval has not arrived yet.,0.0033,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0003,Priya,Don't deploy anything before approval.,0.994,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0001,Sara,"Omar, prepare the incident report by Wednesday.",0.9956,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0002,Omar,I haven't finished the incident report.,0.004,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0003,Sara,Please keep working on it.,0.9951,0.45,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0001,Leena,"Ravi, migrate the customer records by Thursday.",0.9947,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0002,Nina,Does the old server have sufficient space?,0.0022,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0003,Leena,We can discuss that after lunch.,0.9935,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0004,Ravi,I'll take care of that.,0.9937,0.45,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0001,Nikhil,"Tara, update the API documentation and publish the release notes by Friday.",0.9957,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0002,Tara,I'll do both.,0.9948,0.45,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0001,Asha,"Rohan, create the onboarding tutorial.",0.9952,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0002,Asha,"Correction: Meera will handle the onboarding tutorial, not Rohan.",0.014,0.45,False,UNKNOWN,"{'event_type': 'REASSIGNED', 'topic': 'the onboarding tutorial', 'new_assignee': 'Meera'}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H06,m0003,Meera,Understood.,0.0024,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0001,David,"Emma, complete the analytics dashboard by Friday.",0.995,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0002,Emma,I can finish it next week instead.,0.995,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0003,David,"Okay, move the dashboard deadline to next Tuesday.",0.9956,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0001,Nina,"Alex, fix the login API by tomorrow.",0.9952,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0002,Alex,The authentication endpoint is ready for QA.,0.007,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0001,Raj,"Priya, test the payment API.",0.9953,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0002,Raj,"Arjun, test the login API.",0.9953,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0003,Priya,The payment API is complete.,0.0021,0.45,False,UNKNOWN,"{'event_type': 'COMPLETED', 'topic': 'The payment API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H09,m0004,Arjun,I'm still working on the login API.,0.0077,0.45,False,UNKNOWN,"{'event_type': 'STARTED', 'topic': 'the login API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H10,m0001,Meera,We could switch to PostgreSQL someday.,0.9896,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0002,Jay,Maybe adding email alerts would be nice.,0.8207,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0003,Meera,Let's think about it next sprint.,0.9949,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0001,Kiran,I'll write the unit tests for the parser.,0.9954,0.45,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0002,Aditi,I can review them once they're ready.,0.9922,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0003,Kiran,I'll send them later today.,0.9951,0.45,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0001,Omar,"Sara, prepare the customer survey.",0.9955,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0002,Sara,I haven't started the survey.,0.0032,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H12,m0003,Omar,Cancel the survey. Research already covered it.,0.9942,0.45,True,UNKNOWN,"{'event_type': 'CANCELLED', 'topic': 'the survey', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H13,m0001,Ben,"The customer wrote, ""Please reset my password"" in the feedback form.",0.9945,0.45,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H13,m0002,Maya,That's an example for our presentation.,0.0023,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0001,Emma,The report was delivered yesterday.,0.0025,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0002,David,"Emma, draft the next monthly report by November 20.",0.9955,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0003,Emma,I'll start tomorrow.,0.9949,0.45,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0001,Lead,Someone should investigate the memory leak.,0.9951,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0002,Alex,It might be a driver issue.,0.0049,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H15,m0003,Lead,We haven't assigned an owner yet.,0.0025,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0001,Noor,The backup finished at midnight.,0.0035,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0002,Noor,"Anjali, prepare a recovery drill by Monday.",0.9951,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0003,Anjali,I can set that up.,0.9952,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0001,Tara,"Vikram, submit the slides by Saturday.",0.9956,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0002,Vikram,Today or next Saturday?,0.8779,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0003,Tara,"Next Saturday, November 21.",0.012,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H18,m0001,Arjun,"Maya, integrate the billing service.",0.9945,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H18,m0002,Maya,I'm blocked because the vendor API is down.,0.0023,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0001,Sara,"David, prepare the weekly status report by Thursday.",0.9956,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0002,Sara,"David, reminder to prepare the weekly status report by Thursday.",0.9956,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0003,David,Got it.,0.0044,0.45,False,UNKNOWN,,LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H20,m0001,Alex,Why was the build broken on Friday?,0.0022,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0002,Emma,The registry was unavailable.,0.0021,0.45,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0003,Alex,We might replace that dependency eventually.,0.908,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0004,Emma,We should discuss it later.,0.9953,0.45,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0001,Maya,"Can you take care of the deployment checklist, Arjun?",0.9937,0.50,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0002,Arjun,"Sure, I can own that.",0.0152,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H01,m0003,Maya,The staging environment was slow yesterday.,0.0022,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0001,Priya,"If security approves, deploy the new payment gateway.",0.9954,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0002,Dev,Approval has not arrived yet.,0.0033,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0003,Priya,Don't deploy anything before approval.,0.994,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0001,Sara,"Omar, prepare the incident report by Wednesday.",0.9956,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0002,Omar,I haven't finished the incident report.,0.004,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0003,Sara,Please keep working on it.,0.9951,0.50,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0001,Leena,"Ravi, migrate the customer records by Thursday.",0.9947,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0002,Nina,Does the old server have sufficient space?,0.0022,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0003,Leena,We can discuss that after lunch.,0.9935,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0004,Ravi,I'll take care of that.,0.9937,0.50,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0001,Nikhil,"Tara, update the API documentation and publish the release notes by Friday.",0.9957,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0002,Tara,I'll do both.,0.9948,0.50,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0001,Asha,"Rohan, create the onboarding tutorial.",0.9952,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0002,Asha,"Correction: Meera will handle the onboarding tutorial, not Rohan.",0.014,0.50,False,UNKNOWN,"{'event_type': 'REASSIGNED', 'topic': 'the onboarding tutorial', 'new_assignee': 'Meera'}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H06,m0003,Meera,Understood.,0.0024,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0001,David,"Emma, complete the analytics dashboard by Friday.",0.995,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0002,Emma,I can finish it next week instead.,0.995,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0003,David,"Okay, move the dashboard deadline to next Tuesday.",0.9956,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0001,Nina,"Alex, fix the login API by tomorrow.",0.9952,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0002,Alex,The authentication endpoint is ready for QA.,0.007,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0001,Raj,"Priya, test the payment API.",0.9953,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0002,Raj,"Arjun, test the login API.",0.9953,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0003,Priya,The payment API is complete.,0.0021,0.50,False,UNKNOWN,"{'event_type': 'COMPLETED', 'topic': 'The payment API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H09,m0004,Arjun,I'm still working on the login API.,0.0077,0.50,False,UNKNOWN,"{'event_type': 'STARTED', 'topic': 'the login API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H10,m0001,Meera,We could switch to PostgreSQL someday.,0.9896,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0002,Jay,Maybe adding email alerts would be nice.,0.8207,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0003,Meera,Let's think about it next sprint.,0.9949,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0001,Kiran,I'll write the unit tests for the parser.,0.9954,0.50,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0002,Aditi,I can review them once they're ready.,0.9922,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0003,Kiran,I'll send them later today.,0.9951,0.50,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0001,Omar,"Sara, prepare the customer survey.",0.9955,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0002,Sara,I haven't started the survey.,0.0032,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H12,m0003,Omar,Cancel the survey. Research already covered it.,0.9942,0.50,True,UNKNOWN,"{'event_type': 'CANCELLED', 'topic': 'the survey', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H13,m0001,Ben,"The customer wrote, ""Please reset my password"" in the feedback form.",0.9945,0.50,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H13,m0002,Maya,That's an example for our presentation.,0.0023,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0001,Emma,The report was delivered yesterday.,0.0025,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0002,David,"Emma, draft the next monthly report by November 20.",0.9955,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0003,Emma,I'll start tomorrow.,0.9949,0.50,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0001,Lead,Someone should investigate the memory leak.,0.9951,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0002,Alex,It might be a driver issue.,0.0049,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H15,m0003,Lead,We haven't assigned an owner yet.,0.0025,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0001,Noor,The backup finished at midnight.,0.0035,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0002,Noor,"Anjali, prepare a recovery drill by Monday.",0.9951,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0003,Anjali,I can set that up.,0.9952,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0001,Tara,"Vikram, submit the slides by Saturday.",0.9956,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0002,Vikram,Today or next Saturday?,0.8779,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0003,Tara,"Next Saturday, November 21.",0.012,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H18,m0001,Arjun,"Maya, integrate the billing service.",0.9945,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H18,m0002,Maya,I'm blocked because the vendor API is down.,0.0023,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0001,Sara,"David, prepare the weekly status report by Thursday.",0.9956,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0002,Sara,"David, reminder to prepare the weekly status report by Thursday.",0.9956,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0003,David,Got it.,0.0044,0.50,False,UNKNOWN,,LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H20,m0001,Alex,Why was the build broken on Friday?,0.0022,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0002,Emma,The registry was unavailable.,0.0021,0.50,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0003,Alex,We might replace that dependency eventually.,0.908,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0004,Emma,We should discuss it later.,0.9953,0.50,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0001,Maya,"Can you take care of the deployment checklist, Arjun?",0.9937,0.60,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0002,Arjun,"Sure, I can own that.",0.0152,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H01,m0003,Maya,The staging environment was slow yesterday.,0.0022,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0001,Priya,"If security approves, deploy the new payment gateway.",0.9954,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H02,m0002,Dev,Approval has not arrived yet.,0.0033,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0003,Priya,Don't deploy anything before approval.,0.994,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0001,Sara,"Omar, prepare the incident report by Wednesday.",0.9956,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H03,m0002,Omar,I haven't finished the incident report.,0.004,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0003,Sara,Please keep working on it.,0.9951,0.60,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0001,Leena,"Ravi, migrate the customer records by Thursday.",0.9947,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0002,Nina,Does the old server have sufficient space?,0.0022,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0003,Leena,We can discuss that after lunch.,0.9935,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H04,m0004,Ravi,I'll take care of that.,0.9937,0.60,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0001,Nikhil,"Tara, update the API documentation and publish the release notes by Friday.",0.9957,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H05,m0002,Tara,I'll do both.,0.9948,0.60,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0001,Asha,"Rohan, create the onboarding tutorial.",0.9952,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H06,m0002,Asha,"Correction: Meera will handle the onboarding tutorial, not Rohan.",0.014,0.60,False,UNKNOWN,"{'event_type': 'REASSIGNED', 'topic': 'the onboarding tutorial', 'new_assignee': 'Meera'}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H06,m0003,Meera,Understood.,0.0024,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0001,David,"Emma, complete the analytics dashboard by Friday.",0.995,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0002,Emma,I can finish it next week instead.,0.995,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H07,m0003,David,"Okay, move the dashboard deadline to next Tuesday.",0.9956,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0001,Nina,"Alex, fix the login API by tomorrow.",0.9952,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H08,m0002,Alex,The authentication endpoint is ready for QA.,0.007,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0001,Raj,"Priya, test the payment API.",0.9953,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0002,Raj,"Arjun, test the login API.",0.9953,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H09,m0003,Priya,The payment API is complete.,0.0021,0.60,False,UNKNOWN,"{'event_type': 'COMPLETED', 'topic': 'The payment API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H09,m0004,Arjun,I'm still working on the login API.,0.0077,0.60,False,UNKNOWN,"{'event_type': 'STARTED', 'topic': 'the login API', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H10,m0001,Meera,We could switch to PostgreSQL someday.,0.9896,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0002,Jay,Maybe adding email alerts would be nice.,0.8207,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H10,m0003,Meera,Let's think about it next sprint.,0.9949,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0001,Kiran,I'll write the unit tests for the parser.,0.9954,0.60,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0002,Aditi,I can review them once they're ready.,0.9922,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H11,m0003,Kiran,I'll send them later today.,0.9951,0.60,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0001,Omar,"Sara, prepare the customer survey.",0.9955,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H12,m0002,Sara,I haven't started the survey.,0.0032,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H12,m0003,Omar,Cancel the survey. Research already covered it.,0.9942,0.60,True,UNKNOWN,"{'event_type': 'CANCELLED', 'topic': 'the survey', 'new_assignee': None}",STATE_EVENT_BYPASS|LINKED_TO_EXISTING_TASK,CREATE_CANDIDATE,False,True,False
+H13,m0001,Ben,"The customer wrote, ""Please reset my password"" in the feedback form.",0.9945,0.60,True,REQUEST,,NONE,CREATE_CANDIDATE,True,False,False
+H13,m0002,Maya,That's an example for our presentation.,0.0023,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0001,Emma,The report was delivered yesterday.,0.0025,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0002,David,"Emma, draft the next monthly report by November 20.",0.9955,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H14,m0003,Emma,I'll start tomorrow.,0.9949,0.60,True,COMMITMENT,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0001,Lead,Someone should investigate the memory leak.,0.9951,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H15,m0002,Alex,It might be a driver issue.,0.0049,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H15,m0003,Lead,We haven't assigned an owner yet.,0.0025,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0001,Noor,The backup finished at midnight.,0.0035,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0002,Noor,"Anjali, prepare a recovery drill by Monday.",0.9951,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H16,m0003,Anjali,I can set that up.,0.9952,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0001,Tara,"Vikram, submit the slides by Saturday.",0.9956,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0002,Vikram,Today or next Saturday?,0.8779,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H17,m0003,Tara,"Next Saturday, November 21.",0.012,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H18,m0001,Arjun,"Maya, integrate the billing service.",0.9945,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H18,m0002,Maya,I'm blocked because the vendor API is down.,0.0023,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0001,Sara,"David, prepare the weekly status report by Thursday.",0.9956,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0002,Sara,"David, reminder to prepare the weekly status report by Thursday.",0.9956,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H19,m0003,David,Got it.,0.0044,0.60,False,UNKNOWN,,LINKED_TO_EXISTING_TASK,IGNORE,False,True,False
+H20,m0001,Alex,Why was the build broken on Friday?,0.0022,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0002,Emma,The registry was unavailable.,0.0021,0.60,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0003,Alex,We might replace that dependency eventually.,0.908,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H20,m0004,Emma,We should discuss it later.,0.9953,0.60,True,UNKNOWN,,NONE,CREATE_CANDIDATE,True,False,False
+H01,m0001,Maya,"Can you take care of the deployment checklist, Arjun?",0.9937,1.00,False,REQUEST,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H01,m0002,Arjun,"Sure, I can own that.",0.0152,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H01,m0003,Maya,The staging environment was slow yesterday.,0.0022,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0001,Priya,"If security approves, deploy the new payment gateway.",0.9954,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0002,Dev,Approval has not arrived yet.,0.0033,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H02,m0003,Priya,Don't deploy anything before approval.,0.994,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0001,Sara,"Omar, prepare the incident report by Wednesday.",0.9956,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0002,Omar,I haven't finished the incident report.,0.004,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H03,m0003,Sara,Please keep working on it.,0.9951,1.00,False,REQUEST,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H04,m0001,Leena,"Ravi, migrate the customer records by Thursday.",0.9947,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0002,Nina,Does the old server have sufficient space?,0.0022,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0003,Leena,We can discuss that after lunch.,0.9935,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H04,m0004,Ravi,I'll take care of that.,0.9937,1.00,False,COMMITMENT,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H05,m0001,Nikhil,"Tara, update the API documentation and publish the release notes by Friday.",0.9957,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H05,m0002,Tara,I'll do both.,0.9948,1.00,False,COMMITMENT,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H06,m0001,Asha,"Rohan, create the onboarding tutorial.",0.9952,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H06,m0002,Asha,"Correction: Meera will handle the onboarding tutorial, not Rohan.",0.014,1.00,False,UNKNOWN,"{'event_type': 'REASSIGNED', 'topic': 'the onboarding tutorial', 'new_assignee': 'Meera'}",STATE_EVENT_BYPASS,IGNORE,False,False,
+H06,m0003,Meera,Understood.,0.0024,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0001,David,"Emma, complete the analytics dashboard by Friday.",0.995,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0002,Emma,I can finish it next week instead.,0.995,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H07,m0003,David,"Okay, move the dashboard deadline to next Tuesday.",0.9956,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H08,m0001,Nina,"Alex, fix the login API by tomorrow.",0.9952,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H08,m0002,Alex,The authentication endpoint is ready for QA.,0.007,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0001,Raj,"Priya, test the payment API.",0.9953,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0002,Raj,"Arjun, test the login API.",0.9953,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H09,m0003,Priya,The payment API is complete.,0.0021,1.00,False,UNKNOWN,"{'event_type': 'COMPLETED', 'topic': 'The payment API', 'new_assignee': None}",STATE_EVENT_BYPASS,IGNORE,False,False,
+H09,m0004,Arjun,I'm still working on the login API.,0.0077,1.00,False,UNKNOWN,"{'event_type': 'STARTED', 'topic': 'the login API', 'new_assignee': None}",STATE_EVENT_BYPASS,IGNORE,False,False,
+H10,m0001,Meera,We could switch to PostgreSQL someday.,0.9896,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H10,m0002,Jay,Maybe adding email alerts would be nice.,0.8207,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H10,m0003,Meera,Let's think about it next sprint.,0.9949,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H11,m0001,Kiran,I'll write the unit tests for the parser.,0.9954,1.00,False,COMMITMENT,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H11,m0002,Aditi,I can review them once they're ready.,0.9922,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H11,m0003,Kiran,I'll send them later today.,0.9951,1.00,False,COMMITMENT,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H12,m0001,Omar,"Sara, prepare the customer survey.",0.9955,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H12,m0002,Sara,I haven't started the survey.,0.0032,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H12,m0003,Omar,Cancel the survey. Research already covered it.,0.9942,1.00,False,UNKNOWN,"{'event_type': 'CANCELLED', 'topic': 'the survey', 'new_assignee': None}",STATE_EVENT_BYPASS,IGNORE,False,False,
+H13,m0001,Ben,"The customer wrote, ""Please reset my password"" in the feedback form.",0.9945,1.00,False,REQUEST,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H13,m0002,Maya,That's an example for our presentation.,0.0023,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0001,Emma,The report was delivered yesterday.,0.0025,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0002,David,"Emma, draft the next monthly report by November 20.",0.9955,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H14,m0003,Emma,I'll start tomorrow.,0.9949,1.00,False,COMMITMENT,,INTENT_REVIEW_BELOW_THRESHOLD_DROPPED,REVIEW,False,False,
+H15,m0001,Lead,Someone should investigate the memory leak.,0.9951,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H15,m0002,Alex,It might be a driver issue.,0.0049,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H15,m0003,Lead,We haven't assigned an owner yet.,0.0025,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0001,Noor,The backup finished at midnight.,0.0035,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0002,Noor,"Anjali, prepare a recovery drill by Monday.",0.9951,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H16,m0003,Anjali,I can set that up.,0.9952,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H17,m0001,Tara,"Vikram, submit the slides by Saturday.",0.9956,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H17,m0002,Vikram,Today or next Saturday?,0.8779,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H17,m0003,Tara,"Next Saturday, November 21.",0.012,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H18,m0001,Arjun,"Maya, integrate the billing service.",0.9945,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H18,m0002,Maya,I'm blocked because the vendor API is down.,0.0023,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0001,Sara,"David, prepare the weekly status report by Thursday.",0.9956,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0002,Sara,"David, reminder to prepare the weekly status report by Thursday.",0.9956,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H19,m0003,David,Got it.,0.0044,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0001,Alex,Why was the build broken on Friday?,0.0022,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0002,Emma,The registry was unavailable.,0.0021,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0003,Alex,We might replace that dependency eventually.,0.908,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,
+H20,m0004,Emma,We should discuss it later.,0.9953,1.00,False,UNKNOWN,,NONE,IGNORE,False,False,

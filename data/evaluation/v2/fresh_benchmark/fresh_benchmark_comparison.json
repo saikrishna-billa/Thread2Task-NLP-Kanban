@@ -1,0 +1,104 @@
+{
+  "Original_V1": {
+    "model_name": "Original_V1",
+    "checkpoint_path": "models/action_classifier/",
+    "benchmark": "fresh_benchmark_gold_final.json",
+    "benchmark_provenance": "Developer-authored and author-reviewed (40 conversations, 45 gold tasks)",
+    "total_conversations": 40,
+    "total_gold_tasks": 45,
+    "total_predicted_tasks": 57,
+    "task_detection": {
+      "tp": 41,
+      "fp": 16,
+      "fn": 4,
+      "precision": 0.7193,
+      "recall": 0.9111,
+      "f1": 0.8039
+    },
+    "confirmed_only_task_detection": {
+      "total_confirmed_predicted": 54,
+      "tp": 38,
+      "fp": 16,
+      "fn": 7,
+      "precision": 0.7037,
+      "recall": 0.8444,
+      "f1": 0.7677
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 41,
+      "assignee_correct": 36,
+      "assignee_denominator": 41,
+      "assignee_accuracy": 0.878,
+      "deadline_correct": 35,
+      "deadline_denominator": 41,
+      "deadline_accuracy": 0.8537,
+      "status_correct": 40,
+      "status_denominator": 40,
+      "status_accuracy": 1.0,
+      "status_excluded_tasks": [
+        "FB35_T1"
+      ]
+    },
+    "pipeline_behaviour": {
+      "needs_review_tasks": 3,
+      "held_review_candidates": 0,
+      "unresolved_references": "unavailable",
+      "unresolved_updates": "unavailable",
+      "successfully_applied_updates": "unavailable",
+      "duplicates_removed": "unavailable",
+      "contextual_references_resolved": "unavailable",
+      "compound_splits": "unavailable"
+    }
+  },
+  "E6.1_Final_V2": {
+    "model_name": "E6.1_Final_V2",
+    "checkpoint_path": "models/action_classifier_v2_full/",
+    "benchmark": "fresh_benchmark_gold_final.json",
+    "benchmark_provenance": "Developer-authored and author-reviewed (40 conversations, 45 gold tasks)",
+    "total_conversations": 40,
+    "total_gold_tasks": 45,
+    "total_predicted_tasks": 43,
+    "task_detection": {
+      "tp": 39,
+      "fp": 4,
+      "fn": 6,
+      "precision": 0.907,
+      "recall": 0.8667,
+      "f1": 0.8864
+    },
+    "confirmed_only_task_detection": {
+      "total_confirmed_predicted": 41,
+      "tp": 39,
+      "fp": 2,
+      "fn": 6,
+      "precision": 0.9512,
+      "recall": 0.8667,
+      "f1": 0.907
+    },
+    "matched_task_attributes": {
+      "matched_tasks": 39,
+      "assignee_correct": 36,
+      "assignee_denominator": 39,
+      "assignee_accuracy": 0.9231,
+      "deadline_correct": 38,
+      "deadline_denominator": 39,
+      "deadline_accuracy": 0.9744,
+      "status_correct": 38,
+      "status_denominator": 38,
+      "status_accuracy": 1.0,
+      "status_excluded_tasks": [
+        "FB35_T1"
+      ]
+    },
+    "pipeline_behaviour": {
+      "needs_review_tasks": 2,
+      "held_review_candidates": 12,
+      "unresolved_references": 4,
+      "unresolved_updates": 1,
+      "successfully_applied_updates": 12,
+      "duplicates_removed": 1,
+      "contextual_references_resolved": 13,
+      "compound_splits": 1
+    }
+  }
+}
